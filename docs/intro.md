@@ -1,4 +1,3 @@
-# ZicBox
 
 Customizable digital synth / groovebox...
 
