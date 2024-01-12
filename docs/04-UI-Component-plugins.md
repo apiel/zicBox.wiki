@@ -54,3 +54,14 @@ Encoders are used to control values.
 - `SHOW_UNIT: TRUE` show unit (default TRUE)
 
 - `FONT_UNIT_SIZE: 12` set the unit font size
+
+## Play
+
+Play component toggle play and stop.
+
+
+- `BACKGROUND_COLOR: #000000` set background color
+
+- `TEXT_COLOR: #FFFFFF` set text color
+
+- `ICON_COLOR: #AAAAAA` set value color
