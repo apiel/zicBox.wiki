@@ -1,4 +1,6 @@
 
+## Installation
+
 ```ssh
 git clone --recurse-submodules git@github.com:apiel/zicBox.git
 ```
@@ -53,10 +55,11 @@ arecord -l
 aplay -l
 ```
 
-
 ## Configuration
 
-ZicBox is fully customizable using the `./config.ui` file.
+ZicBox is fully customizable using configuration files. Everyhting is build base on plugins, from user interface, to audio module and hardware controller. ZicBox then wire everything so that everything can communicate together.
+
+The main configuration file is `./config.ui`.
 
 > To get styling for .ui extension in VScode, use `Ctrl` + `Shift` + `P` and type `Change Language Mode`. Then select `Configure File Association for '.ui'...` and select `CoffeScript`.
 

@@ -7,6 +7,3 @@ DEVICE: Arduino Leonardo:Arduino Leonardo MIDI 1
 ```
 
 Some controller can get extra configuration. Any `KEY: VALUE` following `PLUGIN_CONTROLLER: ` will be forwarded to the controller. In this example, we say to the controller to load the midi device `Arduino Leonardo:Arduino Leonardo MIDI 1`.
-
-
-> TBD...
