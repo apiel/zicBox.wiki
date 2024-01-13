@@ -9,5 +9,6 @@
  - [Encoder2](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#encoder2)
  - [Play](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#play)
  - [Sample](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sample)
+ - [Toggle](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#toggle)
 
 [05-Controller-plugins](https://github.com/apiel/zicBox/wiki/05-Controller-plugins)

@@ -57,6 +57,8 @@ Encoder2 is used to display current audio plugin value for a given parameter.
 
 ## Play
 
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Play.png" />
+
 Play component toggle play and stop.
 
 
@@ -82,3 +84,28 @@ The little green dot are the current playing positions of the sample.
 - `KEYS: BROWSER START END SUSTAIN LENGTH` set the key parameter to use from plugin
 
 - `AUDIO_PLUGIN: pluginName bufferDataId` set the plugin to use from plugin
+
+## Toggle
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Toggle.png" />
+
+Toggle an audio plugin value parameter between his minimum and maximum value.
+
+
+- `VALUE: pluginName keyName` is used to set the value to control
+
+- `ENCODER_ID: 0` is used to set the encoder id that will interract with this component. Rotating left will turn of the toggle, rotating right will turn it on.
+
+- `LABEL: custom_label` overwrite the value label
+
+- `OFF_LABEL: custom_off_label` overwrite the label when status is off
+
+- `BACKGROUND_COLOR: #000000` set the background color
+
+- `TEXT_COLOR: #ffffff` set the text color
+
+- `TOGGLE_COLOR: #888888` set the toggle button color
+
+- `SHOW_GROUP: TRUE` show group if the component is part of the current active group (default FALSE)
+
+**Data**:
