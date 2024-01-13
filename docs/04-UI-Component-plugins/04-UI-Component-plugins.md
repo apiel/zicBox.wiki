@@ -59,7 +59,7 @@ Encoder2 is used to display current audio plugin value for a given parameter.
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Play.png" />
 
-Play component toggle play and stop.
+Play component toggle play and pause, or stop on long press.
 
 
 - `BACKGROUND_COLOR: #000000` set background color
