@@ -1,6 +1,6 @@
 **[01-Getting-started](https://github.com/apiel/zicBox/wiki/01-Getting-started)**
  > [Installation](https://github.com/apiel/zicBox/wiki/01-Getting-started#installation)
-
+ >
  > [Configuration](https://github.com/apiel/zicBox/wiki/01-Getting-started#configuration)
 
 [02-Audio-host](https://github.com/apiel/zicBox/wiki/02-Audio-host)
