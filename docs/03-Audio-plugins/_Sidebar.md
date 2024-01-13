@@ -2,8 +2,9 @@
 
 [02-Audio-host](https://github.com/apiel/zicBox/wiki/02-Audio-host)
 
-**[03-Audio-plugins](https://github.com/apiel/zicBox/wiki/03-Audio-plugins)** <
+**[03-Audio-plugins](https://github.com/apiel/zicBox/wiki/03-Audio-plugins)**
  > [Sequencer](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#sequencer)
+
  > [Tempo](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#tempo)
 
 [04-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins)

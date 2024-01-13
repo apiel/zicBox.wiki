@@ -4,9 +4,11 @@
 
 [03-Audio-plugins](https://github.com/apiel/zicBox/wiki/03-Audio-plugins)
 
-**[04-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins)** <
+**[04-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins)**
  > [Button](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#button)
+
  > [Encoder2](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#encoder2)
+
  > [Play](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#play)
 
 [05-Controller-plugins](https://github.com/apiel/zicBox/wiki/05-Controller-plugins)
