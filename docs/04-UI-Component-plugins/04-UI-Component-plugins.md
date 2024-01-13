@@ -21,7 +21,7 @@ Push button component that trigger an action when pressed and released.
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Encoder2.png" />
 
-Encoders are used to control values.
+Encoder2 is used to display current audio plugin value for a given parameter.
 
 
 - `VALUE: pluginName keyName` is used to set the value to control
@@ -65,3 +65,20 @@ Play component toggle play and stop.
 - `TEXT_COLOR: #FFFFFF` set text color
 
 - `ICON_COLOR: #AAAAAA` set value color
+
+## Sample
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Sample.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Sample2.png" />
+
+Sample is used to display an audio sample, sustain position, and start/end position.
+The little green dot are the current playing positions of the sample.
+
+
+- `COLOR: #FFFFFF` set color of the waveform
+
+- `BACKGROUND_COLOR: #000000` set background color
+
+- `KEYS: BROWSER START END SUSTAIN LENGTH` set the key parameter to use from plugin
+
+- `AUDIO_PLUGIN: pluginName bufferDataId` set the plugin to use from plugin
