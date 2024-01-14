@@ -59,7 +59,7 @@ Encoder2 is used to display current audio plugin value for a given parameter.
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/GridSequencer.png" />
 
-Can handle 1 sequencer per track.
+Can handle sequencer per track.
 
 
 ## Monitoring
@@ -70,6 +70,25 @@ Monitoring component show the current CPU usage.
 
 
 - `COLOR: #999999` set component color
+
+## Pad
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pad.png" />
+
+XY pad component, allows to control two audio plugin value parameters.
+
+
+`VALUE_X: pluginName key` set X value to update on audio plugin parameter
+
+`VALUE_Y: pluginName key` set Y value to update on audio plugin parameter
+
+`HOLD_VALUE: true|false` set if the value should be held or not
+
+`RELEASE_X: value` X value set when pad is released
+
+`RELEASE_Y: value` Y value set when pad is released
+
+`COLOR: color` set the color of the pad
 
 ## Play
 
@@ -106,6 +125,15 @@ The little green dot are the current playing positions of the sample.
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SequencerBar.png" />
 
 Make minimal representation of the sequencer.
+
+
+- `COLOR: #999999` set component color
+
+## Sequencer
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Sequencer.png" />
+
+Advanced sequencer interface.
 
 
 - `COLOR: #999999` set component color
