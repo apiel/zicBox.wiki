@@ -7,8 +7,10 @@
 **04-UI-Component-plugins**
  - [Button](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#button)
  - [Encoder2](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#encoder2)
+ - [Monitoring](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#monitoring)
  - [Play](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#play)
  - [Sample](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sample)
+ - [SequencerBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sequencerbar)
  - [Toggle](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#toggle)
 
 [05-Controller-plugins](https://github.com/apiel/zicBox/wiki/05-Controller-plugins)

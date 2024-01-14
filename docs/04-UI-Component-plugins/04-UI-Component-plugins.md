@@ -55,6 +55,15 @@ Encoder2 is used to display current audio plugin value for a given parameter.
 
 - `FONT_UNIT_SIZE: 12` set the unit font size
 
+## Monitoring
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Monitoring.png" />
+
+Monitoring component show the current CPU usage.
+
+
+- `COLOR: #999999` set component color
+
 ## Play
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Play.png" />
@@ -84,6 +93,15 @@ The little green dot are the current playing positions of the sample.
 - `KEYS: BROWSER START END SUSTAIN LENGTH` set the key parameter to use from plugin
 
 - `AUDIO_PLUGIN: pluginName bufferDataId` set the plugin to use from plugin
+
+## SequencerBar
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SequencerBar.png" />
+
+Make minimal representation of the sequencer.
+
+
+- `COLOR: #999999` set component color
 
 ## Toggle
 
