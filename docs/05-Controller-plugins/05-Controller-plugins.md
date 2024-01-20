@@ -7,3 +7,20 @@ DEVICE: Arduino Leonardo:Arduino Leonardo MIDI 1
 ```
 
 Some controller can get extra configuration. Any `KEY: VALUE` following `PLUGIN_CONTROLLER: ` will be forwarded to the controller. In this example, we say to the controller to load the midi device `Arduino Leonardo:Arduino Leonardo MIDI 1`.
+
+
+## NeotrellisController
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/NeotrellisController.png" />
+
+Keypad interface using [Adafruit Neotrellis M4](https://learn.adafruit.com/adafruit-neotrellis-m4/overview).
+
+
+- `SERIAL: /dev/ttyACM0` open connection using serial port
+
+## KeypadInterface
+
+Keypad interface define how to handle keypad events.
+
+
+- `KEYMAP: pluginName action param` set default keymap

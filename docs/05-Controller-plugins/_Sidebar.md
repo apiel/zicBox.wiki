@@ -7,3 +7,5 @@
 [04-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins)
 
 **05-Controller-plugins**
+ - [NeotrellisController](https://github.com/apiel/zicBox/wiki/05-Controller-plugins#neotrelliscontroller)
+ - [KeypadInterface](https://github.com/apiel/zicBox/wiki/05-Controller-plugins#keypadinterface)
