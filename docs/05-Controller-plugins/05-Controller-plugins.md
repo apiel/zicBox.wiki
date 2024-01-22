@@ -17,10 +17,3 @@ Keypad interface using [Adafruit Neotrellis M4](https://learn.adafruit.com/adafr
 
 
 - `SERIAL: /dev/ttyACM0` open connection using serial port
-
-## KeypadInterface
-
-Keypad interface define how to handle keypad events.
-
-
-- `KEYMAP: pluginName action param` set default keymap

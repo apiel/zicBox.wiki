@@ -162,3 +162,12 @@ Toggle an audio plugin value parameter between his minimum and maximum value.
 - `SHOW_GROUP: TRUE` show group if the component is part of the current active group (default FALSE)
 
 **Data**:
+
+
+
+## KeypadLayout
+
+Some components might want to use a keypad layout.
+
+
+- `KEYMAP: pluginName action param`

@@ -1,5 +1,3 @@
-[--`KEYMAP:-pluginName-action-param`-set-default-keymap](https://github.com/apiel/zicBox/wiki/--`KEYMAP:-pluginName-action-param`-set-default-keymap)
-
 [01-Getting-started](https://github.com/apiel/zicBox/wiki/01-Getting-started)
 
 [02-Audio-host](https://github.com/apiel/zicBox/wiki/02-Audio-host)
@@ -7,15 +5,6 @@
 [03-Audio-plugins](https://github.com/apiel/zicBox/wiki/03-Audio-plugins)
 
 **04-UI-Component-plugins**
- - [Button](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#button)
- - [Encoder2](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#encoder2)
- - [GridSequencer](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#gridsequencer)
- - [Monitoring](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#monitoring)
- - [Pad](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#pad)
- - [Play](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#play)
- - [Sample](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sample)
- - [SequencerBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sequencerbar)
- - [Sequencer](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sequencer)
- - [Toggle](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#toggle)
+ - [KeypadLayout](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#keypadlayout)
 
 [05-Controller-plugins](https://github.com/apiel/zicBox/wiki/05-Controller-plugins)

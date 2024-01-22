@@ -1,5 +1,3 @@
-[--`KEYMAP:-pluginName-action-param`-set-default-keymap](https://github.com/apiel/zicBox/wiki/--`KEYMAP:-pluginName-action-param`-set-default-keymap)
-
 **01-Getting-started**
  - [Installation](https://github.com/apiel/zicBox/wiki/01-Getting-started#installation)
  - [Configuration](https://github.com/apiel/zicBox/wiki/01-Getting-started#configuration)
