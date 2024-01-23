@@ -175,7 +175,7 @@ And in `/etc/rc.local` add `fbcp&` before exit 0. Note that you must add "&" to 
 
 ZicPad is an advance hardware version of ZicBox with a big touch screen, 12 encoders and a 4x12 RGB keypad.
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/hardware/ZicPad/zicpad.jpg" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/hardware/ZicPad/zicpad.png" />
 
 ### Material
 
