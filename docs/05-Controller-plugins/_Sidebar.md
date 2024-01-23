@@ -8,3 +8,5 @@
 
 **05-Controller-plugins**
  - [NeotrellisController](https://github.com/apiel/zicBox/wiki/05-Controller-plugins#neotrelliscontroller)
+
+[06-Hardware](https://github.com/apiel/zicBox/wiki/06-Hardware)

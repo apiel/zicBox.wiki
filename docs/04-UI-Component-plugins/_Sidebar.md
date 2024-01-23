@@ -8,3 +8,5 @@
  - [KeypadLayout](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#keypadlayout)
 
 [05-Controller-plugins](https://github.com/apiel/zicBox/wiki/05-Controller-plugins)
+
+[06-Hardware](https://github.com/apiel/zicBox/wiki/06-Hardware)
