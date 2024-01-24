@@ -80,6 +80,8 @@ Can handle sequencer per track.
 
 - `FIRST_COLUMN_WIDTH: width` to specify the width of the first column (track column)
 
+- `KEYPAD_LAYOUT: layout` inititates a keypad layout
+
 ## Monitoring
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Monitoring.png" />
