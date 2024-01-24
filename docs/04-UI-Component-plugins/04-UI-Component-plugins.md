@@ -80,6 +80,8 @@ Can handle sequencer per track.
 
 - `layout` to select a layout: `KEYMAP: 1 layout 2` will select layout 2 when key 1 is pressed. The numeric id of the layout corresponds to the order of initialization.
 
+- `none` to disable keypad button: `KEYMAP: 1 none` will disable the button 1.
+
 **Configs**:
 
 - `FIRST_COLUMN_WIDTH: width` to specify the width of the first column (track column)
