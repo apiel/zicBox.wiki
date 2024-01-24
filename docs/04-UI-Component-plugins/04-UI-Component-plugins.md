@@ -76,11 +76,17 @@ Can handle sequencer per track.
 
 - `clip` to select clip: `KEYMAP: 1 clip` will select clip when key 1 is pressed.
 
+- `step` to update a step: `KEYMAP: 1 step 4` will update step 4 when key 1 is pressed.
+
+- `layout` to select a layout: `KEYMAP: 1 layout 2` will select layout 2 when key 1 is pressed. The numeric id of the layout corresponds to the order of initialization.
+
 **Configs**:
 
 - `FIRST_COLUMN_WIDTH: width` to specify the width of the first column (track column)
 
 - `KEYPAD_LAYOUT: layout` inititates a keypad layout
+
+- `SELECTED_LAYOUT: name` to change the selected keypad layout. By default the last initiated keypad layout is selected.
 
 ## Monitoring
 
