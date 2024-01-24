@@ -62,6 +62,24 @@ Encoder2 is used to display current audio plugin value for a given parameter.
 Can handle sequencer per track.
 
 
+**Keyboard actions**:
+
+- `track` to select track number: `KEYMAP: 1 track 2` will select track 2 when key 1 is pressed.
+
+- `param` to select parameter number: `KEYMAP: 1 param 2 20` will select parameter 2 when key 1 is pressed. Color must be specified, in this example color is 20.
+
+- `row` to select row number: `KEYMAP: 1 row -1` will decrement the current row selection when key 1 is pressed.
+
+- `col` to select column number: `KEYMAP: 1 col -1` will decrement the current column selection when key 1 is pressed.
+
+- `master` to select master track: `KEYMAP: 1 master` will select master when key 1 is pressed.
+
+- `clip` to select clip: `KEYMAP: 1 clip` will select clip when key 1 is pressed.
+
+**Configs**:
+
+- `FIRST_COLUMN_WIDTH: width` to specify the width of the first column (track column)
+
 ## Monitoring
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Monitoring.png" />
