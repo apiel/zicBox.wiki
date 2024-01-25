@@ -60,6 +60,10 @@ Encoder2 is used to display current audio plugin value for a given parameter.
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/GridSequencer.png" />
 
 Can handle sequencer per track.
+The component is expecting to have a sequencer audio plugin called `Sequencer` on the 12 first tracks.
+
+> TODO make sequencer plugin name configurable
+> TODO make track configurable
 
 
 **Keyboard actions**:
