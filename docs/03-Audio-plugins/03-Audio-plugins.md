@@ -2,6 +2,33 @@
 ZicHost take care to load and handle audio plugins. Each plugins have access to the 32 audio tracks buffer to manipulate them. Those plugins are called in loop in the same order as they have been instanciated. A plugin can be loaded multiple times under a different name, see `AUDIO_PLUGIN` configuration in previous section.
 
 
+## Mixer
+
+Mixer audio plugin is used to mix tracks together.
+
+- `Mixer4` is a 4-track mixer.
+- `Mixer8` is a 8-track mixer.
+- `Mixer12` is a 12-track mixer.
+
+
+By default, the mixing output goes to track 0.
+
+And input tracks start at 1, then 2, 3, ....
+
+**Config**:
+
+- `TRACK_1: 1` to set track input 1 on track buffer 1.
+
+- `TRACK_2: 2` to set track input 2 on track buffer 2.
+
+- ...
+
+- `TRACK_TARGET: 0` to set output to track 0.
+
+- `DIVIDER: 0.5` to set a custom divider. By default, divider equals 1 divided by the number of tracks.
+
+- `VALUE_1: 0.5` to set track 1 volume to 50%.
+
 ## Sequencer
 
 Sequencer audio module can be used to sequence another audio plugin on 32 steps. Each step can be triggered by a condition:
