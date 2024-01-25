@@ -63,8 +63,8 @@ Can handle sequencer per track.
 The component is expecting to have a sequencer audio plugin called `Sequencer` on the 12 first tracks.
 
 > [!NOTE]
-> - [ ] `TODO` make sequencer plugin name configurable
-> - [ ] `TODO` make track configurable
+> - `TODO` make sequencer plugin name configurable
+> - `TODO` make track configurable
 
 
 **Keyboard actions**:
