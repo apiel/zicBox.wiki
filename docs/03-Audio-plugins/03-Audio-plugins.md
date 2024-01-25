@@ -2,6 +2,132 @@
 ZicHost take care to load and handle audio plugins. Each plugins have access to the 32 audio tracks buffer to manipulate them. Those plugins are called in loop in the same order as they have been instanciated. A plugin can be loaded multiple times under a different name, see `AUDIO_PLUGIN` configuration in previous section.
 
 
+## AudioInputAlsa
+
+AudioInputAlsa plugin is used to read audio input from ALSA.
+
+**Value**:
+- `DEVICE: name` to set input device name. If not defined, default device will be used.
+
+
+## AudioInputPulse
+
+AudioInputPulse plugin is used to read audio input from PulseAudio.
+
+**Value**:
+- `DEVICE: name` to set input device name. If not defined, default device will be used.
+
+
+## AudioOutputAlsa
+
+AudioOutputAlsa plugin is used to write audio output to ALSA.
+
+**Value**:
+- `DEVICE: name` to set output device name. If not defined, default device will be used.
+
+
+## AudioOutputPulse
+
+AudioOutputPulse plugin is used to write audio output to PulseAudio.
+
+**Value**:
+- `DEVICE: name` to set output device name. If not defined, default device will be used.
+
+
+## EffectDelay
+
+EffectDelay plugin is used to apply delay or reverb effect on audio buffer.
+
+> [!NOTE]
+> - `TODO` load/save different kind of delay and reverb from a config file
+> - `TODO` add lfo on time ratio
+
+
+**Values**:
+
+- Delay has 8 voices
+
+- `AMPLITUDE_0` to set amplitude on voice 0.
+
+- `AMPLITUDE_1` to set amplitude on voice 1.
+
+- ...
+
+- `FEEDBACK_0` to set feedback on voice 0.
+
+- `FEEDBACK_1` to set feedback on voice 1.
+
+- ...
+
+- `SEC_0` to set time ratio for voice 0.
+
+- `SEC_1` to set time ratio for voice 1.
+
+- ...
+
+- `TIME_RATIO` to modulate time ratio for all voices.
+
+- `MASTER_AMPLITUDE` to set master amplitude.
+
+- `CUTOFF` to set cutoff on delay buffer.
+
+- `RESONANCE` to set resonance on delay buffer.
+
+- `MODE` to set filter mode.
+
+## EffectDistortion
+
+EffectDistortion plugin is used to apply distortion effect on audio buffer.
+
+
+**Values**:
+
+- `DRIVE` to set drive.
+
+## EffectFilterMultiMode
+
+EffectFilterMultiMode plugin is used to apply filter effect on audio buffer.
+Cutoff frequency will switch from low pass filter to high pass filter when reaching 50%.
+
+
+**Values**:
+
+- `CUTOFF` to set cutoff frequency and switch between low and high pass filter.
+
+- `RESONANCE` to set resonance.
+
+## EffectFilterMultiModeMoog
+
+EffectFilterMultiModeMoog plugin is used to apply a simulation of the Moog filter on audio buffer.
+Cutoff frequency will switch from low pass filter to high pass filter when reaching 50%.
+
+
+**Values**:
+
+- `CUTOFF` to set cutoff frequency and switch between low and high pass filter.
+
+- `RESONANCE` to set resonance.
+
+## EffectGainVolume
+
+EffectGainVolume plugin is used to apply gain and volume on audio buffer.
+
+
+**Values**:
+
+- `VOLUME` to set volume.
+
+- `GAIN` to set gain.
+
+## EffectSampleRateReducer
+
+EffectSampleRateReducer plugin is used to reduce sample rate on audio buffer.
+
+
+**Values**:
+
+- `SAMPLE_STEP` to set sample step reduction.
+
 ## Mixer
 
 Mixer audio plugin is used to mix tracks together.
@@ -14,6 +140,20 @@ Mixer audio plugin is used to mix tracks together.
 By default, the mixing output goes to track 0.
 
 And input tracks start at 1, then 2, 3, ....
+
+**Value**:
+
+- `TRACK_1` to set volume on track 1, min = 0.0, max = 100.
+
+- `TRACK_2` to set volume on track 2.
+
+- ...
+
+- `MUTE_1` to mute track 1, `0.0` to unmute, `1.0` to mute.
+
+- `MUTE_2` to mute track 2.
+
+- ...
 
 **Config**:
 
@@ -56,7 +196,7 @@ Sequencer audio module can be used to sequence another audio plugin on 32 steps.
 - `99%` - 99% probability
 
 
-### Values
+**Values**:
 
 - `DETUNE` detuning all playing step notes by semitones
 
@@ -75,6 +215,13 @@ Sequencer audio module can be used to sequence another audio plugin on 32 steps.
 - `STEP_NOTE` set selected step note
 
 - `STEP_ENABLED` toggle selected step
+
+## SerializeTrack
+
+SerializeTrack plugin is used to serialize track on disk. It will scan all the plugins on the given track and save them on disk.
+
+
+- `FILEPATH` to set filepath. By default it is `serialized/track.cfg`.
 
 ## Tempo
 

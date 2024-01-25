@@ -3,8 +3,19 @@
 [02-Audio-host](https://github.com/apiel/zicBox/wiki/02-Audio-host)
 
 **03-Audio-plugins**
+ - [AudioInputAlsa](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#audioinputalsa)
+ - [AudioInputPulse](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#audioinputpulse)
+ - [AudioOutputAlsa](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#audiooutputalsa)
+ - [AudioOutputPulse](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#audiooutputpulse)
+ - [EffectDelay](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectdelay)
+ - [EffectDistortion](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectdistortion)
+ - [EffectFilterMultiMode](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectfiltermultimode)
+ - [EffectFilterMultiModeMoog](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectfiltermultimodemoog)
+ - [EffectGainVolume](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectgainvolume)
+ - [EffectSampleRateReducer](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectsampleratereducer)
  - [Mixer](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#mixer)
  - [Sequencer](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#sequencer)
+ - [SerializeTrack](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#serializetrack)
  - [Tempo](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#tempo)
 
 [04-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins)
