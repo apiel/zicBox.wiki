@@ -103,6 +103,8 @@ The component is expecting:
 
 - `SELECTED_LAYOUT: name` to change the selected keypad layout. By default the last initiated keypad layout is selected.
 
+- `TRACK_PAGE_COUNT: count` to specify the number of track pages. By default it is 2.`
+
 ## Monitoring
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Monitoring.png" />
