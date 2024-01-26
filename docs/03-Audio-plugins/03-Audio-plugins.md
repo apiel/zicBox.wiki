@@ -263,10 +263,10 @@ A good example is the sequencer.
 > - `TODO` select between internal vs midi clock
 
 
-### Values
+**Values**:
 
 - `BPM` in beats per minute
 
-### Config file
+**Config**:
 
 - `BPM: 120.0` to set default beat per minute
