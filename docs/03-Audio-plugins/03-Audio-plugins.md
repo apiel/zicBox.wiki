@@ -221,6 +221,17 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 
 - `FILEPATH` to set filepath. By default it is `serialized/track.cfg`.
 
+## SynthSample
+
+SynthSample is a plugin to play samples.
+
+
+**Config**:
+
+- `SAMPLES_FOLDER` set samples folder path.
+
+- `VOICE_ALLOW_SAME_NOTE: false` toggle voice playing the same note. If true, same note can be played at the same time on different voices. Default is `true`.
+
 ## Tempo
 
 Tempo audio module is responsible for clocking events. The main purpose is to send clock events to other plugins.

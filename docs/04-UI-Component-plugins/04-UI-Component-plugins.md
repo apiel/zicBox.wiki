@@ -72,6 +72,7 @@ The component is expecting:
 > - `TODO` touch could be used to move up/down/left/right
 > - `TODO` save single track clip under a given name
 > - `TODO` load a specific track clip
+> - `TODO` when sequencer status is `next`, track should blink
 
 
 **Keyboard actions**:
