@@ -202,8 +202,6 @@ Sequencer audio module can be used to sequence another audio plugin on 32 steps.
 
 - `PATTERN` select the pattern to play
 
-- `PLAY_STOP` toggle play/stop event
-
 - `SELECTED_STEP` select the step to edit
 
 - `STEP_VELOCITY` set selected step velocity
