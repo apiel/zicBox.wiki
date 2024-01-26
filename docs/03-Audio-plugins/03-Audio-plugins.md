@@ -226,11 +226,33 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 SynthSample is a plugin to play samples.
 
 
+**Values**:
+
+- `START` set the start position of the sample
+
+- `END` set the end position of the sample
+
+- `SUSTAIN_POSITION` set the position of the sustain
+
+- `SUSTAIN_LENGTH` set the length of the sustain
+
+- `SUSTAIN_RELEASE` set a delay before the sustain ends when note off is triggered
+
+- `DENSITY` set the density of the voice. Density is adding more voice (sub voice) with a little delay on each added sub voice
+
+- `DENSITY_DELAY` set the delay between each sub voice
+
+- `DENSITY_RANDOMIZE` set the density randomize. If randomize is set, the density starting delay is random and while change on each sustain loop.
+
+- `BROWSER` to browse between samples to play.
+
 **Config**:
 
 - `SAMPLES_FOLDER` set samples folder path.
 
 - `VOICE_ALLOW_SAME_NOTE: false` toggle voice playing the same note. If true, same note can be played at the same time on different voices. Default is `true`.
+
+- `BASE_NOTE: 52` set the base note. The base note is used to determine how many semitone must be added compare to the original sample. Default is `60` (middle C).
 
 ## Tempo
 
