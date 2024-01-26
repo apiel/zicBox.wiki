@@ -237,6 +237,9 @@ SynthSample is a plugin to play samples.
 Tempo audio module is responsible for clocking events. The main purpose is to send clock events to other plugins.
 A good example is the sequencer.
 
+> [!NOTE]
+> - `TODO` select between internal vs midi clock
+
 
 ### Values
 
