@@ -221,6 +221,20 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 
 - `FILEPATH` to set filepath. By default it is `serialized/track.cfg`.
 
+## SynthPd
+
+SynthPd is a plugin to play puredata patches.
+
+> [!NOTE]
+> - `TODO` process audio input, e.g. apply effect using PD
+
+
+**Values**:
+
+**Config**:
+
+- `OPEN_PD` open puredata patch.
+
 ## SynthSample
 
 SynthSample is a plugin to play samples.
