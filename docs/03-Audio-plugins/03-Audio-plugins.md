@@ -225,17 +225,21 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 
 SynthPd is a plugin to play puredata patches.
 
+Patch use midi input `notein` to trigger notes. To modulate parameters, you can either use midi cc `ctlin` or float message `r KEY_MSG`.
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/audio/SynthPd.png" />
+
 > [!NOTE]
 > - `TODO` process audio input, e.g. apply effect using PD
 
-
-**Values**:
 
 **Config**:
 
 - `OPEN_PD: filename` open puredata patch.
 
-- `ASSIGN_CC: cc name default_val` assign CC.
+- `ASSIGN_CC: cc label default_val` assign CC value to be sent to pd `ctlin cc`. To use value in the UI, use `CC_1`, `CC_2`, ...
+
+- `ASSIGN_FLOAT: key label default_val` assign float value to be sent to pd `r key`. To use value in the UI, use the key as reference. So if you pd receiver is `r FREQ`, then the config is `ASSIGN_FLOAT FREQ Frequency 440` and the value key is `FREQ`.
 
 ## SynthSample
 
