@@ -233,7 +233,9 @@ SynthPd is a plugin to play puredata patches.
 
 **Config**:
 
-- `OPEN_PD` open puredata patch.
+- `OPEN_PD: filename` open puredata patch.
+
+- `ASSIGN_CC: cc name default_val` assign CC.
 
 ## SynthSample
 
