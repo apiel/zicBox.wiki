@@ -105,6 +105,8 @@ The component is expecting:
 
 - `TRACK_PAGE_COUNT: count` to specify the number of track pages. By default it is 2.`
 
+- `TRACK_NAME: track_id name` to change the name of a track.`
+
 ## Monitoring
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Monitoring.png" />
