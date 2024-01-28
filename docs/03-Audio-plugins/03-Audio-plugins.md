@@ -219,7 +219,15 @@ Sequencer audio module can be used to sequence another audio plugin on 32 steps.
 SerializeTrack plugin is used to serialize track on disk. It will scan all the plugins on the given track and save them on disk.
 
 
+**Values:**
+
+- `VARIATION` switch between different track serialization varaitions (clip). WIP
+
+**Config**:
+
 - `FILEPATH` to set filepath. By default it is `serialized/track.cfg`.
+
+- `MAX_VARIATION` to set max variation. By default it is `12`.
 
 ## SynthPd
 
