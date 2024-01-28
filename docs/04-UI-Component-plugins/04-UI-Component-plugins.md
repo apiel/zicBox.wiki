@@ -107,6 +107,10 @@ The component is expecting:
 
 - `TRACK_NAME: track_id name` to change the name of a track.`
 
+- `TRACK_VIEW: track_id name` to set the view name of a track. By default it is `TrackParams_track_`
+
+- `STEP_VIEW: track_id name` to set the view name of step editing. By default it is `StepParams_track_`
+
 ## Monitoring
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Monitoring.png" />
