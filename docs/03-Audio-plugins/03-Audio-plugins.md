@@ -221,7 +221,7 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 
 **Values:**
 
-- `VARIATION` switch between different track serialization varaitions (clip). WIP
+- `VARIATION` switch between different track serialization varaitions (clip).
 
 - `EDIT_VARIATION` toggle to enable variation edit mode. If set to false variation will be read only. If set to true, every changes will be save before to switch to the next variation. Default is true.
 

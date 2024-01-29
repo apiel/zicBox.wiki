@@ -87,7 +87,7 @@ The component is expecting:
 
 - `master` to select master track: `KEYMAP: 1 master` will select master when key 1 is pressed.
 
-- `clip` to select clip: `KEYMAP: 1 clip` will select clip when key 1 is pressed.
+- `variation` to select variation: `KEYMAP: 1 variation` will select variation when key 1 is pressed.
 
 - `step` to update a step: `KEYMAP: 1 step 4` will update step 4 when key 1 is pressed.
 
