@@ -1,5 +1,5 @@
 
 <p align="center">
-    Previous: [01-Getting-started](https://github.com/apiel/zicBox/wiki/01-Getting-started) Next: [03-Audio-plugins](https://github.com/apiel/zicBox/wiki/03-Audio-plugins)
+    Previous: <a href="https://github.com/apiel/zicBox/wiki/01-Getting-started">01-Getting-started</a> Next: <a href="https://github.com/apiel/zicBox/wiki/03-Audio-plugins">03-Audio-plugins</a>
 </p>
     
