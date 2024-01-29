@@ -219,4 +219,4 @@ Toggle an audio plugin value parameter between his minimum and maximum value.
 Some components might want to use a keypad layout.
 
 
-- `KEYMAP: key action [param] [color]`
+- `KEYMAP: controllerName key action [param] [color]` Map an action to a controller key. Use `Keyboard` as `controllerName` to use computer keyboard.
