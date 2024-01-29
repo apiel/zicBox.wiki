@@ -223,11 +223,15 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 
 - `VARIATION` switch between different track serialization varaitions (clip). WIP
 
+- `EDIT_VARIATION` toggle to enable variation edit mode. If set to false variation will be read only. If set to true, every changes will be save before to switch to the next variation. Default is true.
+
 **Config**:
 
-- `FILEPATH` to set filepath. By default it is `serialized/track.cfg`.
+- `FILEPATH: filepath` to set filepath. By default it is `serialized/track.cfg`.
 
-- `MAX_VARIATION` to set max variation. By default it is `12`.
+- `MAX_VARIATION: 12` to set max variation. By default it is `12`.
+
+- `EDIT_VARIATION: true` toggle to enable variation edit mode. If set to false variation will be read only. If set to true, every changes will be save before to switch to the next variation. Default is true`
 
 ## SynthPd
 
