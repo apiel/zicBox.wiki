@@ -107,9 +107,9 @@ The component is expecting:
 
 - `TRACK_NAME: track_id name` to change the name of a track.`
 
-- `TRACK_VIEW: track_id name` to set the view name of a track. By default it is `TrackParams_track_`
+- `TRACK_VIEW: track_id name` to set the view name of a track. By default it is `TrackParams_track_1`, `TrackParams_track_2`, ...
 
-- `STEP_VIEW: track_id name` to set the view name of step editing. By default it is `StepParams_track_`
+- `STEP_VIEW: track_id name` to set the view name of step editing. By default it is `StepParams_track_1`, `StepParams_track_2`, ...
 
 ## Monitoring
 
