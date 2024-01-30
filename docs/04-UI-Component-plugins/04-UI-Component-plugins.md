@@ -77,23 +77,23 @@ The component is expecting:
 
 **Keyboard actions**:
 
-- `track` to select track number: `KEYMAP: 1 track 2` will select track 2 when key 1 is pressed.
+- `track` to select track number: `KEYMAP: Keypad 1 track 2` will select track 2 when key 1 is pressed.
 
-- `param` to select parameter number: `KEYMAP: 1 param 2 20` will select parameter 2 when key 1 is pressed. Color must be specified, in this example color is 20.
+- `param` to select parameter number: `KEYMAP: Keypad 1 param 2 20` will select parameter 2 when key 1 is pressed. Color must be specified, in this example color is 20.
 
-- `row` to select row number: `KEYMAP: 1 row -1` will decrement the current row selection when key 1 is pressed.
+- `row` to select row number: `KEYMAP: Keypad 1 row -1` will decrement the current row selection when key 1 is pressed.
 
-- `col` to select column number: `KEYMAP: 1 col -1` will decrement the current column selection when key 1 is pressed.
+- `col` to select column number: `KEYMAP: Keypad 1 col -1` will decrement the current column selection when key 1 is pressed.
 
-- `master` to select master track: `KEYMAP: 1 master` will select master when key 1 is pressed.
+- `master` to select master track: `KEYMAP: Keypad 1 master` will select master when key 1 is pressed.
 
-- `variation` to select variation: `KEYMAP: 1 variation` will select variation when key 1 is pressed.
+- `variation` to select variation: `KEYMAP: Keypad 1 variation` will select variation when key 1 is pressed.
 
-- `step` to update a step: `KEYMAP: 1 step 4` will update step 4 when key 1 is pressed.
+- `step` to update a step: `KEYMAP: Keypad 1 step 4` will update step 4 when key 1 is pressed.
 
-- `layout` to select a layout: `KEYMAP: 1 layout 2` will select layout 2 when key 1 is pressed. The numeric id of the layout corresponds to the order of initialization.
+- `layout` to select a layout: `KEYMAP: Keypad 1 layout 2` will select layout 2 when key 1 is pressed. The numeric id of the layout corresponds to the order of initialization.
 
-- `none` to disable keypad button: `KEYMAP: 1 none` will disable the button 1.
+- `none` to disable keypad button: `KEYMAP: Keypad 1 none` will disable the button 1.
 
 **Configs**:
 
@@ -160,6 +160,10 @@ Play component toggle play and pause, or stop on long press.
 Sample is used to display an audio sample, sustain position, and start/end position.
 The little green dot are the current playing positions of the sample.
 
+
+**Keyboard actions**:
+
+- `play` is used to play the sample. `KEYMAP: Keyboard 44 play 60` will trigger note on 60 when pressing space on keyboard.
 
 - `COLOR: #FFFFFF` set color of the waveform
 
