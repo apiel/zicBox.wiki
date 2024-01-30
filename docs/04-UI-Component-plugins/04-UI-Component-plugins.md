@@ -225,6 +225,8 @@ TBD.
 
 - `play` is used to play the sample. `KEYMAP: Keyboard 44 play 60` will trigger note on 60 when pressing space on keyboard.
 
+- `ENVELOP_DATA_ID: id` is the id of the envelope data.
+
 
 
 ## KeypadLayout
