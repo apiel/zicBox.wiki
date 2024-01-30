@@ -103,7 +103,7 @@ The component is expecting:
 
 - `SELECTED_LAYOUT: name` to change the selected keypad layout. By default the last initiated keypad layout is selected.
 
-- `TRACK_PAGE_COUNT: count` to specify the number of track pages. By default it is 2.`
+- `TRACK_PAGE_COUNT: track_id count` to specify the number of track pages. By default it is 2.`
 
 - `TRACK_NAME: track_id name` to change the name of a track.`
 
