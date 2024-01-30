@@ -216,6 +216,15 @@ Toggle an audio plugin value parameter between his minimum and maximum value.
 
 **Data**:
 
+## WaveComponent
+
+TBD.
+
+
+**Keyboard actions**:
+
+- `play` is used to play the sample. `KEYMAP: Keyboard 44 play 60` will trigger note on 60 when pressing space on keyboard.
+
 
 
 ## KeypadLayout
