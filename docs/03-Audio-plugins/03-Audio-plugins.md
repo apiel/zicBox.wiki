@@ -96,6 +96,8 @@ Cutoff frequency will switch from low pass filter to high pass filter when reach
 
 - `RESONANCE` to set resonance.
 
+- `DRIVE` to set drive.
+
 ## EffectFilterMultiModeMoog
 
 EffectFilterMultiModeMoog plugin is used to apply a simulation of the Moog filter on audio buffer.
