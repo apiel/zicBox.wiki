@@ -218,12 +218,18 @@ Toggle an audio plugin value parameter between his minimum and maximum value.
 
 ## WaveComponent
 
-TBD.
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Wave.png" />
+
+WaveComponent will display the represention of a waveform and associated modulation envelope.
 
 
 **Keyboard actions**:
 
 - `play` is used to play the sample. `KEYMAP: Keyboard 44 play 60` will trigger note on 60 when pressing space on keyboard.
+
+- `COLOR: #FFFFFF` set color of the waveform
+
+- `BACKGROUND_COLOR: #000000` set background color
 
 - `ENVELOP_DATA_ID: id` is the id of the envelope data.
 
