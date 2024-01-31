@@ -233,6 +233,8 @@ WaveComponent will display the represention of a waveform and associated modulat
 
 - `ENVELOP_DATA_ID: id` is the id of the envelope data.
 
+- `PLUGIN: plugin_name` set plugin target
+
 
 
 ## KeypadLayout
