@@ -250,6 +250,8 @@ Synth engine to generate drum sounds using wavetables.
 
 - `DURATION` set the duration of the envelop.
 
+- `ENV_FREQ_START` set the frequence value when the envelop start.
+
 ## SynthPd
 
 SynthPd is a plugin to play puredata patches.
