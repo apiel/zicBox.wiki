@@ -64,6 +64,8 @@ The component is expecting:
 - to have a sequencer audio plugin called `Sequencer` on 12 tracks.
 - to have mixer audio plugin called `Mixer`
 
+[GridSequencerComponent.webm](https://github.com/apiel/zicBox/assets/5873198/b1a718b8-0f63-4be6-966b-703b84213720)
+
 > [!NOTE]
 > - `TODO` switch clip/variation
 > - `TODO` keypad action to toggle page views. E.g.: track view might have more parameter than the one visible on a single views. We need a way to be able to toggle between parameter views.
