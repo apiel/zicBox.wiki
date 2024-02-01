@@ -237,6 +237,8 @@ WaveComponent will display the represention of a waveform and associated modulat
 
 - `PLUGIN: plugin_name` set plugin target
 
+- `NAME: key` set key to get name from wave
+
 
 
 ## KeypadLayout
