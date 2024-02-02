@@ -250,6 +250,12 @@ Synth engine to generate bass sounds.
 
 - `DECAY_TIME` set the decay time percentage base on the total duration.
 
+- `CUTOFF` to set cutoff frequency and switch between low and high pass filter.
+
+- `RESONANCE` to set resonance.
+
+- `DRIVE` to set drive.
+
 ## SynthKick23
 
 Synth engine to generate drum sounds using wavetables.
