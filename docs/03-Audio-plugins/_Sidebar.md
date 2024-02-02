@@ -16,6 +16,7 @@
  - [Mixer](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#mixer)
  - [Sequencer](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#sequencer)
  - [SerializeTrack](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#serializetrack)
+ - [SynthBass](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthbass)
  - [SynthKick23](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthkick23)
  - [SynthPd](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthpd)
  - [SynthSample](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthsample)

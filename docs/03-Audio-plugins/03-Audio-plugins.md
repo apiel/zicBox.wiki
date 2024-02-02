@@ -235,6 +235,21 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 
 - `EDIT_VARIATION: true` toggle to enable variation edit mode. If set to false variation will be read only. If set to true, every changes will be save before to switch to the next variation. Default is true`
 
+## SynthBass
+
+Synth engine to generate bass sounds.
+
+
+**Values**:
+
+- `PITCH` set the pitch.
+
+- `DURATION` set the duration of the envelop.
+
+- `DECAY_LEVEL` set the decay level.
+
+- `DECAY_TIME` set the decay time percentage base on the total duration.
+
 ## SynthKick23
 
 Synth engine to generate drum sounds using wavetables.
