@@ -252,7 +252,9 @@ Synth engine to generate bass sounds.
 
 - `RESONANCE` to set resonance.
 
-- `STEP_FREQ` set how many steps increment the saw on each sample.
+- `STEP_FREQ` set how much the saw waveform ramp up increases on each sample.
+
+- `STAIRCASE` set how much the saw waveform morph to staircase.
 
 ## SynthKick23
 
