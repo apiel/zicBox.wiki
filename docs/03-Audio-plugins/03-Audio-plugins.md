@@ -252,6 +252,8 @@ Synth engine to generate bass sounds.
 
 - `RESONANCE` to set resonance.
 
+- `STEP_FREQ` set how many steps increment the saw on each sample.
+
 ## SynthKick23
 
 Synth engine to generate drum sounds using wavetables.
