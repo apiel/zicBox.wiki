@@ -256,6 +256,8 @@ Synth engine to generate bass sounds.
 
 - `STAIRCASE` set how much the saw waveform morph to staircase.
 
+- `NOISE` set the noise level.
+
 ## SynthKick23
 
 Synth engine to generate drum sounds using wavetables.
