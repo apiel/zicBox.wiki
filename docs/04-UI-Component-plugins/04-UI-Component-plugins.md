@@ -4,6 +4,8 @@ ZicBox load UI plugin, called component, and organize them by views. Those compo
 
 ## Button
 
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Button.png" />
+
 Push button component that trigger an action when pressed and released.
 
 
@@ -22,6 +24,16 @@ Push button component that trigger an action when pressed and released.
 - `ON_LONG_PRESS_RELEASE: action` is used to set an action when the button is released when long pressed  (where action can be the same as ON_PRESS)
 
 - `LABEL: label` is used to set the text of the button. [Icons](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#icons) can also be used, e.g.: `LABEL: &icon::play::filled`.
+
+- `COLOR: color` is used to set the color of the button.
+
+- `ICON_COLOR: color` is used to set the color of the button icon.
+
+- `BACKGROUND_COLOR: color` is used to set the background color of the button.
+
+- `PRESSED_BACKGROUND_COLOR: color` is used to set the background color of the button when pressed.
+
+- `FONT_SIZE: size` is used to set the font size of the button. Font size is also used to defined the height of the icon.
 
 ## Encoder2
 
