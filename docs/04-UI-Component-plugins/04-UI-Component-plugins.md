@@ -41,6 +41,8 @@ Push button component that trigger an action when pressed and released.
 
 - `ON_PRESS: &DATA pluginName dataId` send the data to the specified plugin when the button is pressed.
 
+- `ON_PRESS: &SHIFT true/false` set shift value.
+
 - `ON_PRESS: &AUDIO_EVENT id` send audio event when the button is pressed.
 
 - `STOP` to send stop event to all tracks
