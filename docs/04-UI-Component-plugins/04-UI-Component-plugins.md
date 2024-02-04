@@ -21,7 +21,7 @@ Push button component that trigger an action when pressed and released.
 
 - `ON_LONG_PRESS_RELEASE: action` is used to set an action when the button is released when long pressed  (where action can be the same as ON_PRESS)
 
-- `LABEL: label` is used to set the text of the button. Icon can also be used, e.g.: `LABEL: &icon::play::filled`.
+- `LABEL: label` is used to set the text of the button. [Icons](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#icons) can also be used, e.g.: `LABEL: &icon::play::filled`.
 
 ## Encoder2
 
@@ -247,7 +247,7 @@ WaveComponent will display the represention of a waveform and associated modulat
 
 
 
-## Icon
+## Icons
 
 List of icon used in plugin component:
 
