@@ -17,6 +17,12 @@ Push button component that trigger an action when pressed and released.
 
 - `ON_RELEASE: action` is used to set an action when the button is released  (where action can be the same as ON_PRESS)
 
+- `ON_LONG_PRESS: action` is used to set an action when the button is long pressed  (where action can be the same as ON_PRESS)
+
+- `ON_LONG_PRESS_RELEASE: action` is used to set an action when the button is released when long pressed  (where action can be the same as ON_PRESS)
+
+- `LABEL: label` is used to set the text of the button. Icon can also be used, e.g.: `LABEL: &icon::play::filled`.
+
 ## Encoder2
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Encoder2.png" />
@@ -240,6 +246,25 @@ WaveComponent will display the represention of a waveform and associated modulat
 - `NAME: key` set key to get name from wave
 
 
+
+## Icon
+
+List of icon used in plugin component:
+
+
+- `&icon::backspace`
+
+- `&icon::play`
+
+- `&icon::play::filled`
+
+- `&icon::stop`
+
+- `&icon::stop::filled`
+
+- `&icon::pause`
+
+- `&icon::pause::filled`
 
 ## KeypadLayout
 
