@@ -258,6 +258,8 @@ Synth engine to generate bass sounds.
 
 - `NOISE` set the noise level.
 
+- `CLIPPING` set the clipping level.
+
 ## SynthKick23
 
 Synth engine to generate drum sounds using wavetables.
