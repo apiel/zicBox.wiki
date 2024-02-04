@@ -9,19 +9,13 @@ ZicBox load UI plugin, called component, and organize them by views. Those compo
 Push button component that trigger an action when pressed and released.
 
 
-- `ON_PRESS: action` is used to set an action when the button is pressed
-    - `ON_PRESS: &SET_VIEW name` sets the specified view when the button is pressed
-    - `ON_PRESS: &NOTE_ON pluginName note velocity` send the note on the specified plugin when the button is pressed
-    - `ON_PRESS: &NOTE_OFF pluginName note` send the note off the specified plugin when the button is pressed
-    - `ON_PRESS: &DATA pluginName dataId` send the data to the specified plugin when the button is pressed
-    - `ON_PRESS: pluginName key value` sets the value of the specified plugin key when the button is pressed
+- `ON_PRESS: action` is used to set an action when the button is pressed, e.g: `ON_PRESS: &SET_VIEW name`.
 
+- `ON_RELEASE: action` is used to set an action when the button is released, e.g: `ON_RELEASE: &SET_VIEW name`.
 
-- `ON_RELEASE: action` is used to set an action when the button is released  (where action can be the same as ON_PRESS)
+- `ON_LONG_PRESS: action` is used to set an action when the button is long pressed.
 
-- `ON_LONG_PRESS: action` is used to set an action when the button is long pressed  (where action can be the same as ON_PRESS)
-
-- `ON_LONG_PRESS_RELEASE: action` is used to set an action when the button is released when long pressed  (where action can be the same as ON_PRESS)
+- `ON_LONG_PRESS_RELEASE: action` is used to set an action when the button is released when long pressed.
 
 - `LABEL: label` is used to set the text of the button. [Icons](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#icons) can also be used, e.g.: `LABEL: &icon::play::filled`.
 
@@ -34,6 +28,18 @@ Push button component that trigger an action when pressed and released.
 - `PRESSED_BACKGROUND_COLOR: color` is used to set the background color of the button when pressed.
 
 - `FONT_SIZE: size` is used to set the font size of the button. Font size is also used to defined the height of the icon.
+
+Actions:
+
+- `ON_PRESS: &SET_VIEW name` sets the specified view when the button is pressed.
+
+- `ON_PRESS: &NOTE_ON pluginName note velocity` send the note on the specified plugin when the button is pressed.
+
+- `ON_PRESS: &NOTE_OFF pluginName note` send the note off the specified plugin when the button is pressed.
+
+- `ON_PRESS: &DATA pluginName dataId` send the data to the specified plugin when the button is pressed.
+
+- `ON_PRESS: pluginName key value` sets the value of the specified plugin key when the button is pressed.
 
 ## Encoder2
 
