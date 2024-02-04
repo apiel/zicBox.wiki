@@ -279,6 +279,8 @@ Synth engine to generate drum sounds using wavetables.
 
 - `GAIN_CLIPPING` set the clipping level.
 
+- `NOISE` set the noise level.
+
 ## SynthPd
 
 SynthPd is a plugin to play puredata patches.
