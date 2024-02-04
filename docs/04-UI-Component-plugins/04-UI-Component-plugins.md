@@ -9,6 +9,8 @@ ZicBox load UI plugin, called component, and organize them by views. Those compo
 Push button component that trigger an action when pressed and released.
 
 
+**Config**:
+
 - `ON_PRESS: action` is used to set an action when the button is pressed, e.g: `ON_PRESS: &SET_VIEW name`.
 
 - `ON_RELEASE: action` is used to set an action when the button is released, e.g: `ON_RELEASE: &SET_VIEW name`.
@@ -29,7 +31,7 @@ Push button component that trigger an action when pressed and released.
 
 - `FONT_SIZE: size` is used to set the font size of the button. Font size is also used to defined the height of the icon.
 
-Actions:
+**Actions**:
 
 - `ON_PRESS: &SET_VIEW name` sets the specified view when the button is pressed.
 
@@ -40,6 +42,10 @@ Actions:
 - `ON_PRESS: &DATA pluginName dataId` send the data to the specified plugin when the button is pressed.
 
 - `ON_PRESS: pluginName key value` sets the value of the specified plugin key when the button is pressed.
+
+**Keyboard actions**:
+
+- `trigger` is used to trigger the button.
 
 ## Encoder2
 
