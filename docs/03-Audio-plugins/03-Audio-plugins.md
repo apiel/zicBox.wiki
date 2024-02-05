@@ -90,7 +90,7 @@ EffectDistortion plugin is used to apply distortion effect on audio buffer.
 
 - `DB` to set the clipping level threshold.
 
-- `ENABLE` to enable the effect.
+- `ENABLED` to enable the effect.
 
 ## EffectFilterMultiMode
 
