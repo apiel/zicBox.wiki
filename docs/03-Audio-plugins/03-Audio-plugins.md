@@ -93,9 +93,13 @@ EffectDistortion2 plugin is used to apply distortion effect on audio buffer.
 
 - `DRIVE` to set drive.
 
+- `DRIVE2` to set drive2.
+
 - `GAIN_RATIO` to set makeup gain.
 
 - `DB` to set the clipping level threshold.
+
+- `ENABLE` to enable the effect.
 
 ## EffectFilterMultiMode
 
