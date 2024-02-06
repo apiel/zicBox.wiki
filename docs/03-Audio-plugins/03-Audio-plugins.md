@@ -268,6 +268,17 @@ Synth engine to generate bass sounds.
 
 - `GAIN_CLIPPING` set the clipping level.
 
+## SynthFM
+
+Fm synth engine using 4 operators.
+
+Work in progress
+
+
+**Values**:
+
+- `PITCH` set the pitch.
+
 ## SynthKick23
 
 Synth engine to generate drum sounds using wavetables.
