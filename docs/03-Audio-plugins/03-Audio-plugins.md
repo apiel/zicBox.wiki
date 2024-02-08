@@ -279,6 +279,8 @@ Work in progress
 
 - `PITCH` set the pitch.
 
+- `ALGO` set the FM algorithm.
+
 ## SynthKick23
 
 Synth engine to generate drum sounds using wavetables.
