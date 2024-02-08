@@ -97,6 +97,8 @@ Encoder2 is used to display current audio plugin value for a given parameter.
 
 - `FONT_UNIT_SIZE: 12` set the unit font size
 
+- `FONT_VALUE_SIZE: 12` set the value font size
+
 ## GridSequencer
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/GridSequencer.png" />
