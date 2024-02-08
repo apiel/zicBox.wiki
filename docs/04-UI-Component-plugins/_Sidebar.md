@@ -11,6 +11,7 @@
  - [Monitoring](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#monitoring)
  - [Pad](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#pad)
  - [Play](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#play)
+ - [RectComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#rectcomponent)
  - [Sample](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sample)
  - [SequencerBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sequencerbar)
  - [Sequencer](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sequencer)

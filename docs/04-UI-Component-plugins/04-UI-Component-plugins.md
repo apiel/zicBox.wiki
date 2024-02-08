@@ -196,6 +196,17 @@ Play component toggle play and pause, or stop on long press.
 
 - `ICON_COLOR: #AAAAAA` set value color
 
+## RectComponent
+
+Draw a rectangle on the view. Can be use to group elements together.
+
+
+- `BACKGROUND` set the background color and activate background drawing.
+
+- `BORDER` set the border color and activate border drawing.
+
+- `RADIUS` set the radius of the rounded corners.
+
 ## Sample
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Sample.png" />
