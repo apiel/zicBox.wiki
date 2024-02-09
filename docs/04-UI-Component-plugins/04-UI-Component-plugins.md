@@ -99,6 +99,15 @@ Encoder2 is used to display current audio plugin value for a given parameter.
 
 - `FONT_VALUE_SIZE: 12` set the value font size
 
+## FmAlgoComponent
+
+Show a FM algorithm and change them.
+
+
+- `COLOR: #FFFFFF` set the text color.
+
+- `BACKGROUND_COLOR: #333333` set the background color.
+
 ## GridSequencer
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/GridSequencer.png" />

@@ -7,6 +7,7 @@
 **04-UI-Component-plugins**
  - [Button](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#button)
  - [Encoder2](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#encoder2)
+ - [FmAlgoComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#fmalgocomponent)
  - [GridSequencer](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#gridsequencer)
  - [Monitoring](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#monitoring)
  - [Pad](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#pad)
