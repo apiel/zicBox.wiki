@@ -101,6 +101,19 @@ Encoder2 is used to display current audio plugin value for a given parameter.
 
 ## FmAlgoComponent
 
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo1.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo2.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo3.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo4.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo5.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo6.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo7.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo8.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo9.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo10.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo11.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo12.png" />
+
 Show a FM algorithm and change them.
 
 
