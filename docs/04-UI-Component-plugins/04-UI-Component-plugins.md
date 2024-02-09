@@ -108,6 +108,12 @@ Show a FM algorithm and change them.
 
 - `BACKGROUND_COLOR: #333333` set the background color.
 
+- `VALUE: pluginName keyName` is used to set the value to control.
+
+- `ENCODER_ID: 0` is used to set the encoder id that will interract with this component.
+
+- `DATA_ID: 0` is used to set the data id that will return the current algorithm layout.
+
 ## GridSequencer
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/GridSequencer.png" />
