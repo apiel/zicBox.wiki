@@ -201,11 +201,11 @@ Play component toggle play and pause, or stop on long press.
 Draw a rectangle on the view. Can be use to group elements together.
 
 
-- `BACKGROUND` set the background color and activate background drawing.
+- `BACKGROUND: #333333` set the background color and activate background drawing.
 
-- `BORDER` set the border color and activate border drawing.
+- `BORDER: #333333` set the border color and activate border drawing.
 
-- `RADIUS` set the radius of the rounded corners.
+- `RADIUS: 15` set the radius of the rounded corners.
 
 ## Sample
 
@@ -247,6 +247,21 @@ Advanced sequencer interface.
 
 
 - `COLOR: #999999` set component color
+
+## TextComponent
+
+Draw a text on the view.
+
+
+- `TEXT: Hello World` set the text.
+
+- `COLOR: #FFFFFF` set the text color. Default is white.
+
+- `FONT_SIZE: 10` set the font size. Default is 12.
+
+- `ALIGN: left` set the text align. Default is center.
+
+- `BOLD: true` set bold text.
 
 ## Toggle
 

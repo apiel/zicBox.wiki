@@ -15,6 +15,7 @@
  - [Sample](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sample)
  - [SequencerBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sequencerbar)
  - [Sequencer](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sequencer)
+ - [TextComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#textcomponent)
  - [Toggle](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#toggle)
  - [WaveComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#wavecomponent)
  - [Icons](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#icons)
