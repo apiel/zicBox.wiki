@@ -69,12 +69,6 @@ EffectDelay plugin is used to apply delay or reverb effect on audio buffer.
 
 - `MASTER_AMPLITUDE` to set master amplitude.
 
-- `CUTOFF` to set cutoff on delay buffer.
-
-- `RESONANCE` to set resonance on delay buffer.
-
-- `MODE` to set filter mode.
-
 - `VOICE_EDIT` select the step to edit
 
 - `VOICE_AMPLITUDE` to set amplitude on selected voice.
@@ -82,6 +76,12 @@ EffectDelay plugin is used to apply delay or reverb effect on audio buffer.
 - `VOICE_FEEDBACK` to set feedback on selected voice.
 
 - `VOICE_SEC` to set sec on selected voice.
+
+- `CUTOFF` to set cutoff on delay buffer.
+
+- `RESONANCE` to set resonance on delay buffer.
+
+- `MODE` to set filter mode.
 
 ## EffectDistortion
 
