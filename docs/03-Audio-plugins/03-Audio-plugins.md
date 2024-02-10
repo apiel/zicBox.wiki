@@ -75,6 +75,8 @@ EffectDelay plugin is used to apply delay or reverb effect on audio buffer.
 
 - `MODE` to set filter mode.
 
+- `VOICE_EDIT` select the step to edit
+
 ## EffectDistortion
 
 EffectDistortion plugin is used to apply distortion effect on audio buffer.
