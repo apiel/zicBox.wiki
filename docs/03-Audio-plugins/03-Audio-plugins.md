@@ -100,6 +100,19 @@ EffectDistortion plugin is used to apply distortion effect on audio buffer.
 
 - `ENABLED` to enable the effect.
 
+## EffectFilter
+
+EffectFilter is a simple resonant filter.
+
+
+**Values**:
+
+- `CUTOFF` set cutoff.
+
+- `RESONANCE` set resonance.
+
+- `MODE` set filter mode.
+
 ## EffectFilterMultiMode
 
 EffectFilterMultiMode plugin is used to apply filter effect on audio buffer.

@@ -9,6 +9,7 @@
  - [AudioOutputPulse](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#audiooutputpulse)
  - [EffectDelay](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectdelay)
  - [EffectDistortion](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectdistortion)
+ - [EffectFilter](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectfilter)
  - [EffectFilterMultiMode](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectfiltermultimode)
  - [EffectFilterMultiModeMoog](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectfiltermultimodemoog)
  - [EffectGainVolume](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectgainvolume)
