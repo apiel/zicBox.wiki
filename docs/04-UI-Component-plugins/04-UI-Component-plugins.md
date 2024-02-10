@@ -99,6 +99,8 @@ Encoder2 is used to display current audio plugin value for a given parameter.
 
 - `FONT_VALUE_SIZE: 12` set the value font size
 
+- `KNOB_CENTERED: TRUE`
+
 ## FmAlgo
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo1.png" />
