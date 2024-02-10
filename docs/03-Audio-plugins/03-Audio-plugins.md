@@ -59,9 +59,9 @@ EffectDelay plugin is used to apply delay or reverb effect on audio buffer.
 
 - ...
 
-- `SEC_0` to set time ratio for voice 0.
+- `TIME_0` to set time ratio for voice 0.
 
-- `SEC_1` to set time ratio for voice 1.
+- `TIME_1` to set time ratio for voice 1.
 
 - ...
 
@@ -76,6 +76,12 @@ EffectDelay plugin is used to apply delay or reverb effect on audio buffer.
 - `MODE` to set filter mode.
 
 - `VOICE_EDIT` select the step to edit
+
+- `VOICE_AMPLITUDE` to set amplitude on selected voice.
+
+- `VOICE_FEEDBACK` to set feedback on selected voice.
+
+- `VOICE_SEC` to set sec on selected voice.
 
 ## EffectDistortion
 
