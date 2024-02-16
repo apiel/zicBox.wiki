@@ -70,9 +70,8 @@ Encoder2 is used to display current audio plugin value for a given parameter.
 
 - `ENCODER_ID: 0` is used to set the encoder id that will interract with this component
 
-- `TYPE: ...` is used to set the encoder type
-    - `TYPE: BROWSE` TBD..
-    - `TYPE: TWO_SIDED` is use for centered values like PAN
+- `TYPE: TWO_SIDED` is used to set the encoder type
+    - `TYPE: TWO_SIDED` when there is a centered value like PAN and you want to show both side value: 20%|80%
 
 
 - `LABEL: custom_label` overwrite the value label
@@ -100,6 +99,8 @@ Encoder2 is used to display current audio plugin value for a given parameter.
 - `FONT_VALUE_SIZE: 12` set the value font size
 
 - `KNOB_CENTERED: TRUE`
+
+- `STRING_VALUE_REPLACE_TITLE: true` instead to show string value in knob, show under the knob. Can be useful for long string value.
 
 ## FmAlgo
 

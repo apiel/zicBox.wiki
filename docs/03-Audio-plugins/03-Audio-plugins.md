@@ -298,8 +298,6 @@ Work in progress
 
 **Values**:
 
-- `PITCH` set the pitch.
-
 - `ALGO` set the FM algorithm.
 
 ## SynthKick23
@@ -316,8 +314,6 @@ Synth engine to generate drum sounds using wavetables.
 - `PITCH` Modulate the pitch.
 
 - `DURATION` set the duration of the envelop.
-
-- `ENV_FREQ_START` set the frequence value when the envelop start.
 
 - `GAIN_CLIPPING` set the clipping level.
 
