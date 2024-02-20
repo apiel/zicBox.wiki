@@ -117,7 +117,7 @@ Encoder2 is used to display current audio plugin value for a given parameter.
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo11.png" />
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo12.png" />
 
-Show FM algorithm and change them. The larger square operator are the carrier where audio is outputted.
+Show FM algorithm and change them. The filled square are the carrier where audio is outputted and the not filled square are the operators modulating the frequency.
 
 
 - `COLOR: #FFFFFF` set the text color.
