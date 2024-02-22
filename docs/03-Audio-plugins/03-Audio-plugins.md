@@ -314,6 +314,8 @@ Synth engine to generate drum sounds using wavetables.
 
 - `NOISE` set the noise level.
 
+- `RESONANCE_ENV` set resonance using amplitude envelope.
+
 ## SynthPd
 
 SynthPd is a plugin to play puredata patches.
