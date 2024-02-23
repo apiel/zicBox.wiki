@@ -25,7 +25,7 @@ AUDIO_PLUGIN: MultiModeFilter ./plugins/audio/build/libzic_EffectFilterMultiMode
 ## Global and generic config
 
 > [!NOTE]
-> generic config are configs that can be used by any plugin. Therefor they must be called once a plugin has been defined.
+> Generic config are configs that can be used by any plugin. This must be passed after a plugin has been defined.
 
 
 - `MIDI_CC: CUTOFF b0 4c xx` assign a midi CC command to a given plugin value (this is a generic config).
