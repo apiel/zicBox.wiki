@@ -1,7 +1,7 @@
 [01-Getting-started](https://github.com/apiel/zicBox/wiki/01-Getting-started)
 
 **02-Audio-host**
-
+ - [Global and generic config](https://github.com/apiel/zicBox/wiki/02-Audio-host#global-and-generic-config)
 
 [03-Audio-plugins](https://github.com/apiel/zicBox/wiki/03-Audio-plugins)
 
