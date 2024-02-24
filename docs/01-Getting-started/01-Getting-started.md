@@ -114,15 +114,6 @@ STARTUP_VIEW: Mixer
 If `STARTUP_VIEW` is not defined, the first defined view (not `HIDDEN`) will be displayed.
 
 
-### INCLUDE
-
-        A `.ui` file can include another `.ui` file, using `INCLUDE: path/of/the/file.ui`. As soon as this `INCLUDE` is called, it will continue into the child file till his end, to finally come back to the original file.
-
-        ```coffee
-        INCLUDE: path/of/the/file.ui
-        ```
-
-
 ### SET_COLOR
 
         `SET_COLOR` give the possibility to customize the pre-defined color for the UI. To change a color, use `SET_COLOR: name_of_color #xxxxxx`.
