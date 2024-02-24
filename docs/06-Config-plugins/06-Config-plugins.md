@@ -1,0 +1,26 @@
+
+By default ZicBox use [DustScript](https://github.com/apiel/dustscript) to set configuration. Configuration are set using a plugin, script language can be used, like Lua.
+
+To load a different scripting language call zicBox like this:
+```sh
+./zicBox myconfig_file path/to/configLib.so
+```
+
+Lua extension will be recognized by default, so calling `./zicBox myconfig_file.lua` is enough, there is no need to specify the config plugin. If the extension is not recognized and no config plugin specified, it will by default use DustScript.
+
+
+
+## LuaConfig
+
+To set config from a lua script, you need to call `setConfig(key, value)` in the lua script:
+
+```lua
+setConfig("print", "Call ZicBox print from Lua.");
+setConfig("PLUGIN_COMPONENT", "Encoder2 ./plugins/components/build/libzic_Encoder2Component.so");
+setConfig("LOAD_HOST", "config.cfg");
+setConfig("VIEW", "Main");
+setConfig("COMPONENT", "Encoder2 10 10 100 100");
+  setConfig("ENCODER_ID", "1");
+  setConfig("VALUE", "FM DECAY_1");
+-- ...
+```

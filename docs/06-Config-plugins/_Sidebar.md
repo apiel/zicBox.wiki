@@ -8,7 +8,7 @@
 
 [05-Controller-plugins](https://github.com/apiel/zicBox/wiki/05-Controller-plugins)
 
-**06-Hardware**
- - [zicBox GPIO](https://github.com/apiel/zicBox/wiki/06-Hardware#zicbox-gpio)
- - [Zic Pixel](https://github.com/apiel/zicBox/wiki/06-Hardware#zic-pixel)
- - [ZicPad](https://github.com/apiel/zicBox/wiki/06-Hardware#zicpad)
+**06-Config-plugins**
+ - [LuaConfig](https://github.com/apiel/zicBox/wiki/06-Config-plugins#luaconfig)
+
+[07-Hardware](https://github.com/apiel/zicBox/wiki/07-Hardware)
