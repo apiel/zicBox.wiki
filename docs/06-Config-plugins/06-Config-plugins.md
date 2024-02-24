@@ -19,8 +19,15 @@ setConfig("print", "Call ZicBox print from Lua.");
 setConfig("PLUGIN_COMPONENT", "Encoder2 ./plugins/components/build/libzic_Encoder2Component.so");
 setConfig("LOAD_HOST", "config.cfg");
 setConfig("VIEW", "Main");
-setConfig("COMPONENT", "Encoder2 10 10 100 100");
-  setConfig("ENCODER_ID", "1");
-  setConfig("VALUE", "FM DECAY_1");
+
+-- Let's create an encoder function
+function setEncoder (x, y, width, height, encoder_id, value)
+  setConfig("COMPONENT", "Encoder2" .. x .. " " .. y .. " " .. width .. " " .. height);
+  setConfig("ENCODER_ID", encoder_id);
+  setConfig("VALUE", value);
+end
+
+setEncoder(10, 10, 100, 100, 1, "FM DECAY_1");
+
 -- ...
 ```
