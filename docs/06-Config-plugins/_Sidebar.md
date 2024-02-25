@@ -9,6 +9,7 @@
 [05-Controller-plugins](https://github.com/apiel/zicBox/wiki/05-Controller-plugins)
 
 **06-Config-plugins**
+ - [JsConfig](https://github.com/apiel/zicBox/wiki/06-Config-plugins#jsconfig)
  - [LuaConfig](https://github.com/apiel/zicBox/wiki/06-Config-plugins#luaconfig)
 
 [07-Hardware](https://github.com/apiel/zicBox/wiki/07-Hardware)

@@ -10,6 +10,36 @@ Lua extension will be recognized by default, so calling `./zicBox myconfig_file.
 
 
 
+## JsConfig
+
+JsConfig is a plugin for ZicBox that allows you to set config from a js script. It is based on [Duktape](https://duktape.org/) javascript interpreter.
+To use it, you need to install Duktape and Duktape-dev:
+
+```sh
+apt-get install libduktape207 duktape-dev
+```
+
+To set config from a js script, you need to call `setConfig(key, value);` in the js script:
+
+```js
+setConfig("print", "Call ZicBox print from Lua.")
+setConfig("PLUGIN_COMPONENT", "Encoder2 ./plugins/components/build/libzic_Encoder2Component.so")
+setConfig("LOAD_HOST", "config.cfg")
+setConfig("VIEW", "Main")
+
+-- Let's create an encoder function
+function setEncoder(x, y, width, height, encoder_id, value) {
+  setConfig("COMPONENT", `Encoder2 ${x} ${y} ${width} ${height}`);
+  setConfig("ENCODER_ID", encoder_id);
+  setConfig("VALUE", value);
+}
+
+setEncoder(10, 10, 100, 100, 1, "FM DECAY_1");
+
+// ...
+```
+
+
 ## LuaConfig
 
 To set config from a lua script, you need to call `setConfig(key, value)` in the lua script:
