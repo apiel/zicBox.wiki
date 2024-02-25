@@ -29,7 +29,7 @@ setConfig("VIEW", "Main")
 
 // Let's create an encoder function
 function setEncoder(x, y, width, height, encoder_id, value) {
-  setConfig("COMPONENT", `Encoder2 ${x} ${y} ${width} ${height}`);
+  setConfig("COMPONENT", "Encoder2 " + x + " " + y + " " + width + " " + height);
   setConfig("ENCODER_ID", encoder_id);
   setConfig("VALUE", value);
 }
