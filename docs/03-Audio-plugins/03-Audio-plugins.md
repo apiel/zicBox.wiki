@@ -360,11 +360,11 @@ SynthSample is a plugin to play samples.
 
 - `END` set the end position of the sample
 
-- `SUSTAIN_POSITION` set the position of the sustain
+- `LOOP_POSITION` set the position of the sustain loop
 
-- `SUSTAIN_LENGTH` set the length of the sustain
+- `LOOP_LENGTH` set the length of the sustain loop
 
-- `SUSTAIN_RELEASE` set a delay before the sustain ends when note off is triggered
+- `LOOP_RELEASE` set a delay before the sustain loop ends when note off is triggered
 
 - `DENSITY` set the density of the voice. Density is adding more voice (sub voice) with a little delay on each added sub voice
 
