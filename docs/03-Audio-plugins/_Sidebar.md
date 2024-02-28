@@ -13,6 +13,7 @@
  - [EffectFilterMultiMode](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectfiltermultimode)
  - [EffectFilterMultiModeMoog](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectfiltermultimodemoog)
  - [EffectGainVolume](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectgainvolume)
+ - [EffectGrain](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectgrain)
  - [EffectSampleRateReducer](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectsampleratereducer)
  - [Mixer](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#mixer)
  - [Sequencer](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#sequencer)

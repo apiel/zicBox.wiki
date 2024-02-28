@@ -148,6 +148,19 @@ EffectGainVolume plugin is used to apply gain and volume on audio buffer.
 
 - `GAIN` to set gain.
 
+## EffectGrain
+
+EffectGrain plugin is used to apply granular and scatter effect to a buffer audio.
+
+
+**Values**:
+
+- `LENGTH` set the duration of the grain.
+
+- `DENSITY` set the density of the effect, meaning how many grains are played at the same time.
+
+- `DENSITY_DELAY` set the delay between each grains.
+
 ## EffectSampleRateReducer
 
 EffectSampleRateReducer plugin is used to reduce sample rate on audio buffer.
