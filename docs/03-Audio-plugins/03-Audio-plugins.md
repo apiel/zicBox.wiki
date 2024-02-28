@@ -161,6 +161,8 @@ EffectGrain plugin is used to apply granular and scatter effect to a buffer audi
 
 - `DENSITY_DELAY` set the delay between each grains.
 
+- `ENVELOP` set the envelop of the grains.
+
 ## EffectSampleRateReducer
 
 EffectSampleRateReducer plugin is used to reduce sample rate on audio buffer.
