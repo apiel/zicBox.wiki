@@ -165,6 +165,10 @@ EffectGrain plugin is used to apply granular and scatter effect to a buffer audi
 
 - `PITCH` Modulate the pitch.
 
+- `DELAY_RANDOMIZE` set the density delay randomize. If randomize is set, the density starting delay is random and while change on each sustain loop.
+
+- `PITCH_RANDOMIZE` set the pitch randomize. If randomize is set, the pitch is random and while change on each sustain loop.`
+
 ## EffectSampleRateReducer
 
 EffectSampleRateReducer plugin is used to reduce sample rate on audio buffer.
