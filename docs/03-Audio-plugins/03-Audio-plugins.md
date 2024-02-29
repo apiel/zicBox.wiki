@@ -171,14 +171,6 @@ EffectGrain plugin is used to apply granular and scatter effect to a buffer audi
 
 - `DIRECTION` set the direction of the grain.
 
-- `FILTER_MODE` set filter mode.
-
-- `CUTOFF` set cutoff.
-
-- `CUTOFF_RANDOMIZE` set cutoff randomize.
-
-- `RESONANCE` set resonance.
-
 ## EffectSampleRateReducer
 
 EffectSampleRateReducer plugin is used to reduce sample rate on audio buffer.
