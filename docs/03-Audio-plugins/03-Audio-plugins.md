@@ -209,17 +209,19 @@ And input tracks start at 1, then 2, 3, ....
 
 **Config**:
 
-- `TRACK_1: 1` to set track input 1 on track buffer 1.
-
-- `TRACK_2: 2` to set track input 2 on track buffer 2.
-
-- ...
+- `TRACK_START: 7` to set track 7 as first track, then 8, 9, ...
 
 - `TRACK_TARGET: 0` to set output to track 0.
 
 - `DIVIDER: 0.5` to set a custom divider. By default, divider equals 1 divided by the number of tracks.
 
 - `VALUE_1: 0.5` to set track 1 volume to 50%.
+
+- `TRACK_1: 1` to set track input 1 on track buffer 1.
+
+- `TRACK_2: 2` to set track input 2 on track buffer 2.
+
+- ...
 
 ## Sequencer
 

@@ -137,9 +137,10 @@ Show FM algorithm and change them. The filled square are the carrier where audio
 Can handle sequencer per track.
 The component is expecting:
 - to have a sequencer audio plugin called `Sequencer` on 12 tracks.
-- to have mixer audio plugin called `Mixer`
+- to have volume audio plugin called `Volume` on each track.
 
 > [!NOTE]
+> - `TODO` make volume plugin configurable and possibility to use mixer instead of single volume effect
 > - `TODO` switch clip/variation
 > - `TODO` keypad action to toggle page views. E.g.: track view might have more parameter than the one visible on a single views. We need a way to be able to toggle between parameter views.
 > - `TODO` make sequencer plugin name configurable
