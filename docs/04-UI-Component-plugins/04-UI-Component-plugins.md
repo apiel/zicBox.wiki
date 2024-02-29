@@ -186,6 +186,8 @@ The component is expecting:
 
 - `STEP_VIEW: track_id name` to set the view name of step editing. By default it is `StepParams_track_1`, `StepParams_track_2`, ...
 
+- `MASTER_PAGE_COUNT: count` to specify the number of master pages.
+
 ## Monitoring
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Monitoring.png" />
