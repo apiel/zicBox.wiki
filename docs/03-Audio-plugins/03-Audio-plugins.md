@@ -171,6 +171,14 @@ EffectGrain plugin is used to apply granular and scatter effect to a buffer audi
 
 - `DIRECTION` set the direction of the grain.
 
+- `FILTER_MODE` set filter mode.
+
+- `CUTOFF` set cutoff.
+
+- `CUTOFF_RANDOMIZE` set cutoff randomize.
+
+- `RESONANCE` set resonance.
+
 ## EffectSampleRateReducer
 
 EffectSampleRateReducer plugin is used to reduce sample rate on audio buffer.
@@ -295,7 +303,7 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 
 - `DECAY_TIME` set the decay time percentage base on the total duration.
 
-- `CUTOFF` to set cutoff frequency and switch between low and high pass filter.
+- `CUTOFF` to set cutoff frequency of low pass filter.
 
 - `RESONANCE` to set resonance.
 
