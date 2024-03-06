@@ -150,7 +150,7 @@ EffectGainVolume plugin is used to apply gain and volume on audio buffer.
 
 ## EffectGrain
 
-EffectGrain plugin is used to apply granular and scatter effect to a buffer audio.
+EffectGrain plugin is used to apply granular effect to a buffer audio.
 
 
 **Values**:
