@@ -254,8 +254,6 @@ Sequencer audio module can be used to sequence another audio plugin on 32 steps.
 
 - `DETUNE` detuning all playing step notes by semitones
 
-- `PATTERN` select the pattern to play
-
 - `SELECTED_STEP` select the step to edit
 
 - `STEP_VELOCITY` set selected step velocity

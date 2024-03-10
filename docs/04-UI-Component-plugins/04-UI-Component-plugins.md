@@ -273,15 +273,6 @@ Make minimal representation of the sequencer.
 
 - `COLOR: #999999` set component color
 
-## Sequencer
-
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Sequencer.png" />
-
-Advanced sequencer interface.
-
-
-- `COLOR: #999999` set component color
-
 ## TextComponent
 
 Draw a text on the view.

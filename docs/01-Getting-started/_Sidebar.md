@@ -1,3 +1,5 @@
+[--`COLOR:-#999999`-set-component-color](https://github.com/apiel/zicBox/wiki/--`COLOR:-#999999`-set-component-color)
+
 **01-Getting-started**
  - [Configuration](https://github.com/apiel/zicBox/wiki/01-Getting-started#configuration)
  - [Installation](https://github.com/apiel/zicBox/wiki/01-Getting-started#installation)

@@ -1,3 +1,5 @@
+[--`COLOR:-#999999`-set-component-color](https://github.com/apiel/zicBox/wiki/--`COLOR:-#999999`-set-component-color)
+
 [01-Getting-started](https://github.com/apiel/zicBox/wiki/01-Getting-started)
 
 [02-Audio-host](https://github.com/apiel/zicBox/wiki/02-Audio-host)
@@ -15,7 +17,6 @@
  - [RectComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#rectcomponent)
  - [Sample](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sample)
  - [SequencerBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sequencerbar)
- - [Sequencer](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sequencer)
  - [TextComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#textcomponent)
  - [Toggle](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#toggle)
  - [WaveComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#wavecomponent)
