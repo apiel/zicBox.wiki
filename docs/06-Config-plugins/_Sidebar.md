@@ -15,3 +15,5 @@
  - [LuaConfig](https://github.com/apiel/zicBox/wiki/06-Config-plugins#luaconfig)
 
 [07-Hardware](https://github.com/apiel/zicBox/wiki/07-Hardware)
+
+[Encoder-Library](https://github.com/apiel/zicBox/wiki/Encoder-Library)

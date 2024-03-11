@@ -16,3 +16,5 @@
  - [zicBox GPIO](https://github.com/apiel/zicBox/wiki/07-Hardware#zicbox-gpio)
  - [Zic Pixel](https://github.com/apiel/zicBox/wiki/07-Hardware#zic-pixel)
  - [ZicPad](https://github.com/apiel/zicBox/wiki/07-Hardware#zicpad)
+
+[Encoder-Library](https://github.com/apiel/zicBox/wiki/Encoder-Library)
