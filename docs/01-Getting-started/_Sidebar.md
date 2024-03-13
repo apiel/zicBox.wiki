@@ -1,5 +1,3 @@
-[--`COLOR:-#999999`-set-component-color](https://github.com/apiel/zicBox/wiki/--`COLOR:-#999999`-set-component-color)
-
 **01-Getting-started**
  - [Configuration](https://github.com/apiel/zicBox/wiki/01-Getting-started#configuration)
  - [Installation](https://github.com/apiel/zicBox/wiki/01-Getting-started#installation)
@@ -15,5 +13,3 @@
 [06-Config-plugins](https://github.com/apiel/zicBox/wiki/06-Config-plugins)
 
 [07-Hardware](https://github.com/apiel/zicBox/wiki/07-Hardware)
-
-[Encoder-Library](https://github.com/apiel/zicBox/wiki/Encoder-Library)
