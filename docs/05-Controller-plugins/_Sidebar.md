@@ -7,6 +7,7 @@
 [04-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins)
 
 **05-Controller-plugins**
+ - [Mpr121Controller](https://github.com/apiel/zicBox/wiki/05-Controller-plugins#mpr121controller)
  - [NeotrellisController](https://github.com/apiel/zicBox/wiki/05-Controller-plugins#neotrelliscontroller)
 
 [06-Config-plugins](https://github.com/apiel/zicBox/wiki/06-Config-plugins)
