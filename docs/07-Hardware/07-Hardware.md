@@ -19,9 +19,11 @@
 
 ## zicBox GPIO
 
-To be able to access GPIO pins for the hardware interface (rotary encoder and buttons) the application need to run as root. In order to void to run zicBox as root, we run a separate application to access the GPIO and communicate with the main zicBox application through OSC messages.
+To be able to access GPIO pins for the hardware interface (rotary encoder and buttons) the application need to run as root. In order to void to run zicBox as root, we can run a separate application to access the GPIO and communicate with the main zicBox application through OSC messages.
 
-Everything is in `hardware/gpio/`
+Everything is in `hardware/gpio/` folder.
+
+However this is not mandatory and can instead use `EncoderController` and `Mpr121Controller` directly in ZicBox, in counter part of running it as root.
 
 ### Install
 
@@ -143,25 +145,6 @@ speaker-test -c2 --test=wav -w /usr/share/sounds/alsa/Front_Center.wav
 **LCD Display 1.3in 240x240 SPI Interface ST7789**
 
 To be able to use the display, a custom fork of SDL need to be installed.
-
-```sh
-sudo apt-get install libbcm2835-dev
-git clone https://github.com/apiel/SDL.git -b SDL2
-cd SDL
-mkdir build
-cd build
-../configure
-make
-sudo make install
-```
-
-Then run zicBox like this:
-
-```sh
-sudo SDL_VIDEODRIVER=dummy ./zicBox
-```
-
-wip:
 
 ```sh
 sudo apt-get install libbcm2835-dev
