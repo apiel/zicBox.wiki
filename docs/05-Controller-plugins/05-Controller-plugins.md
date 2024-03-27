@@ -9,6 +9,15 @@ DEVICE: Arduino Leonardo:Arduino Leonardo MIDI 1
 Some controller can get extra configuration. Any `KEY: VALUE` following `PLUGIN_CONTROLLER: ` will be forwarded to the controller. In this example, we say to the controller to load the midi device `Arduino Leonardo:Arduino Leonardo MIDI 1`.
 
 
+## EncoderController
+
+EncoderController is a controller for rotary encoders.
+
+
+**Config:**
+
+- `ENCODER: id gpioA gpioB [gpioBtn]` will connect to gpioA and gpioB as an encoder. If gpioBtn is set, then it will connect to gpioBtn as a button.
+
 ## Mpr121Controller
 
 Mpr121Controller is a controller for MPR121 capacitive touch sensor.
