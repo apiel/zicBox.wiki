@@ -203,7 +203,21 @@ Monitoring component show the current CPU usage.
 Navigation bar components draw a scrollable menu to be used with buttons/keys.
 
 
+**Keyboard actions**:
+
+- `next` to navigate to the next items.
+
+- `prev` to navigate to the previous items.
+
 - `BACKGROUND: #333333` set the background color and activate background drawing.
+
+- `FONT_COLOR: #ffffff` set the font color.
+
+- `FONT_SIZE: 10` set the font size.
+
+- `ARROW_WIDTH: 10` set the arrow size.
+
+- `ITEM: view label` add an item.
 
 ## Pad
 
