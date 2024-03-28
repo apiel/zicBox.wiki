@@ -198,6 +198,13 @@ Monitoring component show the current CPU usage.
 
 - `COLOR: #999999` set component color
 
+## NavBarComponent
+
+Navigation bar components draw a scrollable menu to be used with buttons/keys.
+
+
+- `BACKGROUND: #333333` set the background color and activate background drawing.
+
 ## Pad
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pad.png" />

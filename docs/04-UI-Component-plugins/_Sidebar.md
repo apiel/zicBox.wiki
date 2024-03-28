@@ -10,6 +10,7 @@
  - [FmAlgo](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#fmalgo)
  - [GridSequencer](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#gridsequencer)
  - [Monitoring](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#monitoring)
+ - [NavBarComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#navbarcomponent)
  - [Pad](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#pad)
  - [Play](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#play)
  - [RectComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#rectcomponent)
