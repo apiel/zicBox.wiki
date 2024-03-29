@@ -209,6 +209,12 @@ Navigation bar components draw a scrollable menu to be used with buttons/keys.
 
 - `prev` to navigate to the previous items.
 
+- `btnLeft` to select left item.
+
+- `btnMiddle` to select middle item.
+
+- `btnRight` to select right item.
+
 - `BACKGROUND: #333333` set the background color and activate background drawing.
 
 - `FONT_COLOR: #ffffff` set the font color.
