@@ -9,7 +9,7 @@ Button bar components dynamically give label to some push buttons.
 
 **Keyboard actions**:
 
-- `btnLeft` to select left item.
+- `item` to select item.
 
 - `BACKGROUND: #333333` set the background color and activate background drawing.
 
