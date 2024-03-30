@@ -5,13 +5,14 @@
 [03-Audio-plugins](https://github.com/apiel/zicBox/wiki/03-Audio-plugins)
 
 **04-UI-Component-plugins**
- - [ButtonBarComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#buttonbarcomponent)
+ - [ButtonBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#buttonbar)
  - [Button](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#button)
  - [Encoder2](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#encoder2)
+ - [EncoderBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#encoderbar)
  - [FmAlgo](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#fmalgo)
  - [GridSequencer](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#gridsequencer)
  - [Monitoring](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#monitoring)
- - [NavBarComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#navbarcomponent)
+ - [NavBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#navbar)
  - [Pad](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#pad)
  - [Play](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#play)
  - [RectComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#rectcomponent)

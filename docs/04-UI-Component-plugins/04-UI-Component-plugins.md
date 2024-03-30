@@ -2,7 +2,7 @@
 ZicBox load UI plugin, called component, and organize them by views. Those components have access to each others and to the audio plugins.
 
 
-## ButtonBarComponent
+## ButtonBar
 
 Button bar components dynamically give label to some push buttons.
 
@@ -117,6 +117,43 @@ Encoder2 is used to display current audio plugin value for a given parameter.
 
 - `STRING_VALUE_REPLACE_TITLE: true` instead to show string value in knob, show under the knob. Can be useful for long string value.
 
+## EncoderBar
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/EncoderBar.png" />
+
+EncoderBar is used to display current audio plugin value for a given parameter.
+
+
+- `VALUE: pluginName keyName` is used to set the value to control
+
+- `ENCODER_ID: 0` is used to set the encoder id that will interract with this component
+
+- `TYPE: TWO_SIDED` is used to set the encoder type
+    - `TYPE: TWO_SIDED` when there is a centered value like PAN and you want to show both side value: 20%|80%
+
+
+- `LABEL: custom_label` overwrite the value label
+
+- `COLOR: #3791a1` set the ring color
+
+- `BACKGROUND: #000000` set the background color
+
+- `TEXT_COLOR: #ffffff` set the text color
+
+- `FLOAT_PRECISION: 2` set how many digits after the decimal point (by default none)
+
+- `SHOW_KNOB: FALSE` show the knob (middle circle) (default TRUE)
+
+- `SHOW_VALUE: TRUE` show value (default TRUE)
+
+- `SHOW_UNIT: TRUE` show unit (default TRUE)
+
+- `FONT_UNIT_SIZE: 12` set the unit font size
+
+- `FONT_VALUE_SIZE: 12` set the value font size
+
+- `STRING_VALUE_REPLACE_TITLE: true` instead to show string value in knob, show under the knob. Can be useful for long string value.
+
 ## FmAlgo
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo1.png" />
@@ -213,7 +250,7 @@ Monitoring component show the current CPU usage.
 
 - `COLOR: #999999` set component color
 
-## NavBarComponent
+## NavBar
 
 Navigation bar components draw a scrollable menu to be used with buttons/keys.
 
