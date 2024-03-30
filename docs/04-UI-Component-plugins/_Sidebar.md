@@ -5,6 +5,7 @@
 [03-Audio-plugins](https://github.com/apiel/zicBox/wiki/03-Audio-plugins)
 
 **04-UI-Component-plugins**
+ - [ButtonBarComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#buttonbarcomponent)
  - [Button](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#button)
  - [Encoder2](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#encoder2)
  - [FmAlgo](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#fmalgo)

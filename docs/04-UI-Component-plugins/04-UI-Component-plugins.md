@@ -2,6 +2,21 @@
 ZicBox load UI plugin, called component, and organize them by views. Those components have access to each others and to the audio plugins.
 
 
+## ButtonBarComponent
+
+Button bar components dynamically give label to some push buttons.
+
+
+**Keyboard actions**:
+
+- `btnLeft` to select left item.
+
+- `BACKGROUND: #333333` set the background color and activate background drawing.
+
+- `FONT_COLOR: #ffffff` set the font color.
+
+- `FONT_SIZE: 10` set the font size.
+
 ## Button
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Button.png" />
@@ -201,6 +216,8 @@ Monitoring component show the current CPU usage.
 ## NavBarComponent
 
 Navigation bar components draw a scrollable menu to be used with buttons/keys.
+
+> [!NOTE] WIP WIP work in progress...
 
 
 **Keyboard actions**:
