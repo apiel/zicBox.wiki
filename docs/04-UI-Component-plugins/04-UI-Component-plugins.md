@@ -134,15 +134,11 @@ EncoderBar is used to display current audio plugin value for a given parameter.
 
 - `LABEL: custom_label` overwrite the value label
 
-- `COLOR: #3791a1` set the ring color
-
 - `BACKGROUND: #000000` set the background color
 
 - `TEXT_COLOR: #ffffff` set the text color
 
 - `FLOAT_PRECISION: 2` set how many digits after the decimal point (by default none)
-
-- `SHOW_KNOB: FALSE` show the knob (middle circle) (default TRUE)
 
 - `SHOW_VALUE: TRUE` show value (default TRUE)
 
@@ -151,8 +147,6 @@ EncoderBar is used to display current audio plugin value for a given parameter.
 - `FONT_UNIT_SIZE: 12` set the unit font size
 
 - `FONT_VALUE_SIZE: 12` set the value font size
-
-- `STRING_VALUE_REPLACE_TITLE: true` instead to show string value in knob, show under the knob. Can be useful for long string value.
 
 ## FmAlgo
 
