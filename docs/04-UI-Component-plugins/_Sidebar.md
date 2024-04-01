@@ -8,6 +8,7 @@
  - [ButtonBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#buttonbar)
  - [Button](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#button)
  - [Encoder2](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#encoder2)
+ - [EncoderBar2](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#encoderbar2)
  - [EncoderBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#encoderbar)
  - [FmAlgo](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#fmalgo)
  - [GridMini](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#gridmini)

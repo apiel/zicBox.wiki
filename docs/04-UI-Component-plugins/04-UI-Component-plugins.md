@@ -119,6 +119,39 @@ Encoder2 is used to display current audio plugin value for a given parameter.
 
 - `STRING_VALUE_REPLACE_TITLE: true` instead to show string value in knob, show under the knob. Can be useful for long string value.
 
+## EncoderBar2
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/EncoderBar2.png" />
+
+EncoderBar2 is used to display current audio plugin value for a given parameter.
+
+
+- `VALUE: pluginName keyName` is used to set the value to control
+
+- `ENCODER_ID: 0` is used to set the encoder id that will interract with this component
+
+- `TYPE: TWO_SIDED` is used to set the encoder type
+    - `TYPE: TWO_SIDED` when there is a centered value like PAN and you want to show both side value: 20%|80%
+
+
+- `LABEL: custom_label` overwrite the value label
+
+- `BACKGROUND: #000000` set the background color
+
+- `COLOR: #555555` set the background progress bar color. To be set after BACKGROUND parameter, else it will be overwritten.
+
+- `TEXT_COLOR: #ffffff` set the text color
+
+- `FLOAT_PRECISION: 2` set how many digits after the decimal point (by default none)
+
+- `SHOW_VALUE: TRUE` show value (default TRUE)
+
+- `SHOW_UNIT: TRUE` show unit (default TRUE)
+
+- `FONT_UNIT_SIZE: 12` set the unit font size
+
+- `FONT_VALUE_SIZE: 12` set the value font size
+
 ## EncoderBar
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/EncoderBar.png" />
