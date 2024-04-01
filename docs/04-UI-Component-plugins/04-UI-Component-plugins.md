@@ -6,6 +6,8 @@ ZicBox load UI plugin, called component, and organize them by views. Those compo
 
 Button bar components dynamically give label to some push buttons.
 
+> [!NOTE] WIP WIP work in progress...
+
 
 **Keyboard actions**:
 
