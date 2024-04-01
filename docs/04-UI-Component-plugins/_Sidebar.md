@@ -10,6 +10,7 @@
  - [Encoder2](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#encoder2)
  - [EncoderBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#encoderbar)
  - [FmAlgo](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#fmalgo)
+ - [GridMini](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#gridmini)
  - [GridSequencer](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#gridsequencer)
  - [Monitoring](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#monitoring)
  - [NavBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#navbar)

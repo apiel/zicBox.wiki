@@ -180,6 +180,65 @@ Show FM algorithm and change them. The filled square are the carrier where audio
 
 - `DATA_ID: 0` is used to set the data id that will return the current algorithm layout.
 
+## GridMini
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/GridMini.png" />
+
+Can handle sequencer per track.
+The component is expecting:
+- to have a sequencer audio plugin called `Sequencer` on 8 tracks.
+- to have volume audio plugin called `Volume` on each track.
+
+> [!NOTE]
+> - `TODO` make volume plugin configurable and possibility to use mixer instead of single volume effect
+> - `TODO` switch clip/variation
+> - `TODO` keypad action to toggle page views. E.g.: track view might have more parameter than the one visible on a single views. We need a way to be able to toggle between parameter views.
+> - `TODO` make sequencer plugin name configurable
+> - `TODO` make track configurable
+> - `TODO` touch could be used to move up/down/left/right
+> - `TODO` save single track clip under a given name
+> - `TODO` load a specific track clip
+> - `TODO` when sequencer status is `next`, track should blink
+
+
+**Keyboard actions**:
+
+- `track` to select track number: `KEYMAP: Keypad 1 track 2` will select track 2 when key 1 is pressed.
+
+- `param` to select parameter number: `KEYMAP: Keypad 1 param 2 20` will select parameter 2 when key 1 is pressed. Color must be specified, in this example color is 20.
+
+- `row` to select row number: `KEYMAP: Keypad 1 row -1` will decrement the current row selection when key 1 is pressed.
+
+- `col` to select column number: `KEYMAP: Keypad 1 col -1` will decrement the current column selection when key 1 is pressed.
+
+- `master` to select master track: `KEYMAP: Keypad 1 master` will select master when key 1 is pressed.
+
+- `variation` to select variation: `KEYMAP: Keypad 1 variation` will select variation when key 1 is pressed.
+
+- `step` to update a step: `KEYMAP: Keypad 1 step 4` will update step 4 when key 1 is pressed.
+
+- `layout` to select a layout: `KEYMAP: Keypad 1 layout 2` will select layout 2 when key 1 is pressed. The numeric id of the layout corresponds to the order of initialization.
+
+- `none` to disable keypad button: `KEYMAP: Keypad 1 none` will disable the button 1.
+
+**Configs**:
+
+- `FIRST_COLUMN_WIDTH: width` to specify the width of the first column (track column)
+
+- `KEYPAD_LAYOUT: layout` inititates a keypad layout
+
+- `SELECTED_LAYOUT: name` to change the selected keypad layout. By default the last initiated keypad layout is selected.
+
+- `TRACK_PAGE_COUNT: track_id count` to specify the number of track pages. By default it is 2.`
+
+- `TRACK_NAME: track_id name` to change the name of a track.`
+
+- `TRACK_VIEW: track_id name` to set the view name of a track. By default it is `TrackParams_track_1`, `TrackParams_track_2`, ...
+
+- `STEP_VIEW: track_id name` to set the view name of step editing. By default it is `StepParams_track_1`, `StepParams_track_2`, ...
+
+- `MASTER_PAGE_COUNT: count` to specify the number of master pages.
+
 ## GridSequencer
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/GridSequencer.png" />
