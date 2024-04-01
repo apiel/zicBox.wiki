@@ -138,6 +138,8 @@ EncoderBar is used to display current audio plugin value for a given parameter.
 
 - `BACKGROUND: #000000` set the background color
 
+- `COLOR: #555555` set the background progress bar color. To be set after BACKGROUND parameter, else it will be overwritten.
+
 - `TEXT_COLOR: #ffffff` set the text color
 
 - `FLOAT_PRECISION: 2` set how many digits after the decimal point (by default none)
