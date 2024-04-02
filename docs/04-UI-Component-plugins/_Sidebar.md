@@ -13,6 +13,7 @@
  - [FmAlgo](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#fmalgo)
  - [GridMini](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#gridmini)
  - [GridSequencer](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#gridsequencer)
+ - [KeyInfoBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#keyinfobar)
  - [Monitoring](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#monitoring)
  - [NavBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#navbar)
  - [Pad](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#pad)

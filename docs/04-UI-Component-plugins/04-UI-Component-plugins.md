@@ -310,6 +310,25 @@ The component is expecting:
 
 - `MASTER_PAGE_COUNT: count` to specify the number of master pages.
 
+## KeyInfoBar
+
+KeyInfoBar components provide some information about the current kaypad layout.
+
+
+**Keyboard actions**:
+
+- `item` to select item.
+
+- `BACKGROUND: #333333` set the background color and activate background drawing.
+
+- `FONT_COLOR: #ffffff` set the font color.
+
+- `FONT_SIZE: 10` set the font size.
+
+- `COLUMNS: 5` set the number of columns.
+
+- `ITEM: name` add new item to list.
+
 ## Monitoring
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Monitoring.png" />
