@@ -329,6 +329,8 @@ KeyInfoBar components provide some information about the current kaypad layout.
 
 - `ITEM: name` add new item to list.
 
+- `CHILD: name` add child to last item.
+
 ## Monitoring
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Monitoring.png" />
