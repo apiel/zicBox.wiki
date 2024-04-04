@@ -325,6 +325,8 @@ KeyInfoBar components provide some information about the current kaypad layout.
 
 - `FONT_SIZE: 10` set the font size.
 
+- `ICON_FIX: 1` remove 1 pixel to icon size, `ICON_FIX: 2` remove 2 pixel...
+
 - `COLUMNS: 5` set the number of columns.
 
 - `ITEM: name` add new item to list.
@@ -525,6 +527,14 @@ List of icon used in plugin component:
 - `&icon::pause`
 
 - `&icon::pause::filled`
+
+- `&icon::arrowUp`
+
+- `&icon::arrowUp::filled`
+
+- `&icon::arrowDown`
+
+- `&icon::arrowDown::filled`
 
 ## KeypadLayout
 
