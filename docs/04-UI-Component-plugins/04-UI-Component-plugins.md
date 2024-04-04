@@ -546,6 +546,8 @@ List of icon used in plugin component:
 
 - `&icon::arrowRight::filled`
 
+- `&icon::musicNote`
+
 ## KeypadLayout
 
 Some components might want to use a keypad layout.
