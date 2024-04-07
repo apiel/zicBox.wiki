@@ -227,18 +227,6 @@ The component is expecting:
 
 - `key10` is used to assign one of the 10 keys for the 10 buttons control of GridMini.
 
-- `row` to select row number: `KEYMAP: Keypad 1 row -1` will decrement the current row selection when key 1 is pressed.
-
-- `col` to select column number: `KEYMAP: Keypad 1 col -1` will decrement the current column selection when key 1 is pressed.
-
-- `track` to select track number: `KEYMAP: Keypad 1 track 2` will select track 2 when key 1 is pressed.
-
-- `param` to select parameter number: `KEYMAP: Keypad 1 param 2 20` will select parameter 2 when key 1 is pressed. Color must be specified, in this example color is 20.
-
-- `master` to select master track: `KEYMAP: Keypad 1 master` will select master when key 1 is pressed.
-
-- `variation` to select variation: `KEYMAP: Keypad 1 variation` will select variation when key 1 is pressed.
-
 **Configs**:
 
 - `FIRST_COLUMN_WIDTH: width` to specify the width of the first column (track column)
