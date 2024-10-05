@@ -225,23 +225,7 @@ The component is expecting:
 
 **Keyboard actions**:
 
-- `row` to select row number: `KEYMAP: Keypad 1 row -1` will decrement the current row selection when key 1 is pressed.
-
-- `col` to select column number: `KEYMAP: Keypad 1 col -1` will decrement the current column selection when key 1 is pressed.
-
-- `track` to select track number: `KEYMAP: Keypad 1 track 2` will select track 2 when key 1 is pressed.
-
-- `param` to select parameter number: `KEYMAP: Keypad 1 param 2 20` will select parameter 2 when key 1 is pressed. Color must be specified, in this example color is 20.
-
-- `master` to select master track: `KEYMAP: Keypad 1 master` will select master when key 1 is pressed.
-
-- `variation` to select variation: `KEYMAP: Keypad 1 variation` will select variation when key 1 is pressed.
-
-- `step` to update a step: `KEYMAP: Keypad 1 step 4` will update step 4 when key 1 is pressed.
-
-- `layout` to select a layout: `KEYMAP: Keypad 1 layout 2` will select layout 2 when key 1 is pressed. The numeric id of the layout corresponds to the order of initialization.
-
-- `none` to disable keypad button: `KEYMAP: Keypad 1 none` will disable the button 1.
+- `key10` is used to assign one of the 10 keys for the 10 buttons control of GridMini.
 
 **Configs**:
 
