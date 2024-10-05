@@ -12,5 +12,6 @@
 
 **07-Hardware**
  - [zicBox GPIO](https://github.com/apiel/zicBox/wiki/07-Hardware#zicbox-gpio)
+ - [ZicPlus](https://github.com/apiel/zicBox/wiki/07-Hardware#zicplus)
  - [Zic Pixel](https://github.com/apiel/zicBox/wiki/07-Hardware#zic-pixel)
  - [ZicPad](https://github.com/apiel/zicBox/wiki/07-Hardware#zicpad)
