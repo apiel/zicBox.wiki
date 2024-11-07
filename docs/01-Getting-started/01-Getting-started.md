@@ -123,29 +123,6 @@ STARTUP_VIEW: Mixer
 If `STARTUP_VIEW` is not defined, the first defined view (not `HIDDEN`) will be displayed.
 
 
-### SET_COLOR
-
-`SET_COLOR` give the possibility to customize the pre-defined color for the UI. To change a color, use `SET_COLOR: name_of_color #xxxxxx`.
-
-```coffee
-SET_COLOR: overlay #00FFFF
-```
-
-In this example, we change the `overlay` color to `#00FFFF`.
-
-
-
-
-- `#21252b` ![#21252b](https://via.placeholder.com/15/21252b/000000?text=+) background
-- `#00FFFF` ![#00FFFF](https://via.placeholder.com/15/00FFFF/000000?text=+) overlay
-- `#00b300` ![#00b300](https://via.placeholder.com/15/00b300/000000?text=+) on
-- `#ffffff` ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) white
-- `#adcdff` ![#adcdff](https://via.placeholder.com/15/adcdff/000000?text=+) blue
-- `#ff8d99` ![#ff8d99](https://via.placeholder.com/15/ff8d99/000000?text=+) red
-
-> This list might be outdated, to get the list of existing colors, look at `./styles.h`
-
-
 ### PLUGIN_COMPONENT
 
 A component must be load from a shared library (those `.so` files). To load those plugin components, use `PLUGIN_COMPONENT: given_name_to_component ../path/of/the/component.so`.
