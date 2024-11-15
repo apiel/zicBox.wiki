@@ -24,11 +24,11 @@
  - [TextComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#textcomponent)
  - [Toggle](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#toggle)
  - [WaveComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#wavecomponent)
- - [Icons](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#icons)
- - [KeypadLayout](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#keypadlayout)
 
 [05-Controller-plugins](https://github.com/apiel/zicBox/wiki/05-Controller-plugins)
 
 [06-Config-plugins](https://github.com/apiel/zicBox/wiki/06-Config-plugins)
 
 [07-Hardware](https://github.com/apiel/zicBox/wiki/07-Hardware)
+
+[Icons](https://github.com/apiel/zicBox/wiki/Icons)
