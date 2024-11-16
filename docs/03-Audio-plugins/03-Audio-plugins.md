@@ -307,6 +307,27 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 
 - `GAIN_CLIPPING` set the clipping level.
 
+## SynthDrum23
+
+Synth engine to generate drum sounds using wavetables.
+
+
+**Values**:
+
+- `BROWSER` Select wavetable.
+
+- `MORPH` Morhp over the wavetable.
+
+- `PITCH` Modulate the pitch.
+
+- `DURATION` set the duration of the envelop.
+
+- `GAIN_CLIPPING` set the clipping level.
+
+- `NOISE` set the noise level.
+
+- `RESONANCE_ENV` set resonance using amplitude envelope.
+
 ## SynthFM
 
 Fm synth engine using 4 operators.
