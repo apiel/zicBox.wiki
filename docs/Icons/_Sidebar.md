@@ -16,5 +16,3 @@
 
 **Icons**
  - [KeypadLayout](https://github.com/apiel/zicBox/wiki/Icons#keypadlayout)
-
-[ST7789_pi](https://github.com/apiel/zicBox/wiki/ST7789_pi)

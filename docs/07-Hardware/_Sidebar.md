@@ -19,5 +19,3 @@
  - [ZicPad](https://github.com/apiel/zicBox/wiki/07-Hardware#zicpad)
 
 [Icons](https://github.com/apiel/zicBox/wiki/Icons)
-
-[ST7789_pi](https://github.com/apiel/zicBox/wiki/ST7789_pi)
