@@ -17,4 +17,6 @@
 
 [07-Hardware](https://github.com/apiel/zicBox/wiki/07-Hardware)
 
+[Drum-envelop](https://github.com/apiel/zicBox/wiki/Drum-envelop)
+
 [Icons](https://github.com/apiel/zicBox/wiki/Icons)
