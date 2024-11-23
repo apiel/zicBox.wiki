@@ -15,3 +15,7 @@
 - `TIME_DATA_ID: id` is the data id to get/set the step to time.
 
 - `MOD_DATA_ID: id` is the data id to get/set the step to mod.
+
+- `BACKGROUND_COLOR: color` is the background color of the component.
+
+- `ENVELOP_COLOR: color` is the color of the envelop.
