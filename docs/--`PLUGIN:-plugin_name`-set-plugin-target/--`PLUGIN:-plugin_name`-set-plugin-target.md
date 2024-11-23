@@ -19,3 +19,7 @@
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
 - `ENVELOP_COLOR: color` is the color of the envelop.
+
+- `TEXT_COLOR: color` is the color of the text.
+
+- `CURSOR_COLOR: color` is the color of the cursor.
