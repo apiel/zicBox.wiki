@@ -8,14 +8,17 @@
 
 [04-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins)
 
+**04-UI-Component-plugins-Pixel**
+ - [Drum envelop](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins-Pixel#drum-envelop)
+ - [Encoder2](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins-Pixel#encoder2)
+ - [KeyInfoBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins-Pixel#keyinfobar)
+
+[04-UI-Component-plugins-SDL](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins-SDL)
+
 [05-Controller-plugins](https://github.com/apiel/zicBox/wiki/05-Controller-plugins)
 
 [06-Config-plugins](https://github.com/apiel/zicBox/wiki/06-Config-plugins)
 
 [07-Hardware](https://github.com/apiel/zicBox/wiki/07-Hardware)
-
-**Drum-envelop**
- - [Encoder2](https://github.com/apiel/zicBox/wiki/Drum-envelop#encoder2)
- - [KeyInfoBar](https://github.com/apiel/zicBox/wiki/Drum-envelop#keyinfobar)
 
 [Icons](https://github.com/apiel/zicBox/wiki/Icons)

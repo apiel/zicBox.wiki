@@ -8,6 +8,10 @@
 
 [04-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins)
 
+[04-UI-Component-plugins-Pixel](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins-Pixel)
+
+[04-UI-Component-plugins-SDL](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins-SDL)
+
 **05-Controller-plugins**
  - [EncoderController](https://github.com/apiel/zicBox/wiki/05-Controller-plugins#encodercontroller)
  - [Mpr121Controller](https://github.com/apiel/zicBox/wiki/05-Controller-plugins#mpr121controller)
@@ -16,7 +20,5 @@
 [06-Config-plugins](https://github.com/apiel/zicBox/wiki/06-Config-plugins)
 
 [07-Hardware](https://github.com/apiel/zicBox/wiki/07-Hardware)
-
-[Drum-envelop](https://github.com/apiel/zicBox/wiki/Drum-envelop)
 
 [Icons](https://github.com/apiel/zicBox/wiki/Icons)

@@ -1,4 +1,9 @@
 
+ZicBox load UI plugin, called component, and organize them by views. Those components have access to each others and to the audio plugins.
+
+
+## Drum envelop
+
 Show a representation of a drum envelop (envelop with relative time and modulation, without sustain).
 
 
