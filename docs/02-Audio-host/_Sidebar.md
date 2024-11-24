@@ -9,10 +9,6 @@
 
 [04-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins)
 
-[04-UI-Component-plugins-Pixel](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins-Pixel)
-
-[04-UI-Component-plugins-SDL](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins-SDL)
-
 [05-Controller-plugins](https://github.com/apiel/zicBox/wiki/05-Controller-plugins)
 
 [06-Config-plugins](https://github.com/apiel/zicBox/wiki/06-Config-plugins)
