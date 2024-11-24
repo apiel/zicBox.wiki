@@ -1,5 +1,3 @@
-[--`PLUGIN:-plugin_name`-set-plugin-target](https://github.com/apiel/zicBox/wiki/--`PLUGIN:-plugin_name`-set-plugin-target)
-
 [01-Getting-started](https://github.com/apiel/zicBox/wiki/01-Getting-started)
 
 **02-Audio-host**
