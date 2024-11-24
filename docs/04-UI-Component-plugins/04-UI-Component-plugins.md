@@ -563,7 +563,7 @@ Encoder2 is used to display current audio plugin value for a given parameter.
 
 - `FONT_VALUE_SIZE: 12` set the value font size
 
-- `KNOB_CENTERED: TRUE`
+- `FONT_TITLE_SIZE: 12` set the title font size
 
 - `STRING_VALUE_REPLACE_TITLE: true` instead to show string value in knob, show under the knob. Can be useful for long string value.
 
