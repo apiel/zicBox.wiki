@@ -551,11 +551,7 @@ Encoder2 is used to display current audio plugin value for a given parameter.
 
 - `TEXT_COLOR: #ffffff` set the text color
 
-- `KNOB_COLOR: #888888` set the knob color (middle circle)
-
 - `FLOAT_PRECISION: 2` set how many digits after the decimal point (by default none)
-
-- `SHOW_KNOB: FALSE` show the knob (middle circle) (default TRUE)
 
 - `SHOW_GROUP: TRUE` show group if the component is part of the current active group (default FALSE)
 
