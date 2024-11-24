@@ -69,3 +69,8 @@ setEncoder(10, 10, 100, 100, 1, "FM DECAY_1")
 
 -- ...
 ```
+
+It might be necessary to install liblua5.4-dev:
+```sh
+sudo apt-get install liblua5.4-dev
+```
