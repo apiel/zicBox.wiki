@@ -15,6 +15,7 @@
 [07-Hardware](https://github.com/apiel/zicBox/wiki/07-Hardware)
 
 **Drum-envelop**
+ - [Encoder2](https://github.com/apiel/zicBox/wiki/Drum-envelop#encoder2)
  - [KeyInfoBar](https://github.com/apiel/zicBox/wiki/Drum-envelop#keyinfobar)
 
 [Icons](https://github.com/apiel/zicBox/wiki/Icons)

@@ -2,7 +2,7 @@
 ZicBox load UI plugin, called component, and organize them by views. Those components have access to each others and to the audio plugins.
 
 
-## ButtonBar
+## SDL ButtonBar
 
 Button bar components dynamically give label to some push buttons.
 
@@ -19,9 +19,9 @@ Button bar components dynamically give label to some push buttons.
 
 - `FONT_SIZE: 10` set the font size.
 
-## Button
+## SDL Button
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Button.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/Button.png" />
 
 Push button component that trigger an action when pressed and released.
 
@@ -76,9 +76,9 @@ Push button component that trigger an action when pressed and released.
 
 - `trigger` is used to trigger the button.
 
-## Encoder2
+## SDL Encoder2
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Encoder2.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/Encoder2.png" />
 
 Encoder2 is used to display current audio plugin value for a given parameter.
 
@@ -119,9 +119,9 @@ Encoder2 is used to display current audio plugin value for a given parameter.
 
 - `STRING_VALUE_REPLACE_TITLE: true` instead to show string value in knob, show under the knob. Can be useful for long string value.
 
-## EncoderBar2
+## SDL EncoderBar2
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/EncoderBar2.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/EncoderBar2.png" />
 
 EncoderBar2 is used to display current audio plugin value for a given parameter.
 
@@ -152,9 +152,9 @@ EncoderBar2 is used to display current audio plugin value for a given parameter.
 
 - `FONT_VALUE_SIZE: 12` set the value font size
 
-## EncoderBar
+## SDL EncoderBar
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/EncoderBar.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/EncoderBar.png" />
 
 EncoderBar is used to display current audio plugin value for a given parameter.
 
@@ -185,20 +185,20 @@ EncoderBar is used to display current audio plugin value for a given parameter.
 
 - `FONT_VALUE_SIZE: 12` set the value font size
 
-## FmAlgo
+## SDL FmAlgo
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo1.png" />
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo2.png" />
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo3.png" />
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo4.png" />
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo5.png" />
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo6.png" />
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo7.png" />
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo8.png" />
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo9.png" />
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo10.png" />
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo11.png" />
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/fm/algo12.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/fm/algo1.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/fm/algo2.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/fm/algo3.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/fm/algo4.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/fm/algo5.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/fm/algo6.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/fm/algo7.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/fm/algo8.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/fm/algo9.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/fm/algo10.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/fm/algo11.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/fm/algo12.png" />
 
 Show FM algorithm and change them. The filled square are the carrier where audio is outputted and the not filled square are the operators modulating the frequency.
 
@@ -213,9 +213,9 @@ Show FM algorithm and change them. The filled square are the carrier where audio
 
 - `DATA_ID: 0` is used to set the data id that will return the current algorithm layout.
 
-## GridMini
+## SDL GridMini
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/GridMini.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/GridMini.png" />
 
 Can handle sequencer per track.
 The component is expecting:
@@ -235,9 +235,9 @@ The component is expecting:
 
 - `MASTER_PAGE_COUNT: count` to specify the number of master pages.
 
-## GridSequencer
+## SDL GridSequencer
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/GridSequencer.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/GridSequencer.png" />
 
 Can handle sequencer per track.
 The component is expecting:
@@ -294,7 +294,7 @@ The component is expecting:
 
 - `MASTER_PAGE_COUNT: count` to specify the number of master pages.
 
-## KeyInfoBar
+## SDL KeyInfoBar
 
 KeyInfoBar components provide some information about the current kaypad layout.
 
@@ -319,16 +319,16 @@ KeyInfoBar components provide some information about the current kaypad layout.
 
 - `CHILD: name` add child to last item.
 
-## Monitoring
+## SDL Monitoring
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Monitoring.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/Monitoring.png" />
 
 Monitoring component show the current CPU usage.
 
 
 - `COLOR: #999999` set component color
 
-## NavBar
+## SDL NavBar
 
 Navigation bar components draw a scrollable menu to be used with buttons/keys.
 
@@ -357,9 +357,9 @@ Navigation bar components draw a scrollable menu to be used with buttons/keys.
 
 - `ITEM: view label` add an item.
 
-## Pad
+## SDL Pad
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pad.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/Pad.png" />
 
 XY pad component, allows to control two audio plugin value parameters.
 
@@ -376,9 +376,9 @@ XY pad component, allows to control two audio plugin value parameters.
 
 `COLOR: color` set the color of the pad
 
-## Play
+## SDL Play
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Play.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/Play.png" />
 
 Play component toggle play and pause, or stop on long press.
 
@@ -389,7 +389,7 @@ Play component toggle play and pause, or stop on long press.
 
 - `ICON_COLOR: #AAAAAA` set value color
 
-## RectComponent
+## SDL RectComponent
 
 Draw a rectangle on the view. Can be use to group elements together.
 
@@ -400,10 +400,10 @@ Draw a rectangle on the view. Can be use to group elements together.
 
 - `RADIUS: 15` set the radius of the rounded corners.
 
-## Sample
+## SDL Sample
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Sample.png" />
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Sample2.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/Sample.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/Sample2.png" />
 
 Sample is used to display an audio sample, sustain position, and start/end position.
 The little green dot are the current playing positions of the sample.
@@ -423,16 +423,16 @@ The little green dot are the current playing positions of the sample.
 
 - `AUDIO_PLUGIN: pluginName bufferDataId` set the plugin to use from plugin
 
-## SequencerBar
+## SDL SequencerBar
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SequencerBar.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/SequencerBar.png" />
 
 Make minimal representation of the sequencer.
 
 
 - `COLOR: #999999` set component color
 
-## TextComponent
+## SDL TextComponent
 
 Draw a text on the view.
 
@@ -447,9 +447,9 @@ Draw a text on the view.
 
 - `BOLD: true` set bold text.
 
-## Toggle
+## SDL Toggle
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Toggle.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/Toggle.png" />
 
 Toggle an audio plugin value parameter between his minimum and maximum value.
 
@@ -472,9 +472,9 @@ Toggle an audio plugin value parameter between his minimum and maximum value.
 
 **Data**:
 
-## WaveComponent
+## SDL WaveComponent
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Wave.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/SDL/Wave.png" />
 
 WaveComponent will display the represention of a waveform and associated modulation envelope.
 
