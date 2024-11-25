@@ -534,6 +534,12 @@ Show a representation of a drum envelop (envelop with relative time and modulati
 
 - `FILLED: true/false` is if the envelop should be filled (default: true).
 
+- `ENCODER_PHASE: id` is the id of the encoder to control the phase.
+
+- `ENCODER_TIME: id` is the id of the encoder to control the time.
+
+- `ENCODER_MODULATION: id` is the id of the encoder to control the modulation.
+
 ## Encoder2
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/pixel/Encoder2.png" />
