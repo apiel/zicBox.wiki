@@ -522,11 +522,17 @@ Show a representation of a drum envelop (envelop with relative time and modulati
 
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
-- `ENVELOP_COLOR: color` is the color of the envelop.
+- `FILL_COLOR: color` is the color of the envelop.
+
+- `OUTLINE_COLOR: color` is the color of the envelop outline.
 
 - `TEXT_COLOR: color` is the color of the text.
 
 - `CURSOR_COLOR: color` is the color of the cursor.
+
+- `OUTLINE: true/false` is if the envelop should be outlined (default: true).
+
+- `FILLED: true/false` is if the envelop should be filled (default: true).
 
 ## Encoder2
 
