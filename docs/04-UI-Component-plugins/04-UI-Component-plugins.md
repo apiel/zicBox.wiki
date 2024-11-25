@@ -540,6 +540,8 @@ Show a representation of a drum envelop (envelop with relative time and modulati
 
 - `ENCODER_MODULATION: id` is the id of the encoder to control the modulation.
 
+- `INACTIVE_COLOR_RATIO: ratio` is the ratio of darkness for inactive color.
+
 ## Encoder2
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/pixel/Encoder2.png" />
