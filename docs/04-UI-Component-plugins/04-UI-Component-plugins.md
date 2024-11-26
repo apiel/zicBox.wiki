@@ -520,16 +520,6 @@ Show a representation of a drum envelop (envelop with relative time and modulati
 
 - `MOD_DATA_ID: id` is the data id to get/set the step to mod.
 
-- `BACKGROUND_COLOR: color` is the background color of the component.
-
-- `FILL_COLOR: color` is the color of the envelop.
-
-- `OUTLINE_COLOR: color` is the color of the envelop outline.
-
-- `TEXT_COLOR: color` is the color of the text.
-
-- `CURSOR_COLOR: color` is the color of the cursor.
-
 - `OUTLINE: true/false` is if the envelop should be outlined (default: true).
 
 - `FILLED: true/false` is if the envelop should be filled (default: true).
@@ -539,6 +529,16 @@ Show a representation of a drum envelop (envelop with relative time and modulati
 - `ENCODER_TIME: id` is the id of the encoder to control the time.
 
 - `ENCODER_MODULATION: id` is the id of the encoder to control the modulation.
+
+- `BACKGROUND_COLOR: color` is the background color of the component.
+
+- `FILL_COLOR: color` is the color of the envelop.
+
+- `OUTLINE_COLOR: color` is the color of the envelop outline.
+
+- `TEXT_COLOR: color` is the color of the text.
+
+- `CURSOR_COLOR: color` is the color of the cursor.
 
 - `INACTIVE_COLOR_RATIO: 0.0 - 1.0` is the ratio of darkness for the inactive color (default: 0.5).
 
