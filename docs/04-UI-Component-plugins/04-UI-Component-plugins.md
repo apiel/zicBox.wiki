@@ -505,6 +505,8 @@ ZicBox load UI plugin, called component, and organize them by views. Those compo
 
 ## Drum envelop
 
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/DrumEnvelop.png" />
+
 Show a representation of a drum envelop (envelop with relative time and modulation, without sustain).
 
 
@@ -544,7 +546,7 @@ Show a representation of a drum envelop (envelop with relative time and modulati
 
 ## Encoder3
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/pixel/Encoder3.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/Encoder3.png" />
 
 Encoder3 is used to display current audio plugin value for a given parameter.
 
