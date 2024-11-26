@@ -542,11 +542,11 @@ Show a representation of a drum envelop (envelop with relative time and modulati
 
 - `INACTIVE_COLOR_RATIO: 0.0 - 1.0` is the ratio of darkness for the inactive color (default: 0.5).
 
-## Encoder2
+## Encoder3
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/pixel/Encoder2.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/pixel/Encoder3.png" />
 
-Encoder2 is used to display current audio plugin value for a given parameter.
+Encoder3 is used to display current audio plugin value for a given parameter.
 
 
 - `VALUE: pluginName keyName` is used to set the value to control

@@ -25,7 +25,7 @@
  - [SDL Toggle](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sdl-toggle)
  - [SDL WaveComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sdl-wavecomponent)
  - [Drum envelop](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#drum-envelop)
- - [Encoder2](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#encoder2)
+ - [Encoder3](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#encoder3)
  - [KeyInfoBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#keyinfobar)
 
 [05-Controller-plugins](https://github.com/apiel/zicBox/wiki/05-Controller-plugins)
