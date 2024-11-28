@@ -101,14 +101,6 @@ aplay -l
         # ...
         ```
 
-        In some case, we need to create some hidden view. Those hidden views can be useful when defining a layout that is re-used in multiple view. It might also be useful, when a view have multiple state (e.g. shifted view...). In all those case, we do not want those view to be iterable. To define a hidden view, set `HIDDEN` flag after the view name.
-
-        ```coffee
-        VIEW: Layout HIDDEN
-
-        # some components...
-        ```
-
 
 ### STARTUP_VIEW
 
@@ -120,7 +112,7 @@ aplay -l
         STARTUP_VIEW: Mixer
         ```
 
-        If `STARTUP_VIEW` is not defined, the first defined view (not `HIDDEN`) will be displayed.
+        If `STARTUP_VIEW` is not defined, the first defined view will be displayed.
 
 
 ### PLUGIN_COMPONENT
