@@ -86,41 +86,41 @@ aplay -l
 
 ### VIEW
 
-The user interface is composed of multiple views that contain the components. A view, represent a full screen layout. Use `VIEW: name_of_the_veiw` to create a view. All the following `COMPONENT: ` will be assign to this view, till the next view.
+        The user interface is composed of multiple views that contain the components. A view, represent a full screen layout. Use `VIEW: name_of_the_veiw` to create a view. All the following `COMPONENT: ` will be assign to this view, till the next view.
 
-```coffee
-# VIEW: ViewName
+        ```coffee
+        # VIEW: ViewName
 
-VIEW: Main
+        VIEW: Main
 
-# some components...
+        # some components...
 
-VIEW: Mixer
+        VIEW: Mixer
 
-# some components...
-# ...
-```
+        # some components...
+        # ...
+        ```
 
-In some case, we need to create some hidden view. Those hidden views can be useful when defining a layout that is re-used in multiple view. It might also be useful, when a view have multiple state (e.g. shifted view...). In all those case, we do not want those view to be iterable. To define a hidden view, set `HIDDEN` flag after the view name.
+        In some case, we need to create some hidden view. Those hidden views can be useful when defining a layout that is re-used in multiple view. It might also be useful, when a view have multiple state (e.g. shifted view...). In all those case, we do not want those view to be iterable. To define a hidden view, set `HIDDEN` flag after the view name.
 
-```coffee
-VIEW: Layout HIDDEN
+        ```coffee
+        VIEW: Layout HIDDEN
 
-# some components...
-```
+        # some components...
+        ```
 
 
 ### STARTUP_VIEW
 
-`STARTUP_VIEW` can be used to load a specific view on startup. This command should only be call at the end of the configuration file, once all the view has been initialised.
+        `STARTUP_VIEW` can be used to load a specific view on startup. This command should only be call at the end of the configuration file, once all the view has been initialised.
 
-```coffee
-#STARTUP_VIEW: ViewName
+        ```coffee
+        #STARTUP_VIEW: ViewName
 
-STARTUP_VIEW: Mixer
-```
+        STARTUP_VIEW: Mixer
+        ```
 
-If `STARTUP_VIEW` is not defined, the first defined view (not `HIDDEN`) will be displayed.
+        If `STARTUP_VIEW` is not defined, the first defined view (not `HIDDEN`) will be displayed.
 
 
 ### PLUGIN_COMPONENT
