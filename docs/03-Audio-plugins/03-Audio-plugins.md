@@ -318,6 +318,8 @@ Synth engine to generate drum sounds using wavetables.
 
 - `SHAPE` Morhp over the waveform shape.
 
+- `MACRO` Macro is arbitrary parameter depending of selected waveform type.
+
 - `BROWSER` Select wavetable.
 
 - `MORPH` Morhp over the wavetable.
