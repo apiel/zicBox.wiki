@@ -320,10 +320,6 @@ Synth engine to generate drum sounds using wavetables.
 
 - `MACRO` Macro is arbitrary parameter depending of selected waveform type.
 
-- `BROWSER` Select wavetable.
-
-- `MORPH` Morhp over the wavetable.
-
 - `PITCH` Modulate the pitch.
 
 - `DURATION` set the duration of the envelop.
@@ -333,6 +329,14 @@ Synth engine to generate drum sounds using wavetables.
 - `NOISE` set the noise level.
 
 - `RESONANCE_ENV` set resonance using amplitude envelope.
+
+- `CLICK` set the click level.
+
+- `CLICK_DURATION` set the duration of the click.
+
+- `CLICK_CUTOFF` set the cutoff frequency of the click.
+
+- `CLICK_RESONANCE` set the resonance of the click.
 
 ## SynthFM
 
