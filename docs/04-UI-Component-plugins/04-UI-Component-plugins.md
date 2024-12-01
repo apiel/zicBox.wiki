@@ -603,6 +603,10 @@ Show a representation of a waveform.
 
 - `PLUGIN: plugin_name` set plugin target
 
+- `WAVEFORM_DATA_ID: waveform_id size_id` is the data id to get the shape of the waveform to draw.
+
+- `SIZE_DATA_ID: id` is the data id to get the size of the waveform to draw.
+
 - `OUTLINE: true/false` is if the envelop should be outlined (default: true).
 
 - `FILLED: true/false` is if the envelop should be filled (default: true).
