@@ -326,8 +326,6 @@ Synth engine to generate drum sounds using wavetables.
 
 - `GAIN_CLIPPING` set the clipping level.
 
-- `RESONANCE_ENV` set resonance using amplitude envelope.
-
 - `CLICK` set the click level.
 
 - `CLICK_DURATION` set the duration of the click.
