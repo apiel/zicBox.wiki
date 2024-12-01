@@ -607,6 +607,12 @@ Show a representation of a waveform.
 
 - `SIZE_DATA_ID: id` is the data id to get the size of the waveform to draw.
 
+- `ENCODER_TYPE: id` is the id of the encoder to select the type of the waveform.
+
+- `ENCODER_SHAPE: id` is the id of the encoder to morph the shape of the waveform.
+
+- `ENCODER_MACRO: id` is the id of the encoder to set the macro value of the waveform. Macro is arbitrary parameter depending of selected waveform type.
+
 - `OUTLINE: true/false` is if the envelop should be outlined (default: true).
 
 - `FILLED: true/false` is if the envelop should be filled (default: true).
