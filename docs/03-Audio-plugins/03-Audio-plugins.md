@@ -316,6 +316,8 @@ Synth engine to generate drum sounds using wavetables.
 
 - `WAVEFORM_TYPE` Select waveform type (wavetable, sine, triangle...).
 
+- `SHAPE` Morhp over the waveform shape.
+
 - `BROWSER` Select wavetable.
 
 - `MORPH` Morhp over the wavetable.
