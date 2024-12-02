@@ -102,32 +102,6 @@ EffectDistortion plugin is used to apply distortion effect on audio buffer.
 
 **Values**:
 
-- `TRANSIENT_GAIN`  Multiplier for transients.
-
-- `BASS_BOOST` Boost for low frequencies.
-
-- `HARMONIC_DRIVE` Saturation intensity for harmonic enhancement.
-
-- `DYNAMIC_PEAK_BOOST` Peak boost for dynamics.
-
-**Values**:
-
-- `DRIVE` controls the overdrive intensity (default 0).
-
-- `LEVEL` controls how much effect is applied (default 50).
-
-- `COMPRESS` adjusts the compression strength (default 30).
-
-**Values**:
-
-- `LEVEL` controls how much effect is applied (default 50).
-
-- `DRIVE` controls the amount of distortion (default 50).
-
-- `COMPRESS` adjusts the compression strength (default 50).
-
-**Values**:
-
 - `LEVEL` controls how much effect is applied (default 50).
 
 - `DRIVE` controls the amount of distortion (default 50).
@@ -135,6 +109,8 @@ EffectDistortion plugin is used to apply distortion effect on audio buffer.
 - `COMPRESS` adjusts the compression strength (default 50).
 
 - `BASS` boosts low frequencies for more weight (default 50).
+
+- `WAVESHAPE` adjusts the intensity of waveshaping (default 0, off).
 
 **Values**:
 
