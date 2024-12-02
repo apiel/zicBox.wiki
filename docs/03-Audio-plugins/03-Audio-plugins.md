@@ -136,6 +136,18 @@ EffectDistortion plugin is used to apply distortion effect on audio buffer.
 
 - `BASS` boosts low frequencies for more weight (default 50).
 
+**Values**:
+
+- `LEVEL` controls how much effect is applied (default 50).
+
+- `DRIVE` controls the amount of distortion (default 50).
+
+- `COMPRESS` adjusts the compression strength (default 50).
+
+- `BASS` boosts low frequencies for more weight (default 50).
+
+- `WAVESHAPE` adjusts the intensity of waveshaping (default 0, off).
+
 ## EffectFilter
 
 EffectFilter is a simple resonant filter.
