@@ -100,17 +100,10 @@ EffectDistortion plugin is used to apply distortion effect on audio buffer.
 
 - `ENABLED` to enable the effect.
 
-**Values**:
+## EffectDistortion2
 
-- `LEVEL` controls how much effect is applied (default 50).
+EffectDistortion2 plugin is used to apply distortion effect on audio buffer.
 
-- `DRIVE` controls the amount of distortion (default 50).
-
-- `COMPRESS` adjusts the compression strength (default 50).
-
-- `BASS` boosts low frequencies for more weight (default 50).
-
-- `WAVESHAPE` adjusts the intensity of waveshaping (default 0, off).
 
 **Values**:
 
