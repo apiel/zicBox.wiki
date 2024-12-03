@@ -620,3 +620,20 @@ KeyInfoBar components provide some information about the current kaypad layout.
 **Config**:
 
 - `TEXT_COLOR: color` is the color of the text.
+
+## Separator
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/separator.png" />
+
+Separator component is used to display a separator between components.
+
+
+**Config**:
+
+- `TITLE: title` is the title of the component.
+
+- `DRAW_LINE: true/false` is if the line should be drawn (default: true).
+
+- `BACKGROUND_COLOR: color` is the background color of the component.
+
+- `COLOR: color` is the color of the component.
