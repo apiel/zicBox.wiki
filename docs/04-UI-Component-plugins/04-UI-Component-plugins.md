@@ -585,6 +585,10 @@ Encoder3 is used to display current audio plugin value for a given parameter.
 
 ## GraphComponent
 
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/graph.png" />
+
+Show a representation of data points and provide a way to control them.
+
 
 **Config**:
 
@@ -616,38 +620,3 @@ KeyInfoBar components provide some information about the current kaypad layout.
 **Config**:
 
 - `TEXT_COLOR: color` is the color of the text.
-
-## waveform
-
-// <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/DrumEnvelop.png" />
-
-Show a representation of a waveform.
-
-
-**Config**:
-
-- `PLUGIN: plugin_name` set plugin target
-
-- `WAVEFORM_DATA_ID: waveform_id size_id` is the data id to get the shape of the waveform to draw.
-
-- `SIZE_DATA_ID: id` is the data id to get the size of the waveform to draw.
-
-- `ENCODER_TYPE: id` is the id of the encoder to select the type of the waveform.
-
-- `ENCODER_SHAPE: id` is the id of the encoder to morph the shape of the waveform.
-
-- `ENCODER_MACRO: id` is the id of the encoder to set the macro value of the waveform. Macro is arbitrary parameter depending of selected waveform type.
-
-- `OUTLINE: true/false` is if the envelop should be outlined (default: true).
-
-- `FILLED: true/false` is if the envelop should be filled (default: true).
-
-- `BACKGROUND_COLOR: color` is the background color of the component.
-
-- `FILL_COLOR: color` is the color of the envelop.
-
-- `OUTLINE_COLOR: color` is the color of the envelop outline.
-
-- `TEXT_COLOR: color` is the color of the text.
-
-- `INACTIVE_COLOR_RATIO: 0.0 - 1.0` is the ratio of darkness for the inactive color (default: 0.5).
