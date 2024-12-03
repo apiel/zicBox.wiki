@@ -637,3 +637,16 @@ Separator component is used to display a separator between components.
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
 - `COLOR: color` is the color of the component.
+
+## StepEdit
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEdit.png" />
+
+StepEdit component is used to edit a step value.
+
+
+**Config**:
+
+- `BACKGROUND_COLOR: color` is the background color of the component.
+
+- `TEXT_COLOR: color` is the color of the text.
