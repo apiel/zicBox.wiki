@@ -647,6 +647,8 @@ StepEdit component is used to edit a step value.
 
 **Config**:
 
+- `DATA: plugin_name data_id step_index` set plugin target
+
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
 - `TEXT_COLOR: color` is the color of the text.
