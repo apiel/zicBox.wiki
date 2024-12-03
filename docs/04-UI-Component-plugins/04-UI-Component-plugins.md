@@ -590,9 +590,7 @@ Encoder3 is used to display current audio plugin value for a given parameter.
 
 - `PLUGIN: plugin_name` set plugin target
 
-- `WAVEFORM_DATA_ID: waveform_id size_id` is the data id to get the shape of the waveform to draw.
-
-- `SIZE_DATA_ID: id` is the data id to get the size of the waveform to draw.
+- `DATA_ID: data_id` is the data id to get the shape/graph to draw.
 
 - `ENCODER: encoder_id value [string]` is the id of the encoder to update given value, e.g. `ENCODER: 0 LEVEL`. Set `string` to force using string rendering.
 
