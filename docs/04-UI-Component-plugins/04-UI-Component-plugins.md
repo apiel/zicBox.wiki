@@ -503,6 +503,37 @@ Pixel Components
 ZicBox load UI plugin, called component, and organize them by views. Those components have access to each others and to the audio plugins.
 
 
+## DrumClickComponent
+
+
+**Config**:
+
+- `PLUGIN: plugin_name` set plugin target
+
+- `WAVEFORM_DATA_ID: waveform_id size_id` is the data id to get the shape of the waveform to draw.
+
+- `ENCODER_LEVEL: id` is the id of the encoder to select the clicking level.
+
+- `ENCODER_DURATION: id` is the id of the encoder to define the clicking duration.
+
+- `ENCODER_FILTER: id` is the id of the encoder to set the clicking filter amount.
+
+- `ENCODER_RESONANCE: id` is the id of the encoder to set the clicking resonance amount.
+
+- `OUTLINE: true/false` is if the envelop should be outlined (default: true).
+
+- `FILLED: true/false` is if the envelop should be filled (default: true).
+
+- `BACKGROUND_COLOR: color` is the background color of the component.
+
+- `FILL_COLOR: color` is the color of the envelop.
+
+- `OUTLINE_COLOR: color` is the color of the envelop outline.
+
+- `TEXT_COLOR: color` is the color of the text.
+
+- `INACTIVE_COLOR_RATIO: 0.0 - 1.0` is the ratio of darkness for the inactive color (default: 0.5).
+
 ## Drum envelop
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/DrumEnvelop.png" />
