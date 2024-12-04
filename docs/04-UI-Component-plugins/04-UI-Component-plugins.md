@@ -628,6 +628,10 @@ KeyInfoBar components provide some information about the current kaypad layout.
 
 **Config**:
 
+- `ROW1: text text text text text` is the text of the first row.
+
+- `ROW2: text text text text text` is the text of the second row.
+
 - `TEXT_COLOR: color` is the color of the text.
 
 ## Separator
