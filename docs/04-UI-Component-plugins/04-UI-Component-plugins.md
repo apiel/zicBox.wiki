@@ -612,6 +612,15 @@ Show a representation of data points and provide a way to control them.
 
 - `INACTIVE_COLOR_RATIO: 0.0 - 1.0` is the ratio of darkness for the inactive color (default: 0.5).
 
+## HiddenEncoder
+
+Hidden encoder component is used to change a value without showing it.
+
+
+- `VALUE: pluginName keyName` is used to set the value to control
+
+- `ENCODER_ID: 0` is used to set the encoder id that will interract with this component
+
 ## KeyInfoBar
 
 KeyInfoBar components provide some information about the current kaypad layout.
