@@ -662,6 +662,8 @@ StepEdit component is used to edit a step value.
 
 - `DATA: plugin_name data_id step_index` set plugin target
 
+- `ENCODERS: encoder_id1 encoder_id2 encoder_id3` is the id of the encoder to update step value. This component use 3 encoders. In standard view, it will change note, velocity and length. In shift view, it will change probability, condition and motion.
+
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
 - `TEXT_COLOR: color` is the color of the text.
