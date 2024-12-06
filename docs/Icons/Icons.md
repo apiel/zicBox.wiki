@@ -39,4 +39,4 @@ List of icon used in plugin component:
 Some components might want to use a keypad layout.
 
 
-- `KEYMAP: controllerName key action [param] [color]` Map an action to a controller key. Use `Keyboard` as `controllerName` to use computer keyboard. Any key of one character will be converted to scancode. Supported keys: a-z, A-Z, 0-9. For other special char, use scancode values with at least two digits (e.g. 4 should be written as 04).
+- `KEYMAP: controllerName key action [param] [color]` Map an action to a controller key. Use `Keyboard` as `controllerName` to use computer keyboard. Use 'A' to 'Z' and '0' to '9' to use computer keyboard. Other key should use scancode number without quotes.
