@@ -673,3 +673,7 @@ StepEdit component is used to edit a step value.
 - `BAR_COLOR: color` is the color of the velocity bar.
 
 - `BAR_BACKGROUND_COLOR: color` is the color of the velocity bar background.
+
+- `TEXT_MOTION1_COLOR: color` is the first color of the motion text.
+
+- `TEXT_MOTION2_COLOR: color` is the second color of the motion text.
