@@ -632,6 +632,8 @@ KeyInfoBar components provide some information about the current kaypad layout.
 
 - `ROW2: text text text text text` is the text of the second row.
 
+- `SHIFT_VISIBILITY: index value` is the index and value to make the component visible or not.
+
 - `TEXT_COLOR: color` is the color of the text.
 
 ## Separator
