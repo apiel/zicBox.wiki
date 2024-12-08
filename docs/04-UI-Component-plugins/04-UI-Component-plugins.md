@@ -28,6 +28,10 @@ Button bar components dynamically give label to some push buttons.
 Push button component that trigger an action when pressed and released.
 
 
+**Keyboard actions**:
+
+- `trigger` is used to trigger the button.
+
 **Config**:
 
 - `ON_PRESS: action` is used to set an action when the button is pressed, e.g: `ON_PRESS: &SET_VIEW name`.
@@ -73,10 +77,6 @@ Push button component that trigger an action when pressed and released.
 - `TOGGLE_PLAY_PAUSE` to send toggle play pause event to all tracks
 
 - `ON_PRESS: pluginName key value` sets the value of the specified plugin key when the button is pressed.
-
-**Keyboard actions**:
-
-- `trigger` is used to trigger the button.
 
 ## SDL Encoder2
 
@@ -258,31 +258,31 @@ The component is expecting:
 > - `TODO` when sequencer status is `next`, track should blink
 
 
-**Keyboard actions**:
-
-- `track` to select track number: `KEYMAP: Keypad 1 track 2` will select track 2 when key 1 is pressed.
-
-- `param` to select parameter number: `KEYMAP: Keypad 1 param 2 20` will select parameter 2 when key 1 is pressed. Color must be specified, in this example color is 20.
-
-- `row` to select row number: `KEYMAP: Keypad 1 row -1` will decrement the current row selection when key 1 is pressed.
-
-- `col` to select column number: `KEYMAP: Keypad 1 col -1` will decrement the current column selection when key 1 is pressed.
-
-- `master` to select master track: `KEYMAP: Keypad 1 master` will select master when key 1 is pressed.
-
-- `variation` to select variation: `KEYMAP: Keypad 1 variation` will select variation when key 1 is pressed.
-
-- `step` to update a step: `KEYMAP: Keypad 1 step 4` will update step 4 when key 1 is pressed.
-
-- `layout` to select a layout: `KEYMAP: Keypad 1 layout 2` will select layout 2 when key 1 is pressed. The numeric id of the layout corresponds to the order of initialization.
-
-- `none` to disable keypad button: `KEYMAP: Keypad 1 none` will disable the button 1.
-
 **Configs**:
 
 - `FIRST_COLUMN_WIDTH: width` to specify the width of the first column (track column)
 
 - `KEYPAD_LAYOUT: layout` inititates a keypad layout
+
+-- Keyboard actions:
+
+-- `track` to select track number: `KEYMAP: Keypad 1 track 2` will select track 2 when key 1 is pressed.
+
+-- `param` to select parameter number: `KEYMAP: Keypad 1 param 2 20` will select parameter 2 when key 1 is pressed. Color must be specified, in this example color is 20.
+
+-- `row` to select row number: `KEYMAP: Keypad 1 row -1` will decrement the current row selection when key 1 is pressed.
+
+-- `col` to select column number: `KEYMAP: Keypad 1 col -1` will decrement the current column selection when key 1 is pressed.
+
+-- `master` to select master track: `KEYMAP: Keypad 1 master` will select master when key 1 is pressed.
+
+-- `variation` to select variation: `KEYMAP: Keypad 1 variation` will select variation when key 1 is pressed.
+
+-- `step` to update a step: `KEYMAP: Keypad 1 step 4` will update step 4 when key 1 is pressed.
+
+-- `layout` to select a layout: `KEYMAP: Keypad 1 layout 2` will select layout 2 when key 1 is pressed. The numeric id of the layout corresponds to the order of initialization.
+
+-- `none` to disable keypad button: `KEYMAP: Keypad 1 none` will disable the button 1.
 
 - `SELECTED_LAYOUT: name` to change the selected keypad layout. By default the last initiated keypad layout is selected.
 
