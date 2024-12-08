@@ -634,6 +634,8 @@ KeyInfoBar components provide some information about the current kaypad layout.
 
 - `SHIFT_VISIBILITY: index value` is the index and value to make the component visible or not.
 
+- `BACKGROUND_COLOR: color` is the color of the background.
+
 - `TEXT_COLOR: color` is the color of the text.
 
 ## Separator
