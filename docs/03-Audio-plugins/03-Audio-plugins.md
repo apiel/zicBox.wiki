@@ -339,6 +339,26 @@ Synth engine to generate drum sounds using wavetables.
 
 - `CLICK_RESONANCE` set the resonance of the click.
 
+**Data ID**:
+
+- `ENV_AMP` update the amplitude for current step
+
+- `ENV_AMP_EDIT` set/get the amplitude edit point for current step
+
+- `ENV_AMP_TIME` update the amplitude time for current step
+
+- `ENV_AMP_MOD` update the amplitude modulation value for current step
+
+- `ENV_FREQ` update the frequency for current step
+
+- `ENV_FREQ_EDIT` set/get the frequency edit point for current step
+
+- `ENV_FREQ_TIME` update the frequency time for current step
+
+- `ENV_FREQ_MOD` update the frequency modulation value for current step
+
+- `WAVEFORM` return a representation of the selected waveform
+
 ## SynthFM
 
 Fm synth engine using 4 operators.
