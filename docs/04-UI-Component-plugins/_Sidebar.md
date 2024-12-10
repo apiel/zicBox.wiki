@@ -26,6 +26,7 @@
  - [SDL WaveComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sdl-wavecomponent)
  - [Drum envelop](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#drum-envelop)
  - [Encoder3](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#encoder3)
+ - [FmAlgo](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#fmalgo)
  - [GraphComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#graphcomponent)
  - [HiddenEncoder](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#hiddenencoder)
  - [KeyInfoBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#keyinfobar)
