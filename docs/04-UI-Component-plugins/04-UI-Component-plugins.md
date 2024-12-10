@@ -622,10 +622,6 @@ Show a representation of data points and provide a way to control them.
 
 - `PLUGIN: plugin_name` set plugin target
 
-- `DATA_ID: data_id` is the data id to get the shape/graph to draw.
-
-- `ENCODER: encoder_id value [string]` is the id of the encoder to update given value, e.g. `ENCODER: 0 LEVEL`. Set `string` to force using string rendering.
-
 - `OUTLINE: true/false` is if the envelop should be outlined (default: true).
 
 - `FILLED: true/false` is if the envelop should be filled (default: true).
@@ -636,9 +632,15 @@ Show a representation of data points and provide a way to control them.
 
 - `OUTLINE_COLOR: color` is the color of the envelop outline.
 
-- `TEXT_COLOR: color` is the color of the text.
+- `TEXT_COLOR1: color` is the color of the value.
+
+- `TEXT_COLOR2: color` is the color of the unit.
 
 - `INACTIVE_COLOR_RATIO: 0.0 - 1.0` is the ratio of darkness for the inactive color (default: 0.5).
+
+- `DATA_ID: data_id` is the data id to get the shape/graph to draw.
+
+- `ENCODER: encoder_id value [string]` is the id of the encoder to update given value, e.g. `ENCODER: 0 LEVEL`. Set `string` to force using string rendering.
 
 ## HiddenEncoder
 
