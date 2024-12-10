@@ -503,6 +503,37 @@ Pixel Components
 ZicBox load UI plugin, called component, and organize them by views. Those components have access to each others and to the audio plugins.
 
 
+## GraphComponent
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/adsr.png" />
+
+Show a representation of the ADSR envdelop.
+
+
+**Config**:
+
+- `PLUGIN: plugin_name` set plugin target
+
+- `OUTLINE: true/false` is if the envelop should be outlined (default: true).
+
+- `FILLED: true/false` is if the envelop should be filled (default: true).
+
+- `BACKGROUND_COLOR: color` is the background color of the component.
+
+- `FILL_COLOR: color` is the color of the envelop.
+
+- `OUTLINE_COLOR: color` is the color of the envelop outline.
+
+- `TEXT_COLOR1: color` is the color of the value.
+
+- `TEXT_COLOR2: color` is the color of the unit.
+
+- `INACTIVE_COLOR_RATIO: 0.0 - 1.0` is the ratio of darkness for the inactive color (default: 0.5).
+
+- `ENCODERS: A_encoder_id D_encoder_id S_encoder_id R_encoder_id` is the id of the encoder to update given value.
+
+- `VALUES: A_value D_value S_value R_value` are the values id for the encoders and data point.
+
 ## Drum envelop
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/DrumEnvelop.png" />
