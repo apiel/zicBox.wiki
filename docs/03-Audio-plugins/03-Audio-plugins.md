@@ -370,6 +370,10 @@ Work in progress
 
 - `ALGO` set the FM algorithm.
 
+**Data ID**:
+
+- `ALGO` return current algorithm
+
 ## SynthKick23
 
 Synth engine to generate drum sounds using wavetables.
