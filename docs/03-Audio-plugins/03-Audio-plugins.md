@@ -381,10 +381,6 @@ Fm synth engine using 4 operators.
 Work in progress
 
 
-**Values**:
-
-- `ALGO` set the FM algorithm.
-
 **Data ID**:
 
 - `ALGO` return current algorithm
