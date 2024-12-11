@@ -632,8 +632,6 @@ Encoder3 is used to display current audio plugin value for a given parameter.
 Show FM algorithm and change them. The filled square are the carrier where audio is outputted and the not filled square are the operators modulating the frequency.
 
 
-- `COLOR: #FFFFFF` set the text color.
-
 - `BACKGROUND_COLOR: #333333` set the background color.
 
 - `VALUE: pluginName keyName` is used to set the value to control.
@@ -641,6 +639,10 @@ Show FM algorithm and change them. The filled square are the carrier where audio
 - `ENCODER_ID: 0` is used to set the encoder id that will interract with this component.
 
 - `DATA_ID: 0` is used to set the data id that will return the current algorithm layout.
+
+- `TEXT_COLOR: #FFFFFF` set the text color.
+
+- `BORDER_COLOR: #888888` set the border color.
 
 ## GraphComponent
 
