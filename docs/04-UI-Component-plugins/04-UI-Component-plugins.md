@@ -729,6 +729,8 @@ StepEdit component is used to edit a step value.
 
 - `DATA: plugin_name data_id step_index` set plugin target
 
+- `COUNTER_DATA_ID: data_id` is the data id to show active step.
+
 - `ENCODERS: encoder_id1 encoder_id2 encoder_id3` is the id of the encoder to update step value. This component use 3 encoders. In standard view, it will change note, velocity and length. In shift view, it will change note, condition and motion.
 
 - `SHIFT_MODE: 255` set the index of the shift bank to use to switch between velocity/length and condition/motion. There is 255 shift banks share within the whole app.

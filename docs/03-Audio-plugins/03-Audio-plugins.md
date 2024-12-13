@@ -271,6 +271,22 @@ Sequencer audio module can be used to sequence another audio plugin on 32 steps.
 
 - `STEP_ENABLED` toggle selected step
 
+**Data ID**:
+
+- `STEPS` return steps
+
+- `STEP_COUNTER` return current played step
+
+- `STEP_CONDITION` return current step condition
+
+- `CLOCK_COUNTER` return clock counter
+
+- `GET_STEP` get step by index
+
+- `SELECTED_STEP_PTR` return selected step pointer
+
+- `STEP_TOGGLE` toggle selected step
+
 ## SerializeTrack
 
 SerializeTrack plugin is used to serialize track on disk. It will scan all the plugins on the given track and save them on disk.
