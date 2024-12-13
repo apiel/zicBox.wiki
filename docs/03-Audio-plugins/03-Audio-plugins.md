@@ -277,6 +277,8 @@ Sequencer audio module can be used to sequence another audio plugin on 32 steps.
 
 - `STEP_COUNTER` return current played step
 
+- `IS_PLAYING` return is playing
+
 - `STEP_CONDITION` return current step condition
 
 - `CLOCK_COUNTER` return clock counter
