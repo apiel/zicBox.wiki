@@ -105,6 +105,18 @@ EffectDistortion plugin is used to apply distortion effect on audio buffer.
 EffectDistortion2 plugin is used to apply distortion effect on audio buffer.
 
 
+**Values**:
+
+- `LEVEL` to set distortion mix level.
+
+- `DRIVE` to set distortion drive.
+
+- `COMPRESS` to set distortion compression.
+
+- `BASS` to set bass boost.
+
+- `WAVESHAPE` to set waveshape.
+
 ## EffectFilter
 
 EffectFilter is a simple resonant filter.
