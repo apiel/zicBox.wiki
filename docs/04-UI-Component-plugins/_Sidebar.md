@@ -31,7 +31,6 @@
  - [GraphComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#graphcomponent)
  - [HiddenEncoder](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#hiddenencoder)
  - [KeyInfoBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#keyinfobar)
- - [Separator](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#separator)
  - [StepEdit](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#stepedit)
  - [Text](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#text)
 
