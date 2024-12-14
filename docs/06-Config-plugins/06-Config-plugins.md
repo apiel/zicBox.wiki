@@ -19,19 +19,19 @@ To use it, you need to install Duktape and Duktape-dev:
 apt-get install libduktape207 duktape-dev
 ```
 
-To set config from a js script, you need to call `setConfig(key, value);` in the js script:
+To set config from a js script, you need to call `zic(key, value);` in the js script:
 
 ```js
-setConfig("print", "Call ZicBox print from Lua.")
-setConfig("PLUGIN_COMPONENT", "Encoder2 ./plugins/components/build/libzic_Encoder2Component.so")
-setConfig("LOAD_HOST", "config.cfg")
-setConfig("VIEW", "Main")
+zic("print", "Call ZicBox print from Lua.")
+zic("PLUGIN_COMPONENT", "Encoder2 ./plugins/components/build/libzic_Encoder2Component.so")
+zic("LOAD_HOST", "config.cfg")
+zic("VIEW", "Main")
 
 // Let's create an encoder function
 function setEncoder(x, y, width, height, encoder_id, value) {
-  setConfig("COMPONENT", "Encoder2 " + x + " " + y + " " + width + " " + height);
-  setConfig("ENCODER_ID", encoder_id);
-  setConfig("VALUE", value);
+  zic("COMPONENT", "Encoder2 " + x + " " + y + " " + width + " " + height);
+  zic("ENCODER_ID", encoder_id);
+  zic("VALUE", value);
 }
 
 setEncoder(10, 10, 100, 100, 1, "FM DECAY_1");
@@ -50,19 +50,19 @@ Finally run zicBox like this:
 
 ## LuaConfig
 
-To set config from a lua script, you need to call `setConfig(key, value)` in the lua script:
+To set config from a lua script, you need to call `zic(key, value)` in the lua script:
 
 ```lua
-setConfig("print", "Call ZicBox print from Lua.")
-setConfig("PLUGIN_COMPONENT", "Encoder2 ./plugins/components/build/libzic_Encoder2Component.so")
-setConfig("LOAD_HOST", "config.cfg")
-setConfig("VIEW", "Main")
+zic("print", "Call ZicBox print from Lua.")
+zic("PLUGIN_COMPONENT", "Encoder2 ./plugins/components/build/libzic_Encoder2Component.so")
+zic("LOAD_HOST", "config.cfg")
+zic("VIEW", "Main")
 
 -- Let's create an encoder function
 function setEncoder (x, y, width, height, encoder_id, value)
-  setConfig("COMPONENT", "Encoder2" .. x .. " " .. y .. " " .. width .. " " .. height)
-  setConfig("ENCODER_ID", encoder_id)
-  setConfig("VALUE", value)
+  zic("COMPONENT", "Encoder2" .. x .. " " .. y .. " " .. width .. " " .. height)
+  zic("ENCODER_ID", encoder_id)
+  zic("VALUE", value)
 end
 
 setEncoder(10, 10, 100, 100, 1, "FM DECAY_1")
