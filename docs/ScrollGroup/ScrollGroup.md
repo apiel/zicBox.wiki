@@ -1,0 +1,9 @@
+
+ScrollGroup is a container that scroll the grouped component together.
+
+
+- `BACKGROUND_COLOR: color` is the background color of the component.
+
+- `SCROLL_TO_CENTER: true/false` scroll to center (default: false).
+
+- `SCROLL_OFFSET: 100` set the where group component start to scroll. By default 70% from container height.

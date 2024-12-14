@@ -14,3 +14,5 @@
 
 **Icons**
  - [KeypadLayout](https://github.com/apiel/zicBox/wiki/Icons#keypadlayout)
+
+[ScrollGroup](https://github.com/apiel/zicBox/wiki/ScrollGroup)

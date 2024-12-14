@@ -17,3 +17,5 @@
  - [ZicPad](https://github.com/apiel/zicBox/wiki/07-Hardware#zicpad)
 
 [Icons](https://github.com/apiel/zicBox/wiki/Icons)
+
+[ScrollGroup](https://github.com/apiel/zicBox/wiki/ScrollGroup)
