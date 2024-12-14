@@ -33,6 +33,7 @@
  - [KeyInfoBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#keyinfobar)
  - [Separator](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#separator)
  - [StepEdit](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#stepedit)
+ - [Text](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#text)
 
 [05-Controller-plugins](https://github.com/apiel/zicBox/wiki/05-Controller-plugins)
 

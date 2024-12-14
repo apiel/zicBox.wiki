@@ -750,3 +750,24 @@ StepEdit component is used to edit a step value.
 - `TEXT_MOTION1_COLOR: color` is the first color of the motion text.
 
 - `TEXT_MOTION2_COLOR: color` is the second color of the motion text.
+
+## Text
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/text.png" />
+
+Text component is used to display text.
+
+
+**Config**:
+
+- `TEXT: text` is the text of the component.
+
+- `CENTERED: true/false` is if the text should be centered (default: false).
+
+- `FONT_SIZE: size` is the font size of the component.
+
+- `FONT: font` is the font of the component.
+
+- `BACKGROUND_COLOR: color` is the background color of the component.
+
+- `COLOR: color` is the color of the component.
