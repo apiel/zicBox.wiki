@@ -710,6 +710,8 @@ StepEdit component is used to edit a step value.
 
 **Config**:
 
+- `GROUP_RANGE: index1 index2` is the index of the first and last group for selection.
+
 - `DATA: plugin_name data_id step_index` set plugin target
 
 - `COUNTER_DATA_ID: data_id` is the data id to show active step.
