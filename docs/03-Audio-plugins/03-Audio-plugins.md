@@ -389,6 +389,21 @@ Synth engine to generate drum sounds using wavetables.
 
 - `WAVEFORM` return a representation of the selected waveform
 
+## SynthDrumSample
+
+SynthDrumSample is a very basic plugin to play one shot sample with a builtin sequencer.
+
+
+**Values**:
+
+- `END` set the end position of the sample
+
+- `BROWSER` to browse between samples to play.
+
+**Config**:
+
+- `SAMPLES_FOLDER` set samples folder path.
+
 ## SynthFM
 
 Fm synth engine using 4 operators.
@@ -471,7 +486,7 @@ make -C plugins/audio SynthPd
 
 ## SynthSample
 
-SynthSample is a plugin to play samples.
+SynthSample is a multi voice sample player with a bunch of tweaking to transform a simple sample to something completely different...
 
 
 **Values**:
