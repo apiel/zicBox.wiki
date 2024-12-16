@@ -396,6 +396,8 @@ SynthDrumSample is a very basic plugin to play one shot sample with a builtin se
 
 **Values**:
 
+- `START` set the start position of the sample
+
 - `END` set the end position of the sample
 
 - `BROWSER` to browse between samples to play.
