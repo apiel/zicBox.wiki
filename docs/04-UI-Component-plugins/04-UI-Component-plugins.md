@@ -701,6 +701,21 @@ KeyInfoBar components provide some information about the current kaypad layout.
 
 - `TEXT_COLOR: color` is the color of the text.
 
+## SeqSynthBar
+
+
+**Config**:
+
+- `PLUGIN: plugin_name [get_steps_data_id]` set plugin target
+
+- `BACKGROUND_COLOR: color` is the background color of the component.
+
+- `SELECTION_COLOR: color` is the selection color.
+
+- `TEXT_COLOR: color` is the color of the text.
+
+- `STEP_COLOR: color` is the color of the step.
+
 ## StepEdit
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEdit.png" />
