@@ -720,6 +720,8 @@ KeyInfoBar components provide some information about the current kaypad layout.
 
 - `ACTIVE_STEP_COLOR: color` is the color of the active step.
 
+- `NAME_COLOR: color` is the color of the name.
+
 ## StepEdit
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEdit.png" />
