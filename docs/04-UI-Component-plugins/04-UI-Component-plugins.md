@@ -722,6 +722,8 @@ KeyInfoBar components provide some information about the current kaypad layout.
 
 - `NAME_COLOR: color` is the color of the name.
 
+- `LABEL_COLOR: color` is the color of the label.
+
 ## StepEdit
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEdit.png" />
