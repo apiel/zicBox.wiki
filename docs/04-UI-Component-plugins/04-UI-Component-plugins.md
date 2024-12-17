@@ -712,8 +712,6 @@ KeyInfoBar components provide some information about the current kaypad layout.
 
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
-- `SELECTION_COLOR: color` is the selection color.
-
 - `TEXT_COLOR: color` is the color of the text.
 
 - `FOREGROUND_COLOR: color` is the foreground color.
@@ -723,6 +721,8 @@ KeyInfoBar components provide some information about the current kaypad layout.
 - `NAME_COLOR: color` is the color of the name.
 
 - `LABEL_COLOR: color` is the color of the label.
+
+- `SELECTION_COLOR: color` is the selection color.
 
 ## StepEdit
 
