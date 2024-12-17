@@ -714,7 +714,9 @@ KeyInfoBar components provide some information about the current kaypad layout.
 
 - `TEXT_COLOR: color` is the color of the text.
 
-- `STEP_COLOR: color` is the color of the step.
+- `FOREGROUND_COLOR: color` is the foreground color.
+
+- `ACTIVE_STEP_COLOR: color` is the color of the active step.
 
 ## StepEdit
 
