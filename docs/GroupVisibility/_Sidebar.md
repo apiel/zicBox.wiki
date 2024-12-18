@@ -12,6 +12,7 @@
 
 [07-Hardware](https://github.com/apiel/zicBox/wiki/07-Hardware)
 
-[Icons](https://github.com/apiel/zicBox/wiki/Icons)
+**GroupVisibility**
+ - [ScrollGroup](https://github.com/apiel/zicBox/wiki/GroupVisibility#scrollgroup)
 
-**ScrollGroup**
+[Icons](https://github.com/apiel/zicBox/wiki/Icons)
