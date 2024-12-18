@@ -2,7 +2,7 @@
 GroupVisibility is a container that show/hide the components for a given group index.
 
 
-- `GROUP: 0` the group index to show/hide the components.
+- `VISIBILITY_GROUP: 0` the group index to show/hide the components.
 
 ## ScrollGroup
 
