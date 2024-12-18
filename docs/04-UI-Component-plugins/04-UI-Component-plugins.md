@@ -708,7 +708,9 @@ KeyInfoBar components provide some information about the current kaypad layout.
 
 - `SEQ_PLUGIN: plugin_name [get_steps_data_id]` set plugin target for sequencer
 
-- `SYNTH_PLUGIN: plugin_name` set the plugin target for the synth.
+- `NAME_PLUGIN: plugin_name value_key` set the plugin target to be used for the name.
+
+- `VOLUME_PLUGIN: plugin_name value_key` is used for the volume bar (but can be any else).
 
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
