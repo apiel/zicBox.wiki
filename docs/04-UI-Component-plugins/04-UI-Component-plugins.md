@@ -745,9 +745,9 @@ StepEdit component is used to edit a step value.
 
 - `ENCODERS: encoder_id1 encoder_id2 encoder_id3` is the id of the encoder to update step value. This component use 3 encoders. In standard view, it will change note, velocity and length. In shift view, it will change note, condition and motion.
 
-- `SHIFT_MODE: 255` set the index of the shift bank to use to switch between velocity/length and condition/motion. There is 255 shift banks share within the whole app.
+- `SHIFT_MODE: 255` set the index of the context variable bank to use to switch between velocity/length and condition/motion. There is 255 context variable banks share within the whole app.
 
-- `GLOBAL_SHIFT: 0` set the index of the shift bank to detect gloabl shift value.
+- `GLOBAL_SHIFT: 0` set the index of the context variable bank to detect gloabl shift value.
 
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
