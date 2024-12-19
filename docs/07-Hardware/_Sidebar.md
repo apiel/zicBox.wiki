@@ -16,6 +16,6 @@
  - [Zic Pixel](https://github.com/apiel/zicBox/wiki/07-Hardware#zic-pixel)
  - [ZicPad](https://github.com/apiel/zicBox/wiki/07-Hardware#zicpad)
 
-[GroupVisibility](https://github.com/apiel/zicBox/wiki/GroupVisibility)
-
 [Icons](https://github.com/apiel/zicBox/wiki/Icons)
+
+[ScrollGroup](https://github.com/apiel/zicBox/wiki/ScrollGroup)

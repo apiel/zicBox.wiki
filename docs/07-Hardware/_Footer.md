@@ -1,5 +1,5 @@
 
 <p align="center">
-    <b>Previous</b>: <a href="https://github.com/apiel/zicBox/wiki/06-Config-plugins">06-Config-plugins</a>  |  <b>Next</b>: <a href="https://github.com/apiel/zicBox/wiki/GroupVisibility">GroupVisibility</a>
+    <b>Previous</b>: <a href="https://github.com/apiel/zicBox/wiki/06-Config-plugins">06-Config-plugins</a>  |  <b>Next</b>: <a href="https://github.com/apiel/zicBox/wiki/Icons">Icons</a>
 </p>
     
