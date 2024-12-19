@@ -712,6 +712,8 @@ KeyInfoBar components provide some information about the current kaypad layout.
 
 - `VOLUME_PLUGIN: plugin_name value_key` is used for the volume bar (but can be any else).
 
+- `SELECT_ITEM_CONTEXT: context_id` is the context id for the selected item (default is 10).
+
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
 - `TEXT_COLOR: color` is the color of the text.
