@@ -701,6 +701,23 @@ KeyInfoBar components provide some information about the current kaypad layout.
 
 - `TEXT_COLOR: color` is the color of the text.
 
+## SeqProgressBarComponent
+
+
+**Config**:
+
+- `SEQ_PLUGIN: plugin_name [get_steps_data_id]` set plugin target for sequencer
+
+- `VOLUME_PLUGIN: plugin_name value_key` is used for the volume bar (but can be any else).
+
+- `BACKGROUND_COLOR: color` is the background color of the component.
+
+- `FOREGROUND_COLOR: color` is the foreground color.
+
+- `ACTIVE_COLOR: color` is the color of the active step.
+
+- `SELECTION_COLOR: color` is the selection color.
+
 ## SeqSynthBar
 
 
@@ -723,8 +740,6 @@ KeyInfoBar components provide some information about the current kaypad layout.
 - `ACTIVE_STEP_COLOR: color` is the color of the active step.
 
 - `NAME_COLOR: color` is the color of the name.
-
-- `LABEL_COLOR: color` is the color of the label.
 
 - `SELECTION_COLOR: color` is the selection color.
 
