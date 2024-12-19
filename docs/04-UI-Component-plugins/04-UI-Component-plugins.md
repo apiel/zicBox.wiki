@@ -726,8 +726,6 @@ KeyInfoBar components provide some information about the current kaypad layout.
 
 - `SELECTION_COLOR: color` is the selection color.
 
-- `INDEPENDENT: true` is whether the component is independent or not. (default: false) When false, selection will change wether the component is active or not.
-
 ## StepEdit
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEdit.png" />
