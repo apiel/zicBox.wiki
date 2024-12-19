@@ -9,7 +9,7 @@ GroupVisibility is a container that show/hide the components for a given group i
 ScrollGroup is a container that scroll the grouped component together.
 
 
-- `BACKGROUND_COLOR: color` is the background color of the component.
+- `CONTAINER_BACKGROUND_COLOR: color` is the background color of the component.
 
 - `SCROLL_TO_CENTER: true/false` scroll to center (default: false).
 
