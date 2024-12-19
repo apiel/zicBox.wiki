@@ -38,6 +38,8 @@ List of icon used in plugin component:
 
 - `&icon::toggle`
 
+- `&icon::toggle::rect`
+
 ## KeypadLayout
 
 Some components might want to use a keypad layout.
