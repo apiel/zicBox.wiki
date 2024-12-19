@@ -36,6 +36,8 @@ List of icon used in plugin component:
 
 - `&icon::musicNote::pixelated`
 
+- `&icon::toggle`
+
 ## KeypadLayout
 
 Some components might want to use a keypad layout.
