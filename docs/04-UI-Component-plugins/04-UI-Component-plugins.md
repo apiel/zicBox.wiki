@@ -731,8 +731,6 @@ KeyInfoBar components provide some information about the current kaypad layout.
 
 - `SELECT_ITEM_CONTEXT: context_id` is the context id for the selected item (default is 10).
 
-- `VISIBLE_ENCODERS_CONTEXT: context_id` is the context id to determine which encoders are visible (default is 11).
-
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
 - `TEXT_COLOR: color` is the color of the text.
