@@ -16,6 +16,7 @@
  - [EffectGainVolume](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectgainvolume)
  - [EffectGrain](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectgrain)
  - [EffectSampleRateReducer](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectsampleratereducer)
+ - [EffectVolumeDrive](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectvolumedrive)
  - [Mixer](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#mixer)
  - [Sequencer](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#sequencer)
  - [SerializeTrack](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#serializetrack)
