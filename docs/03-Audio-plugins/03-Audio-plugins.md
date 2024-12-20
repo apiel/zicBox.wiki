@@ -206,6 +206,8 @@ EffectVolumeDrive plugin is used to apply gain and volume on audio buffer.
 
 - `VOLUME` to set volume. Till 100, it is the volume percentage, after 100 it is the gain.
 
+- `DRIVE` to set drive and compression.
+
 ## Mixer
 
 Mixer audio plugin is used to mix tracks together.
