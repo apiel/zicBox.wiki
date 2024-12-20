@@ -600,6 +600,8 @@ Encoder3 is used to display current audio plugin value for a given parameter.
 
 - `FLOAT_PRECISION: 2` set how many digits after the decimal point (by default none)
 
+- `USE_SECOND_COLOR: value` set the percentage value when `BAR2_COLOR` should be used instead of `BAR_COLOR`, e.g. 0.5 will switch at 50%
+
 - `SHOW_GROUP: TRUE` show group if the component is part of the current active group (default FALSE)
 
 - `SHOW_VALUE: TRUE` show value (default TRUE)
