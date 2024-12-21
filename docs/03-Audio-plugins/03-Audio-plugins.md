@@ -217,8 +217,6 @@ Mixer audio plugin is used to mix tracks together.
 - `Mixer12` is a 12-track mixer.
 
 
-By default, the mixing output goes to track 0.
-
 And input tracks start at 1, then 2, 3, ....
 
 **Value**:
@@ -238,8 +236,6 @@ And input tracks start at 1, then 2, 3, ....
 **Config**:
 
 - `TRACK_START: 7` to set track 7 as first track, then 8, 9, ...
-
-- `TRACK_TARGET: 0` to set output to track 0.
 
 - `DIVIDER: 0.5` to set a custom divider. By default, divider equals 1 divided by the number of tracks.
 
