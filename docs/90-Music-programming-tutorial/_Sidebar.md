@@ -17,6 +17,11 @@
  - [Fixed point vs floating point](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#fixed-point-vs-floating-point)
  - [Let's make some noise](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#let's-make-some-noise)
  - [Audio chunk](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#audio-chunk)
+ - [Sine wave](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#sine-wave)
+ - [Amplitude envelop](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#amplitude-envelop)
+ - [Lookup table](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#lookup-table)
+ - [Linear interpolation](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#linear-interpolation)
+ - [Wavetable](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#wavetable)
 
 [Icons](https://github.com/apiel/zicBox/wiki/Icons)
 
