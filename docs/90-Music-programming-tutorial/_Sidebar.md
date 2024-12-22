@@ -16,6 +16,7 @@
  - [Which programming language](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#which-programming-language)
  - [Fixed point vs floating point](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#fixed-point-vs-floating-point)
  - [Let's make some noise](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#let's-make-some-noise)
+ - [Audio chunk](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#audio-chunk)
 
 [Icons](https://github.com/apiel/zicBox/wiki/Icons)
 
