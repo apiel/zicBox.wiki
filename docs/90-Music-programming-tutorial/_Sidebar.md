@@ -14,6 +14,7 @@
 
 **90-Music-programming-tutorial**
  - [Which programming language](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#which-programming-language)
+ - [Fixed point vs floating point](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#fixed-point-vs-floating-point)
 
 [Icons](https://github.com/apiel/zicBox/wiki/Icons)
 
