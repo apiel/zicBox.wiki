@@ -820,7 +820,7 @@ Value component is used to display an audio plugin value.
 
 - `USE_STRING_VALUE: true` use the string value instead of the floating point one (default: false)
 
-- `SHOW_BAR: true` shows the bar (default: true)
+- `BAR_HEIGHT: 2` set the bar height (default: 2)
 
 - `SHOW_VALUE: true` shows the value (default: true)
 
