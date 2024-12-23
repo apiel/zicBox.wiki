@@ -30,11 +30,11 @@
  - [FmAlgo](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#fmalgo)
  - [GraphComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#graphcomponent)
  - [HiddenEncoder](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#hiddenencoder)
- - [KeyInfoBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#keyinfobar)
  - [SeqProgressBarComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#seqprogressbarcomponent)
  - [SeqSynthBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#seqsynthbar)
  - [StepEdit](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#stepedit)
  - [Text](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#text)
+ - [TextGrid](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#textgrid)
 
 [05-Controller-plugins](https://github.com/apiel/zicBox/wiki/05-Controller-plugins)
 

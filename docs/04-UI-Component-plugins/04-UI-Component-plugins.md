@@ -686,21 +686,6 @@ Hidden encoder component is used to change a value without showing it.
 
 - `ENCODER_ID: 0` is used to set the encoder id that will interract with this component
 
-## KeyInfoBar
-
-KeyInfoBar components provide some information about the current kaypad layout.
-
-
-**Config**:
-
-- `ROW: text text text text text` is the text to add in row.
-
-- `SHIFT_VISIBILITY: index value` is the index and value to make the component visible or not.
-
-- `BACKGROUND_COLOR: color` is the color of the background.
-
-- `TEXT_COLOR: color` is the color of the text.
-
 ## SeqProgressBarComponent
 
 
@@ -798,3 +783,18 @@ Text component is used to display text.
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
 - `COLOR: color` is the color of the component.
+
+## TextGrid
+
+TextGrid components to display text in a table.
+
+
+**Config**:
+
+- `ROW: text text text text text` is the text to add in row.
+
+- `SHIFT_VISIBILITY: index value` is the index and value to make the component visible or not.
+
+- `BACKGROUND_COLOR: color` is the color of the background.
+
+- `TEXT_COLOR: color` is the color of the text.
