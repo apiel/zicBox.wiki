@@ -35,6 +35,7 @@
  - [StepEdit](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#stepedit)
  - [Text](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#text)
  - [TextGrid](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#textgrid)
+ - [Value](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#value)
 
 [05-Controller-plugins](https://github.com/apiel/zicBox/wiki/05-Controller-plugins)
 

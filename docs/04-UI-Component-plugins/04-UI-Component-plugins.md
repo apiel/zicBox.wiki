@@ -802,3 +802,44 @@ TextGrid components to display text in a table.
 - `TEXT_COLOR2: color` is the color of the text.
 
 - `ITEM_BACKGROUND: color` is the color of the item background.
+
+## Value
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/value.png" />
+
+Value component is used to display an audio plugin value.
+
+
+**Config**:
+
+- `VALUE: pluginName keyName` is used to set the value to control
+
+- `ENCODER_ID: 0` is used to set the encoder id that will interract with this component
+
+- `FLOAT_PRECISION: 2` set how many digits after the decimal point (by default none)
+
+- `SHOW_BAR: true` shows the bar (default: true)
+
+- `SHOW_VALUE: true` shows the value (default: true)
+
+- `SHOW_UNIT: true` shows the unit (default: true)
+
+- `SHOW_LABEL: true` shows the label (default: true)
+
+- `VALUE_FONT_SIZE: size` is the font size of the component.
+
+- `LABEL_FONT_SIZE: size` is the font size of the component.
+
+- `UNIT_FONT_SIZE: size` is the font size of the component.
+
+- `FONT: font` is the font of the component.
+
+- `BACKGROUND_COLOR: color` is the background color of the component.
+
+- `VALUE_COLOR: color` is the color of the value.
+
+- `BAR_COLOR: color` is the color of the bar.
+
+- `UNIT_COLOR: color` is the color of the unit.
+
+- `LABEL_COLOR: color` is the color of the label.
