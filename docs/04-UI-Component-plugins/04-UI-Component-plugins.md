@@ -798,3 +798,7 @@ TextGrid components to display text in a table.
 - `BACKGROUND_COLOR: color` is the color of the background.
 
 - `TEXT_COLOR: color` is the color of the text.
+
+- `TEXT_COLOR2: color` is the color of the text.
+
+- `ITEM_BACKGROUND: color` is the color of the item background.
