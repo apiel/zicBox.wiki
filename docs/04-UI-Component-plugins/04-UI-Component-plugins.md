@@ -818,6 +818,8 @@ Value component is used to display an audio plugin value.
 
 - `FLOAT_PRECISION: 2` set how many digits after the decimal point (by default none)
 
+- `USE_STRING_VALUE: true` use the string value instead of the floating point one (default: false)
+
 - `SHOW_BAR: true` shows the bar (default: true)
 
 - `SHOW_VALUE: true` shows the value (default: true)
