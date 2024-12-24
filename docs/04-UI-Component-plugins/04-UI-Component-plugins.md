@@ -765,6 +765,8 @@ Hidden encoder component is used to change a value without showing it.
 
 ## SeqProgressBarComponent
 
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/seqProgressBar.png" />
+
 
 **Config**:
 
@@ -781,6 +783,8 @@ Hidden encoder component is used to change a value without showing it.
 - `SELECTION_COLOR: color` is the selection color.
 
 ## SeqSynthBar
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/seqSynthBar.png" />
 
 
 **Config**:
