@@ -5,7 +5,6 @@
 [03-Audio-plugins](https://github.com/apiel/zicBox/wiki/03-Audio-plugins)
 
 **04-UI-Component-plugins**
- - [Containers](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#containers)
  - [ScrollGroup](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#scrollgroup)
  - [Visibility](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#visibility)
  - [Icons](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#icons)
