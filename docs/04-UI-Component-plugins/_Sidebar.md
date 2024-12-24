@@ -5,6 +5,11 @@
 [03-Audio-plugins](https://github.com/apiel/zicBox/wiki/03-Audio-plugins)
 
 **04-UI-Component-plugins**
+ - [Containers](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#containers)
+ - [ScrollGroup](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#scrollgroup)
+ - [Visibility](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#visibility)
+ - [Icons](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#icons)
+ - [KeypadLayout](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#keypadlayout)
  - [SDL ButtonBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sdl-buttonbar)
  - [SDL Button](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sdl-button)
  - [SDL Encoder2](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sdl-encoder2)
@@ -44,7 +49,3 @@
 [07-Hardware](https://github.com/apiel/zicBox/wiki/07-Hardware)
 
 [90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
-
-[Icons](https://github.com/apiel/zicBox/wiki/Icons)
-
-[ScrollGroup](https://github.com/apiel/zicBox/wiki/ScrollGroup)

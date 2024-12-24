@@ -22,7 +22,3 @@
  - [Lookup table](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#lookup-table)
  - [Linear interpolation](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#linear-interpolation)
  - [Wavetable](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#wavetable)
-
-[Icons](https://github.com/apiel/zicBox/wiki/Icons)
-
-[ScrollGroup](https://github.com/apiel/zicBox/wiki/ScrollGroup)

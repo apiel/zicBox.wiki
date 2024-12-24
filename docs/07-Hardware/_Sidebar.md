@@ -17,7 +17,3 @@
  - [ZicPad](https://github.com/apiel/zicBox/wiki/07-Hardware#zicpad)
 
 [90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
-
-[Icons](https://github.com/apiel/zicBox/wiki/Icons)
-
-[ScrollGroup](https://github.com/apiel/zicBox/wiki/ScrollGroup)

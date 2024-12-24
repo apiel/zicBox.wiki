@@ -1,4 +1,82 @@
 
+## Containers
+
+
+## ScrollGroup
+
+ScrollGroup is a container that scroll the grouped component together.
+
+
+- `CONTAINER_BACKGROUND_COLOR: color` is the background color of the component.
+
+- `SCROLL_TO_CENTER: true/false` scroll to center (default: false).
+
+- `SCROLL_OFFSET: 100` set the where group component start to scroll. By default 70% from container height.
+
+## Visibility
+
+Visibility is a container that show/hide the components for a given group index.
+
+
+- `CONTAINER_BACKGROUND_COLOR: color` is the background color of the component.
+
+- `VISIBILITY_GROUP: 0` the group index to show/hide the components.
+
+- `VISIBILITY_CONTEXT: index SHOW/HIDE value` the context index to show/hide the components for a given value.
+
+
+
+## Icons
+
+List of icon used in plugin component:
+
+
+- `&icon::backspace`
+
+- `&icon::play`
+
+- `&icon::play::filled`
+
+- `&icon::stop`
+
+- `&icon::stop::filled`
+
+- `&icon::pause`
+
+- `&icon::pause::filled`
+
+- `&icon::arrowUp`
+
+- `&icon::arrowUp::filled`
+
+- `&icon::arrowDown`
+
+- `&icon::arrowDown::filled`
+
+- `&icon::arrowLeft`
+
+- `&icon::arrowLeft::filled`
+
+- `&icon::arrowRight`
+
+- `&icon::arrowRight::filled`
+
+- `&icon::musicNote`
+
+- `&icon::musicNote::pixelated`
+
+- `&icon::toggle`
+
+- `&icon::toggle::rect`
+
+## KeypadLayout
+
+Some components might want to use a keypad layout.
+
+
+- `KEYMAP: controllerName key action [param] [color]` Map an action to a controller key. Use `Keyboard` as `controllerName` to use computer keyboard. Use 'A' to 'Z' and '0' to '9' to use computer keyboard. Other key should use scancode number without quotes.
+
+
 SDL Components
 
 ZicBox load UI plugin, called component, and organize them by views. Those components have access to each others and to the audio plugins.
