@@ -21,7 +21,7 @@ Visibility is a container that show/hide the components for a given group index.
 
 - `VISIBILITY_GROUP: 0` the group index to show/hide the components.
 
-- `VISIBILITY_CONTEXT: index SHOW_WHEN/SHOW_WHEN_NOT/SHOW_WHEN_UPPER/SHOW_WHEN_LOWER value` the context index to show/hide the components for a given value.
+- `VISIBILITY_CONTEXT: index SHOW_WHEN/SHOW_WHEN_NOT/SHOW_WHEN_OVER/SHOW_WHEN_UNDER value` the context index to show/hide the components for a given value.
 
 
 
@@ -874,23 +874,6 @@ StepEdit component is used to edit a step value.
 - `TEXT_MOTION1_COLOR: color` is the first color of the motion text.
 
 - `TEXT_MOTION2_COLOR: color` is the second color of the motion text.
-
-## SynthBar
-
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/synthBar.png" />
-
-
-**Config**:
-
-- `SELECT_ITEM_CONTEXT: context_id` is the context id for the selected item (default is 10).
-
-- `BACKGROUND_COLOR: color` is the background color of the component.
-
-- `TEXT_COLOR: color` is the color of the text.
-
-- `FOREGROUND_COLOR: color` is the foreground color.
-
-- `SELECTION_COLOR: color` is the selection color.
 
 ## Text
 
