@@ -828,6 +828,8 @@ Hidden encoder component is used to change a value without showing it.
 
 - `SELECT_ITEM_CONTEXT: context_id` is the context id for the selected item (default is 10).
 
+- `ITEMS: name name name name name` is the name of the items.
+
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
 - `TEXT_COLOR: color` is the color of the text.
