@@ -21,7 +21,7 @@ Visibility is a container that show/hide the components for a given group index.
 
 - `VISIBILITY_GROUP: 0` the group index to show/hide the components.
 
-- `VISIBILITY_CONTEXT: index SHOW/HIDE value` the context index to show/hide the components for a given value.
+- `VISIBILITY_CONTEXT: index SHOW_WHEN/SHOW_WHEN_NOT/SHOW_WHEN_UPPER/SHOW_WHEN_LOWER value` the context index to show/hide the components for a given value.
 
 
 
