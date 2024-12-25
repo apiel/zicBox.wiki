@@ -763,28 +763,9 @@ Hidden encoder component is used to change a value without showing it.
 
 - `ENCODER_ID: 0` is used to set the encoder id that will interract with this component
 
-## SeqProgressBarComponent
+## SeqBar
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/seqProgressBar.png" />
-
-
-**Config**:
-
-- `SEQ_PLUGIN: plugin_name [get_steps_data_id]` set plugin target for sequencer
-
-- `VOLUME_PLUGIN: plugin_name value_key` is used for the volume bar (but can be any else).
-
-- `BACKGROUND_COLOR: color` is the background color of the component.
-
-- `FOREGROUND_COLOR: color` is the foreground color.
-
-- `ACTIVE_COLOR: color` is the color of the active step.
-
-- `SELECTION_COLOR: color` is the selection color.
-
-## SeqSynthBar
-
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/seqSynthBar.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/seqBar.png" />
 
 
 **Config**:
@@ -806,6 +787,25 @@ Hidden encoder component is used to change a value without showing it.
 - `ACTIVE_STEP_COLOR: color` is the color of the active step.
 
 - `NAME_COLOR: color` is the color of the name.
+
+- `SELECTION_COLOR: color` is the selection color.
+
+## SeqProgressBarComponent
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/seqProgressBar.png" />
+
+
+**Config**:
+
+- `SEQ_PLUGIN: plugin_name [get_steps_data_id]` set plugin target for sequencer
+
+- `VOLUME_PLUGIN: plugin_name value_key` is used for the volume bar (but can be any else).
+
+- `BACKGROUND_COLOR: color` is the background color of the component.
+
+- `FOREGROUND_COLOR: color` is the foreground color.
+
+- `ACTIVE_COLOR: color` is the color of the active step.
 
 - `SELECTION_COLOR: color` is the selection color.
 
@@ -843,6 +843,23 @@ StepEdit component is used to edit a step value.
 - `TEXT_MOTION1_COLOR: color` is the first color of the motion text.
 
 - `TEXT_MOTION2_COLOR: color` is the second color of the motion text.
+
+## SynthBar
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/synthBar.png" />
+
+
+**Config**:
+
+- `SELECT_ITEM_CONTEXT: context_id` is the context id for the selected item (default is 10).
+
+- `BACKGROUND_COLOR: color` is the background color of the component.
+
+- `TEXT_COLOR: color` is the color of the text.
+
+- `FOREGROUND_COLOR: color` is the foreground color.
+
+- `SELECTION_COLOR: color` is the selection color.
 
 ## Text
 
