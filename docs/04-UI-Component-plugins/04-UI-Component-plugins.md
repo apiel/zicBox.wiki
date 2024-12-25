@@ -824,8 +824,6 @@ Hidden encoder component is used to change a value without showing it.
 
 - `NAME: name` set the name of the component.
 
-- `SHOW_LEFT_ARROW: true` show the left arrow.
-
 - `VOLUME_PLUGIN: plugin_name value_key` is used for the volume bar (but can be any else).
 
 - `SELECT_ITEM_CONTEXT: context_id` is the context id for the selected item (default is 10).
