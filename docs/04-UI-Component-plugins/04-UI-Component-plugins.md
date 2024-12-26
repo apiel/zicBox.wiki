@@ -946,6 +946,8 @@ Value component is used to display an audio plugin value.
 
 - `SHOW_LABEL: true` shows the label (default: true)
 
+- `SHOW_LABEL_OVER_VALUE: true` shows the label over the value (default: false) `
+
 - `VALUE_FONT_SIZE: size` is the font size of the component.
 
 - `LABEL_FONT_SIZE: size` is the font size of the component.
