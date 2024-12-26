@@ -197,6 +197,19 @@ EffectSampleRateReducer plugin is used to reduce sample rate on audio buffer.
 
 - `SAMPLE_STEP` to set sample step reduction.
 
+## EffectVolumeClipping
+
+EffectVolumeClipping plugin is used to clipping and volume on audio buffer.
+
+
+**Values**:
+
+- `VOLUME` to set volume. Till 100, it is the volume percentage, after 100 it is the gain.
+
+- `GAIN_CLIPPING` set the clipping level.
+
+- `DRIVE` to set drive and compression.
+
 ## EffectVolumeDrive
 
 EffectVolumeDrive plugin is used to apply gain and volume on audio buffer.
