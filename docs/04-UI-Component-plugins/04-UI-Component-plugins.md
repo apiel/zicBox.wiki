@@ -638,6 +638,8 @@ Show a representation of a drum envelop (envelop with relative time and modulati
 
 - `ENCODER_TIME: id` is the id of the encoder to control the time.
 
+- `RENDER_TITLE_ON_TOP: true/false` is if the title should be rendered on top (default: true).
+
 - `ENCODER_MODULATION: id` is the id of the encoder to control the modulation.
 
 - `BACKGROUND_COLOR: color` is the background color of the component.
