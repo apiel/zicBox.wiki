@@ -299,6 +299,8 @@ Sequencer audio module can be used to sequence another audio plugin on 32 steps.
 
 - `STEP_CONDITION` set selected step condition
 
+- `STEP_MOTION` set selected step motion
+
 - `STEP_NOTE` set selected step note
 
 - `STEP_ENABLED` toggle selected step
