@@ -826,6 +826,8 @@ Hidden encoder component is used to change a value without showing it.
 
 - `VOLUME_PLUGIN: plugin_name value_key` is used for the volume bar (but can be any else).
 
+- `SELECT_MENU_CONTEXT: context_id` is the context id for the selected menu (default is 11).
+
 - `SELECT_ITEM_CONTEXT: context_id` is the context id for the selected item (default is 10).
 
 - `ITEMS: name name name name name` is the name of the items.
