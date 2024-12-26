@@ -911,7 +911,7 @@ TextGrid components to display text in a table.
 
 - `ROW: text text text text text` is the text to add in row.
 
-- `SHIFT_VISIBILITY: index value` is the index and value to make the component visible or not.
+- `VISIBILITY_CONTEXT: index SHOW_WHEN/SHOW_WHEN_NOT/SHOW_WHEN_OVER/SHOW_WHEN_UNDER value` the context index to show/hide the components for a given value.
 
 - `BACKGROUND_COLOR: color` is the color of the background.
 
