@@ -936,6 +936,8 @@ Value component is used to display an audio plugin value.
 
 - `BAR_HEIGHT: 2` set the bar height (default: 2)
 
+- `BAR_BG_HEIGHT: 1` set the bar background height (default: 1)
+
 - `VERTICAL_ALIGN_CENTER: true` set the text vertical alignment to center (default: false)
 
 - `SHOW_VALUE: true` shows the value (default: true)
