@@ -960,7 +960,7 @@ Value component is used to display an audio plugin value.
 
 - `SHOW_LABEL: true` shows the label (default: true)
 
-- `SHOW_LABEL_OVER_VALUE: 4` shows the label over the value, 4 px from the top of the component (default: 0) `
+- `SHOW_LABEL_OVER_VALUE: 4` shows the label over the value, 4 px from the top of the component (default: -1) `
 
 - `LABEL: label` is the label of the component.
 
