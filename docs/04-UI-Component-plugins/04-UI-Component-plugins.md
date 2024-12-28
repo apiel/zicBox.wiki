@@ -846,6 +846,15 @@ Hidden encoder component is used to change a value without showing it.
 
 - `SELECTION_COLOR: color` is the selection color.
 
+## Spectrogram
+
+Spectrogram components to display audio spectrogram.
+
+
+**Config**:
+
+- `BACKGROUND_COLOR: color` is the background color of the component.
+
 ## StepEdit
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEdit.png" />

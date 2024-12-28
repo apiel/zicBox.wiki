@@ -34,6 +34,15 @@ AudioOutputPulse plugin is used to write audio output to PulseAudio.
 - `DEVICE: name` to set output device name. If not defined, default device will be used.
 
 
+## AudioSpectrogram
+
+AudioSpectrogram plugin is used to keep track of audio buffer.
+
+
+**Data ID**:
+
+- `BUFFER` return a representation of the current audio track
+
 ## EffectDelay
 
 EffectDelay plugin is used to apply delay or reverb effect on audio buffer.

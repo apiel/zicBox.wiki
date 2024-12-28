@@ -7,6 +7,7 @@
  - [AudioInputPulse](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#audioinputpulse)
  - [AudioOutputAlsa](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#audiooutputalsa)
  - [AudioOutputPulse](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#audiooutputpulse)
+ - [AudioSpectrogram](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#audiospectrogram)
  - [EffectDelay](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectdelay)
  - [EffectDistortion](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectdistortion)
  - [EffectDistortion2](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectdistortion2)
