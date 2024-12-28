@@ -32,7 +32,7 @@
  - [Drum envelop](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#drum-envelop)
  - [Encoder3](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#encoder3)
  - [FmAlgo](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#fmalgo)
- - [GraphComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#graphcomponent)
+ - [GraphEncoderComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#graphencodercomponent)
  - [HiddenEncoder](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#hiddenencoder)
  - [SeqBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#seqbar)
  - [SeqProgressBarComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#seqprogressbarcomponent)

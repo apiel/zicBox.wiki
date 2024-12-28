@@ -725,9 +725,9 @@ Show FM algorithm and change them. The filled square are the carrier where audio
 
 - `BORDER_COLOR: #888888` set the border color.
 
-## GraphComponent
+## GraphEncoderComponent
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/graph.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/graphEncoder.png" />
 
 Show a representation of data points and provide a way to control them.
 
