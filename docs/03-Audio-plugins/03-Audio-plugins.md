@@ -151,6 +151,8 @@ Cutoff frequency will switch from low pass filter to high pass filter when reach
 
 - `RESONANCE` to set resonance.
 
+- `STRING_CUTOFF_FORMAT` set the string value format for the cutoff.
+
 ## EffectFilterMultiModeMoog
 
 EffectFilterMultiModeMoog plugin is used to apply a simulation of the Moog filter on audio buffer.
