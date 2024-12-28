@@ -972,6 +972,8 @@ Value component is used to display an audio plugin value.
 
 - `FONT: font` is the font of the component.
 
+- `VALUE_FONT: font` is the font of the value.
+
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
 - `VALUE_COLOR: color` is the color of the value.
