@@ -765,6 +765,17 @@ Hidden encoder component is used to change a value without showing it.
 
 - `ENCODER_ID: 0` is used to set the encoder id that will interract with this component
 
+## Rect
+
+Rect components to draw a rectangle.
+
+
+**Config**:
+
+- `COLOR: color` is the color of the component.
+
+- `FILLED: true/false` is if the rectangle should be filled (default: true).
+
 ## SeqBar
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/seqBar.png" />

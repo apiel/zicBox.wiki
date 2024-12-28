@@ -34,6 +34,7 @@
  - [FmAlgo](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#fmalgo)
  - [GraphEncoderComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#graphencodercomponent)
  - [HiddenEncoder](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#hiddenencoder)
+ - [Rect](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#rect)
  - [SeqBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#seqbar)
  - [SeqProgressBarComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#seqprogressbarcomponent)
  - [SeqSynthBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#seqsynthbar)
