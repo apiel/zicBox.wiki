@@ -866,6 +866,16 @@ Spectrogram components to display audio spectrogram.
 
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
+- `WAVE_COLOR_OUT: color` is the color of the wave.
+
+- `WAVE_COLOR_MIDDLE: color` is the color of the wave.
+
+- `WAVE_COLOR_IN: color` is the color of the wave.
+
+- `TEXT_COLOR: color` is the color of the text.
+
+- `TEXT: text` is the text to display.
+
 ## StepEdit
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEdit.png" />
