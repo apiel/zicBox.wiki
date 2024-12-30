@@ -833,8 +833,6 @@ Rect components to draw a rectangle.
 
 - `SEQ_PLUGIN: plugin_name [get_steps_data_id]` set plugin target for sequencer
 
-- `SERIALIZE_PLUGIN: plugin_name` set the plugin target to be used for the loading clip/variation.
-
 - `NAME_PLUGIN: plugin_name value_key` set the plugin target to be used for the name.
 
 - `NAME: name` set the name of the component.
@@ -844,8 +842,6 @@ Rect components to draw a rectangle.
 - `SELECT_MENU_CONTEXT: context_id` is the context id for the selected synth menu (default is 11).
 
 - `SELECT_ITEM_CONTEXT: context_id` is the context id for the selected item (default is 10).
-
-- `MODE_CONTEXT: context_id` is the context id for the mode to switch between sequencer and clip view (default is 9).
 
 - `ITEMS: name name name name name` is the name of the items.
 
