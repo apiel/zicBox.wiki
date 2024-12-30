@@ -34,4 +34,4 @@ AUDIO_PLUGIN: MultiModeFilter ./plugins/audio/build/libzic_EffectFilterMultiMode
 
 - `TRACK_MIDI_CHANNEL: track channel` assign a midi channel to a given track for a note on/off, e.g. `TRACK_MIDI_CHANNEL: 1 2`
 
-> Find an example on how to use the host in standalone mode (without ZicBox) in `standalone_demo.cpp`.
+> Find an example on how to use the host embedded in your own application: `use_host_demo.cpp`.
