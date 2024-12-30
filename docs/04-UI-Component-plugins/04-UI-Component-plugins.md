@@ -943,6 +943,8 @@ TextGrid components to display text in a table.
 
 - `VISIBILITY_CONTEXT: index SHOW_WHEN/SHOW_WHEN_NOT/SHOW_WHEN_OVER/SHOW_WHEN_UNDER value` the context index to show/hide the components for a given value.
 
+- `VISIBILITY_GROUP: SHOW_WHEN/SHOW_WHEN_NOT/SHOW_WHEN_OVER/SHOW_WHEN_UNDER group_id` the group index to show/hide the components.
+
 - `BACKGROUND_COLOR: color` is the color of the background.
 
 - `TEXT_COLOR: color` is the color of the text.
