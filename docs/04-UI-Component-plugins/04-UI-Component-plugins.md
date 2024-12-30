@@ -833,6 +833,8 @@ Rect components to draw a rectangle.
 
 - `SEQ_PLUGIN: plugin_name [get_steps_data_id]` set plugin target for sequencer
 
+- `SERIALIZE_PLUGIN: plugin_name` set the plugin target to be used for the loading clip/variation.
+
 - `NAME_PLUGIN: plugin_name value_key` set the plugin target to be used for the name.
 
 - `NAME: name` set the name of the component.
