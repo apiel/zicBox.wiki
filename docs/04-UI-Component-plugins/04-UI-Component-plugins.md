@@ -839,9 +839,11 @@ Rect components to draw a rectangle.
 
 - `VOLUME_PLUGIN: plugin_name value_key` is used for the volume bar (but can be any else).
 
-- `SELECT_MENU_CONTEXT: context_id` is the context id for the selected menu (default is 11).
+- `SELECT_MENU_CONTEXT: context_id` is the context id for the selected synth menu (default is 11).
 
 - `SELECT_ITEM_CONTEXT: context_id` is the context id for the selected item (default is 10).
+
+- `MODE_CONTEXT: context_id` is the context id for the mode to switch between sequencer and clip view (default is 9).
 
 - `ITEMS: name name name name name` is the name of the items.
 
