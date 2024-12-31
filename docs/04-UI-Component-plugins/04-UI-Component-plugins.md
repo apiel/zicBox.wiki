@@ -620,6 +620,12 @@ Clips components to draw a rectangle.
 
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
+- `FOREGROUND_COLOR: color` is the foreground color of the component.
+
+- `TEXT_COLOR: color` is the text color of the component.
+
+- `COLOR: color` is the foreground color of the component.
+
 - `PLUGIN: plugin_name` set plugin target for serializer
 
 ## Drum envelop
