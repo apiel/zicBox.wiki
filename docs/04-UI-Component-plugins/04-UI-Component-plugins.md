@@ -611,6 +611,17 @@ Show a representation of the ADSR envdelop.
 
 - `VALUES: A_value D_value S_value R_value` are the values id for the encoders and data point.
 
+## Clips
+
+Clips components to draw a rectangle.
+
+
+**Config**:
+
+- `BACKGROUND_COLOR: color` is the background color of the component.
+
+- `PLUGIN: plugin_name` set plugin target for serializer
+
 ## Drum envelop
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/DrumEnvelop.png" />
