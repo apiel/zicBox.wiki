@@ -349,7 +349,7 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 
 - `MAX_VARIATION: 12` to set max variation. By default it is `12`.
 
-- `EDIT_VARIATION: true` toggle to enable variation edit mode. If set to false variation will be read only. If set to true, every changes will be save before to switch to the next variation. Default is true`
+- `EDIT_VARIATION: true` toggle to enable variation edit mode. If set to false variation will be read only. If set to true, every changes will be save before to switch to the next variation. Default is false`
 
 **Data ID**:
 
