@@ -628,6 +628,8 @@ Clips components to draw a rectangle.
 
 - `PLUGIN: plugin_name` set plugin target for serializer
 
+- `SEQ_PLUGIN: plugin_name` set plugin target for sequencer.
+
 ## Drum envelop
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/DrumEnvelop.png" />
