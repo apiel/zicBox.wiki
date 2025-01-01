@@ -68,6 +68,8 @@ List of icon used in plugin component:
 
 - `&icon::toggle::rect`
 
+- `&icon::trash`
+
 ## KeypadLayout
 
 Some components might want to use a keypad layout.
