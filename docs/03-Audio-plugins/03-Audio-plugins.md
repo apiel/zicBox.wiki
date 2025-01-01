@@ -365,6 +365,8 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 
 - `SAVE_VARIATION` save variation
 
+- `LOAD_VARIATION` load variation
+
 **Values**:
 
 - `PITCH` set the pitch.
