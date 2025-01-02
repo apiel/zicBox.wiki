@@ -345,7 +345,9 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 
 **Config**:
 
-- `FILEPATH: filepath` to set filepath. By default it is `serialized/track.cfg`.
+- `FILENAME: filename` to set filename. By default it is `track`.
+
+- `PROJECT_FOLDER: projectFolder` to set project folder. By default it is `projects`.
 
 - `MAX_VARIATION: 12` to set max variation. By default it is `12`.
 
@@ -353,7 +355,7 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 
 **Data ID**:
 
-- `SET_FILEPATH` set filepath
+- `SET_FILENAME` set filename
 
 - `SERIALIZE` serialize
 
