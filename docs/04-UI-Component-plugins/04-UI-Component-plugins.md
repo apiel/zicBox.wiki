@@ -949,6 +949,8 @@ Text component is used to display text.
 
 - `FONT: font` is the font of the component.
 
+- `FONT_HEIGHT: height` is the font height of the component.
+
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
 - `COLOR: color` is the color of the component.
