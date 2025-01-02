@@ -795,7 +795,9 @@ Keyboard components to display keyboard.
 
 **Config**:
 
-- `CANCEL_VIEW: viewName` is the view to return when the cancel button is pressed.
+- `REDIRECT_VIEW: viewName` is the view to return when the edit is finished.
+
+- `DONE_DATA: plugin data_id` is the data id to return when the edit is done.
 
 - `BACKGROUND_COLOR: color` is the color of the background.
 
