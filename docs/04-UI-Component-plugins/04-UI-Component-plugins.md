@@ -816,7 +816,7 @@ List components to display list of items.
 
 - `REDIRECT_VIEW: viewName` is the view to return when the edit is finished.
 
-- `DONE_DATA: plugin data_id` is the data id to return when the edit is done.
+- `PLUGIN: plugin` is the plugin to use to make action on the list.
 
 - `BACKGROUND_COLOR: color` is the color of the background.
 
