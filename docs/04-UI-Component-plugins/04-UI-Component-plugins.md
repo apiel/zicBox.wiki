@@ -32,6 +32,8 @@ List of icon used in plugin component:
 
 - `&icon::backspace`
 
+- `&icon::backspace::filled`
+
 - `&icon::play`
 
 - `&icon::play::filled`
@@ -785,6 +787,21 @@ Hidden value component is used to change a value without showing it.
 - `VALUE: pluginName keyName` is used to set the value to control
 
 - `ENCODER_ID: 0` is used to set the encoder id that will interract with this component
+
+## Keyboard
+
+Keyboard components to display keyboard.
+
+
+**Config**:
+
+- `BACKGROUND_COLOR: color` is the color of the background.
+
+- `TEXT_COLOR: color` is the color of the text.
+
+- `SELECTION_COLOR: color` is the color of the selection.
+
+- `ITEM_BACKGROUND: color` is the color of the item background.
 
 ## Rect
 
