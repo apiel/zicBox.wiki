@@ -807,6 +807,25 @@ Keyboard components to display keyboard.
 
 - `ITEM_BACKGROUND: color` is the color of the item background.
 
+## List
+
+List components to display list of items.
+
+
+**Config**:
+
+- `REDIRECT_VIEW: viewName` is the view to return when the edit is finished.
+
+- `DONE_DATA: plugin data_id` is the data id to return when the edit is done.
+
+- `BACKGROUND_COLOR: color` is the color of the background.
+
+- `TEXT_COLOR: color` is the color of the text.
+
+- `SELECTION_COLOR: color` is the color of the selection.
+
+- `ITEM_BACKGROUND: color` is the color of the item background.
+
 ## Rect
 
 Rect components to draw a rectangle.
