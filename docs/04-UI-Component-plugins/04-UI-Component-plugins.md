@@ -72,6 +72,8 @@ List of icon used in plugin component:
 
 - `&icon::trash`
 
+- `&empty`
+
 ## KeypadLayout
 
 Some components might want to use a keypad layout.
@@ -815,6 +817,8 @@ List components to display list of items.
 **Config**:
 
 - `REDIRECT_VIEW: viewName` is the view to return when the edit is finished.
+
+- `ADD_ITEM: text` is the item to add to the list.
 
 - `PLUGIN: plugin` is the plugin to use to make action on the list.
 
