@@ -1086,3 +1086,5 @@ Workspaces components show the list of available workspaces.
 - `WORKSPACE_FOLDER: workspaceFolder` to set workspace folder. By default it is `workspaces`.
 
 - `BADGE_COLOR: badgeColor` to set badge color. By default it is `#23a123`.
+
+- `ERROR_COLOR: errorColor` to set error color. By default it is `#ad6363`.
