@@ -1081,4 +1081,8 @@ Workspaces components show the list of available workspaces.
 
 **Config**:
 
+- `PLUGIN: plugin` is the plugin to use to make action on the list.
+
 - `WORKSPACE_FOLDER: workspaceFolder` to set workspace folder. By default it is `workspaces`.
+
+- `BADGE_COLOR: badgeColor` to set badge color. By default it is `#23a123`.

@@ -375,6 +375,8 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 
 - `LOAD_WORKSPACE` load workspace
 
+- `CURRENT_WORKSPACE` get current workspace
+
 **Values**:
 
 - `PITCH` set the pitch.
