@@ -347,7 +347,7 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 
 - `FILENAME: filename` to set filename. By default it is `track`.
 
-- `PROJECT_FOLDER: projectFolder` to set project folder. By default it is `projects`.
+- `WORKSPACE_FOLDER: workspaceFolder` to set workspace folder. By default it is `workspaces`.
 
 - `MAX_VARIATION: 12` to set max variation. By default it is `12`.
 
@@ -371,9 +371,9 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 
 - `DELETE_VARIATION` delete variation
 
-- `SAVE_PROJECT` save project
+- `SAVE_WORKSPACE` save workspace
 
-- `LOAD_PROJECT` load project
+- `LOAD_WORKSPACE` load workspace
 
 **Values**:
 
