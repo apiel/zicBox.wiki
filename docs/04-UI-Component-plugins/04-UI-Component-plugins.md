@@ -1073,3 +1073,12 @@ Value component is used to display an audio plugin value.
 - `UNIT_COLOR: color` is the color of the unit.
 
 - `LABEL_COLOR: color` is the color of the label.
+
+## Workspaces
+
+Workspaces components show the list of available workspaces.
+
+
+**Config**:
+
+- `WORKSPACE_FOLDER: workspaceFolder` to set workspace folder. By default it is `workspaces`.
