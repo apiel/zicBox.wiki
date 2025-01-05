@@ -525,6 +525,12 @@ SynthMonoSample is a very basic plugin to play sample.
 
 - `BROWSER` to browse between samples to play.
 
+- `LOOP_POSITION` set the position of the sustain loop
+
+- `LOOP_LENGTH` set the length of the sustain loop
+
+- `LOOP_RELEASE` set a delay before the sustain loop ends when note off is triggered
+
 **Config**:
 
 - `SAMPLES_FOLDER` set samples folder path.
