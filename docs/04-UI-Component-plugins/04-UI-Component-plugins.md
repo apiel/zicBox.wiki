@@ -851,6 +851,12 @@ The little green dot are the current playing positions of the sample.
 
 - `BACKGROUND_COLOR: #000000` set background color
 
+- `OVERLAY_COLOR:#a2beb8` set overlay color
+
+- `OVERLAY_EDGE_COLOR:#a6b1ab` set overlay edge color
+
+- `LOOP_LINE_COLOR:#548ebe` set loop line color
+
 - `KEYS: BROWSER START END SUSTAIN LENGTH` set the key parameter to use from plugin
 
 - `PLUGIN: pluginName bufferDataId` set the plugin to use from plugin
