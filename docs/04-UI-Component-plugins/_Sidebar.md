@@ -38,6 +38,7 @@
  - [Keyboard](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#keyboard)
  - [List](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#list)
  - [Rect](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#rect)
+ - [Sample](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sample)
  - [SeqBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#seqbar)
  - [SeqProgressBarComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#seqprogressbarcomponent)
  - [SeqSynthBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#seqsynthbar)

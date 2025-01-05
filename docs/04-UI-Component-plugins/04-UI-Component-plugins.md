@@ -841,6 +841,20 @@ Rect components to draw a rectangle.
 
 - `FILLED: true/false` is if the rectangle should be filled (default: true).
 
+## Sample
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/pixel/Sample.png" />
+
+Sample is used to display an audio sample, sustain position, and start/end position.
+The little green dot are the current playing positions of the sample.
+
+
+- `BACKGROUND_COLOR: #000000` set background color
+
+- `KEYS: BROWSER START END SUSTAIN LENGTH` set the key parameter to use from plugin
+
+- `PLUGIN: pluginName bufferDataId` set the plugin to use from plugin
+
 ## SeqBar
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/seqBar.png" />
