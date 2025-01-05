@@ -27,6 +27,7 @@
  - [SynthFM](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthfm)
  - [SynthFM2](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthfm2)
  - [SynthKick23](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthkick23)
+ - [SynthMonoSample](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthmonosample)
  - [SynthPd](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthpd)
  - [SynthSample](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthsample)
  - [Tempo](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#tempo)

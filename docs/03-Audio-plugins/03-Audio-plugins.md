@@ -512,6 +512,23 @@ Synth engine to generate drum sounds using wavetables.
 
 - `RESONANCE_ENV` set resonance using amplitude envelope.
 
+## SynthMonoSample
+
+SynthMonoSample is a very basic plugin to play sample.
+
+
+**Values**:
+
+- `START` set the start position of the sample
+
+- `END` set the end position of the sample
+
+- `BROWSER` to browse between samples to play.
+
+**Config**:
+
+- `SAMPLES_FOLDER` set samples folder path.
+
 ## SynthPd
 
 SynthPd is a plugin to play puredata patches.

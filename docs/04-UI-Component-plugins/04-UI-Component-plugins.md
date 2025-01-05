@@ -941,6 +941,8 @@ Spectrogram components to display audio spectrogram.
 
 - `TEXT: text` is the text to display.
 
+- `MIRROR: false` mirror the waveform horizontally (default: true).
+
 ## StepEdit
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEdit.png" />
