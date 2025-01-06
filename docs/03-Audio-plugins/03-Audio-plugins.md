@@ -535,6 +535,8 @@ SynthMonoSample is a very basic plugin to play sample.
 
 - `SAMPLES_FOLDER` set samples folder path.
 
+- `SHOW_LOOP_SUSTAIN_IN_UNIT: false` show the calculated number of loop before to finish release (default: true)
+
 **Data ID**:
 
 - `SAMPLE_BUFFER` return a representation of the current sample loaded in buffer
