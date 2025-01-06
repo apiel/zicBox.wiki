@@ -539,6 +539,8 @@ SynthMonoSample is a very basic plugin to play sample.
 
 - `SAMPLE_BUFFER` return a representation of the current sample loaded in buffer
 
+- `SAMPLE_INDEX` return the current index of the playing sample
+
 ## SynthPd
 
 SynthPd is a plugin to play puredata patches.

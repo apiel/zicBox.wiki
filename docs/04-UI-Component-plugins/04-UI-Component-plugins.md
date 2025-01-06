@@ -855,11 +855,15 @@ The little green dot are the current playing positions of the sample.
 
 - `OVERLAY_EDGE_COLOR:#a6b1ab` set overlay edge color
 
-- `LOOP_LINE_COLOR:#548ebe` set loop line color
+- `LOOP_START_COLOR:#548ebe` set loop start point color
+
+- `LOOP_END_COLOR:#548ebe` set loop end point color
+
+- `LOOP_POINTS_COLOR:#548ebe` set loop end and start point color
 
 - `KEYS: BROWSER START END SUSTAIN LENGTH` set the key parameter to use from plugin
 
-- `PLUGIN: pluginName bufferDataId` set the plugin to use from plugin
+- `PLUGIN: pluginName bufferDataId [sampleIndexDataId]` set the plugin to use from plugin
 
 ## SeqBar
 
