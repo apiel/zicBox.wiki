@@ -1078,6 +1078,8 @@ Value component is used to display an audio plugin value.
 
 - `SHOW_LABEL_OVER_VALUE: 4` shows the label over the value, 4 px from the top of the component (default: -1) `
 
+- `LABEL_OVER_VALUE_X: 0` set the distance from the left of the component where the label will be placed. If -1 it is centered (default: -1)
+
 - `LABEL: label` is the label of the component.
 
 - `VALUE_FONT_SIZE: size` is the font size of the component.
