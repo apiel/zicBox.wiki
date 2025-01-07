@@ -609,6 +609,13 @@ SynthSample is a multi voice sample player with a bunch of tweaking to transform
 
 - `BASE_NOTE: 52` set the base note. The base note is used to determine how many semitone must be added compare to the original sample. Default is `60` (middle C).
 
+## TapeRecording
+
+TapeRecording plugin is used to record audio buffer for a given track.
+
+
+**Values**:
+
 ## Tempo
 
 Tempo audio module is responsible for clocking events. The main purpose is to send clock events to other plugins.
