@@ -616,6 +616,12 @@ TapeRecording plugin is used to record audio buffer for a given track.
 
 **Values**:
 
+**Config**:
+
+- `TAPE_FOLDER` set samples folder path.
+
+- `FILENAME: filename` to set filename. By default it is `track`.
+
 ## Tempo
 
 Tempo audio module is responsible for clocking events. The main purpose is to send clock events to other plugins.
