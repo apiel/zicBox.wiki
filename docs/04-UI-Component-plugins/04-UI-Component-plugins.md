@@ -66,6 +66,8 @@ List of icon used in plugin component:
 
 - `&icon::musicNote::pixelated`
 
+- `&icon::tape`
+
 - `&icon::toggle`
 
 - `&icon::toggle::rect`
