@@ -616,6 +616,8 @@ TapeRecording plugin is used to record audio buffer for a given track.
 
 **Values**:
 
+- `TRACK` to set the track number.
+
 **Config**:
 
 - `TAPE_FOLDER` set samples folder path.
