@@ -271,6 +271,19 @@ And input tracks start at 1, then 2, 3, ....
 
 - ...
 
+## MultiTapeRecording
+
+MultiTapeRecording plugin is used to record audio buffer for a given track.
+
+
+**Config**:
+
+- `TAPE_FOLDER` set samples folder path.
+
+- `FILENAME: filename` to set filename. By default it is `track`.
+
+- `TOTAL_MAX_FILE_SIZE: 200` to set max file size. By default it is `1024MB`.
+
 ## Sequencer
 
 Sequencer audio module can be used to sequence another audio plugin on 32 steps. Each step can be triggered by a condition:
