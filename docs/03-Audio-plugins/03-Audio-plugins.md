@@ -622,6 +622,8 @@ TapeRecording plugin is used to record audio buffer for a given track.
 
 - `FILENAME: filename` to set filename. By default it is `track`.
 
+- `MAX_FILE_SIZE: 200` to set max file size. By default it is `200MB`.
+
 ## Tempo
 
 Tempo audio module is responsible for clocking events. The main purpose is to send clock events to other plugins.
