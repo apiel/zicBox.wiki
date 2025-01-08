@@ -271,10 +271,14 @@ And input tracks start at 1, then 2, 3, ....
 
 - ...
 
-## MultiTapeRecording
+## RamTapeRecording
 
-MultiTapeRecording plugin is used to record audio buffer for a given track.
+RamTapeRecording plugin is used to record audio buffer for a given track.
 
+
+**Values**:
+
+- `TRACK` to set the track number.
 
 **Config**:
 
@@ -282,7 +286,7 @@ MultiTapeRecording plugin is used to record audio buffer for a given track.
 
 - `FILENAME: filename` to set filename. By default it is `track`.
 
-- `TOTAL_MAX_FILE_SIZE: 200` to set max file size. By default it is `1024MB`.
+- `MAX_FILE_SIZE: 200` to set max file size. By default it is `200MB`.
 
 ## Sequencer
 
@@ -638,6 +642,8 @@ TapeRecording plugin is used to record audio buffer for a given track.
 - `FILENAME: filename` to set filename. By default it is `track`.
 
 - `MAX_FILE_SIZE: 200` to set max file size. By default it is `200MB`.
+
+- `MAX_TRACK` to set the max track number.
 
 ## Tempo
 

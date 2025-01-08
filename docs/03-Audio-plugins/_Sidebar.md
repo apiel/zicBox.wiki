@@ -20,7 +20,7 @@
  - [EffectVolumeClipping](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectvolumeclipping)
  - [EffectVolumeDrive](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectvolumedrive)
  - [Mixer](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#mixer)
- - [MultiTapeRecording](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#multitaperecording)
+ - [RamTapeRecording](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#ramtaperecording)
  - [Sequencer](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#sequencer)
  - [SerializeTrack](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#serializetrack)
  - [SynthDrum23](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthdrum23)
