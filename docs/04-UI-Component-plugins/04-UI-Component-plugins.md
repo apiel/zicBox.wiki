@@ -470,6 +470,8 @@ Spectrogram components to display audio spectrogram.
 
 - `MIRROR: false` mirror the waveform horizontally (default: true).
 
+- `RAW_BUFFER: true` display the raw buffer (default: false).
+
 ## StepEdit
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEdit.png" />
@@ -504,6 +506,19 @@ StepEdit component is used to edit a step value.
 - `TEXT_MOTION1_COLOR: color` is the first color of the motion text.
 
 - `TEXT_MOTION2_COLOR: color` is the second color of the motion text.
+
+## Tape
+
+Tape components to draw a rectangle.
+
+
+**Config**:
+
+- `BACKGROUND_COLOR: background` is the color of the background of the component.
+
+- `TAPE_FOLDER` set samples folder path.
+
+- `FILENAME: filename` to set filename. By default it is `track`.
 
 ## Text
 
