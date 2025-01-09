@@ -288,6 +288,8 @@ RamTapeRecording plugin is used to record audio buffer for a given track.
 
 - `MAX_FILE_SIZE: 200` to set max file size. By default it is `200MB`.
 
+- `CIRCULAR_BUFFER: true` to enable circular buffer. By default it is `true`.
+
 ## Sequencer
 
 Sequencer audio module can be used to sequence another audio plugin on 32 steps. Each step can be triggered by a condition:
