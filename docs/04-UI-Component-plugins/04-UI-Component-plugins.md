@@ -522,6 +522,8 @@ Tape components to draw a rectangle.
 
 - `BEAT_ENCODER: encoderId` to set the encoder id to define the beat where to start to display the waveform (default: 0).
 
+- `BPM_VALUE: plugin key` to get the bpm value.
+
 ## Text
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/text.png" />
