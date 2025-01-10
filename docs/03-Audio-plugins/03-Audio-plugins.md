@@ -647,6 +647,10 @@ TapeRecording plugin is used to record audio buffer for a given track.
 
 - `MAX_TRACK` to set the max track number.
 
+**Data ID**:
+
+- `PLAY_STOP` play or stop the recorded wavfile
+
 ## Tempo
 
 Tempo audio module is responsible for clocking events. The main purpose is to send clock events to other plugins.
