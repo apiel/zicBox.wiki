@@ -522,6 +522,8 @@ Tape components to draw a rectangle.
 
 - `BEAT_ENCODER: encoderId` to set the encoder id to define the beat where to start to display the waveform (default: 0).
 
+- `TRACK_ENCODER: encoderId` to set the encoder id to define the track number to record (default: 2).
+
 - `BPM_VALUE: plugin key` to get the bpm value.
 
 - `TAPE_PLUGIN: plugin playStopDataId` to set the play/stop data id of the tape plugin.
