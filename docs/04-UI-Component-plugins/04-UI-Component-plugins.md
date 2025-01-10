@@ -520,6 +520,8 @@ Tape components to draw a rectangle.
 
 - `FILENAME: filename` to set filename. By default it is `track`.
 
+- `BEAT_ENCODER: encoderId` to set the encoder id to define the beat where to start to display the waveform (default: 0).
+
 ## Text
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/text.png" />
