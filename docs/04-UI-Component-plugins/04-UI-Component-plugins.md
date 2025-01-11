@@ -526,7 +526,7 @@ Tape components to draw a rectangle.
 
 - `BPM_VALUE: plugin key` to get the bpm value.
 
-- `TAPE_PLUGIN: plugin playStopDataId` to set the play/stop data id of the tape plugin.
+- `TAPE_PLUGIN: plugin [playStopDataId] [watchDataId]` to set the play/stop data id of the tape plugin.
 
 ## Text
 

@@ -651,6 +651,8 @@ TapeRecording plugin is used to record audio buffer for a given track.
 
 - `PLAY_STOP` play or stop the recorded wavfile
 
+- `WATCH` watch for file change
+
 ## Tempo
 
 Tempo audio module is responsible for clocking events. The main purpose is to send clock events to other plugins.
