@@ -651,7 +651,9 @@ TapeRecording plugin is used to record audio buffer for a given track.
 
 - `PLAY_STOP` play or stop the recorded wavfile
 
-- `WATCH` watch for file change
+- `SYNC` watch for file change and set play state
+
+- `SAVE` save the recorded wavfile
 
 ## Tempo
 
