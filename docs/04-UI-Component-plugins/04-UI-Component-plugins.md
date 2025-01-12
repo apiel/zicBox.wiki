@@ -497,6 +497,8 @@ StepEdit component is used to edit a step value.
 
 - `NOTE_COLOR: color` is the color of the note.
 
+- `NOTE2_COLOR: color` is the color of the note.
+
 - `TEXT_COLOR: color` is the color of the text.
 
 - `BAR_COLOR: color` is the color of the velocity bar.
