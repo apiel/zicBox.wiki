@@ -485,11 +485,7 @@ StepEdit component is used to edit a step value.
 
 - `GROUP_RANGE: index1 index2` is the index of the first and last group for selection.
 
-- `DATA: plugin_name data_id step_index` set plugin target
-
-- `COUNTER_DATA_ID: data_id` is the data id to show active step.
-
-- `SEQUENCE_DATA_ID: data_id` is the data id to show if the sequence is playing.
+- `DATA: plugin_name get_step_data_id step_index [sequence_data_id] [counter_data_id]` set plugin target
 
 - `ENCODERS: encoder_id1 encoder_id2 encoder_id3` is the id of the encoder to update step value. This component use 3 encoders. In standard view, it will change note, velocity and length. In shift view, it will change note, condition and motion.
 
