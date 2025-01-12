@@ -293,6 +293,8 @@ Hidden value component is used to change a value without showing it.
 
 - `ENCODER_ID: 0` is used to set the encoder id that will interract with this component
 
+- `INVERTED: true` is used to invert the encoder direction
+
 ## Keyboard
 
 Keyboard components to display keyboard.
@@ -482,8 +484,6 @@ StepEdit component is used to edit a step value.
 
 
 **Config**:
-
-- `GROUP_RANGE: index1 index2` is the index of the first and last group for selection.
 
 - `DATA: plugin_name get_step_data_id step_index [sequence_data_id] [counter_data_id]` set plugin target
 
