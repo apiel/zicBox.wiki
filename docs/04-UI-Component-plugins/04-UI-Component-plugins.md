@@ -489,6 +489,8 @@ StepEdit component is used to edit a step value.
 
 - `ENCODERS: encoder_id1 encoder_id2 encoder_id3` is the id of the encoder to update step value. This component use 3 encoders. In standard view, it will change note, velocity and length. In shift view, it will change note, condition and motion.
 
+- `SHIFT_CONTEXT_INDEX: index` is the index of the context (default: 100).
+
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
 - `PLAYING_COLOR: color` is the color of actual playing step.
