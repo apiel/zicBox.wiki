@@ -24,6 +24,7 @@
  - [SeqProgressBarComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#seqprogressbarcomponent)
  - [SeqSynthBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#seqsynthbar)
  - [Spectrogram](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#spectrogram)
+ - [StepEdit2](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#stepedit2)
  - [StepEdit](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#stepedit)
  - [Tape](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#tape)
  - [Text](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#text)

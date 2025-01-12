@@ -474,6 +474,37 @@ Spectrogram components to display audio spectrogram.
 
 - `RAW_BUFFER: true` display the raw buffer (default: false).
 
+## StepEdit2
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEdit2.png" />
+
+StepEdit component is used to edit a step value.
+
+
+**Config**:
+
+- `GROUP_RANGE: index1 index2` is the index of the first and last group for selection.
+
+- `DATA: plugin_name data_id step_index` set plugin target
+
+- `COUNTER_DATA_ID: data_id` is the data id to show active step.
+
+- `SEQUENCE_DATA_ID: data_id` is the data id to show if the sequence is playing.
+
+- `ENCODERS: encoder_id1 encoder_id2 encoder_id3` is the id of the encoder to update step value. This component use 3 encoders. In standard view, it will change note, velocity and length. In shift view, it will change note, condition and motion.
+
+- `BACKGROUND_COLOR: color` is the background color of the component.
+
+- `TEXT_COLOR: color` is the color of the text.
+
+- `BAR_COLOR: color` is the color of the velocity bar.
+
+- `BAR_BACKGROUND_COLOR: color` is the color of the velocity bar background.
+
+- `TEXT_MOTION1_COLOR: color` is the first color of the motion text.
+
+- `TEXT_MOTION2_COLOR: color` is the second color of the motion text.
+
 ## StepEdit
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEdit.png" />
