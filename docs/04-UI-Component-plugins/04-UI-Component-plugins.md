@@ -491,6 +491,8 @@ StepEdit component is used to edit a step value.
 
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
+- `PLAYING_COLOR: color` is the color of actual playing step.
+
 - `NOTE_COLOR: color` is the color of the note.
 
 - `NOTE2_COLOR: color` is the color of the note.
