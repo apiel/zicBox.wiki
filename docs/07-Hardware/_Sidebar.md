@@ -11,8 +11,11 @@
 [06-Config-plugins](https://github.com/apiel/zicBox/wiki/06-Config-plugins)
 
 **07-Hardware**
+ - [PCB](https://github.com/apiel/zicBox/wiki/07-Hardware#pcb)
+ - [Audio DAC](https://github.com/apiel/zicBox/wiki/07-Hardware#audio-dac)
+ - [Gpio](https://github.com/apiel/zicBox/wiki/07-Hardware#gpio)
  - [zicBox GPIO](https://github.com/apiel/zicBox/wiki/07-Hardware#zicbox-gpio)
- - [ZicPlus](https://github.com/apiel/zicBox/wiki/07-Hardware#zicplus)
+ - [Prototypes](https://github.com/apiel/zicBox/wiki/07-Hardware#prototypes)
  - [Zic Pixel](https://github.com/apiel/zicBox/wiki/07-Hardware#zic-pixel)
  - [ZicPad](https://github.com/apiel/zicBox/wiki/07-Hardware#zicpad)
 
