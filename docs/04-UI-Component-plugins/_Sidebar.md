@@ -27,6 +27,7 @@
  - [StepEdit2](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#stepedit2)
  - [StepEdit](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#stepedit)
  - [Tape](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#tape)
+ - [Rect](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#rect)
  - [Text](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#text)
  - [TextGrid](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#textgrid)
  - [Value](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#value)

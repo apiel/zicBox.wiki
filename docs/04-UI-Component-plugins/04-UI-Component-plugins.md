@@ -565,6 +565,15 @@ Tape components to draw a rectangle.
 
 - `TAPE_PLUGIN: plugin [playStopDataId] [syncDataId]` to set the play/stop data id of the tape plugin.
 
+## Rect
+
+Rect components to draw a rectangle.
+
+
+**Config**:
+
+- `BACKGROUND_COLOR: color` is the color of the component.
+
 ## Text
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/text.png" />
