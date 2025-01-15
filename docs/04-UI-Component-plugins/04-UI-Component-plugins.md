@@ -182,47 +182,6 @@ Show a representation of a drum envelop (envelop with relative time and modulati
 
 - `INACTIVE_COLOR_RATIO: 0.0 - 1.0` is the ratio of darkness for the inactive color (default: 0.5).
 
-## Encoder3
-
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/Encoder3.png" />
-
-Encoder3 is used to display current audio plugin value for a given parameter.
-
-
-- `VALUE: pluginName keyName` is used to set the value to control
-
-- `ENCODER_ID: 0` is used to set the encoder id that will interract with this component
-
-- `TYPE: TWO_SIDED` is used to set the encoder type
-    - `TYPE: TWO_SIDED` when there is a centered value like PAN and you want to show both side value: 20%|80%
-
-
-- `LABEL: custom_label` overwrite the value label
-
-- `COLOR: #3791a1` set the ring color
-
-- `BACKGROUND_COLOR: #000000` set the background color
-
-- `TEXT_COLOR: #ffffff` set the text color
-
-- `FLOAT_PRECISION: 2` set how many digits after the decimal point (by default none)
-
-- `USE_SECOND_COLOR: value` set the percentage value when `BAR2_COLOR` should be used instead of `BAR_COLOR`, e.g. 0.5 will switch at 50%
-
-- `SHOW_GROUP: TRUE` show group if the component is part of the current active group (default FALSE)
-
-- `SHOW_VALUE: TRUE` show value (default TRUE)
-
-- `SHOW_UNIT: TRUE` show unit (default TRUE)
-
-- `FONT_UNIT_SIZE: 12` set the unit font size
-
-- `FONT_VALUE_SIZE: 12` set the value font size
-
-- `FONT_TITLE_SIZE: 12` set the title font size
-
-- `STRING_VALUE_REPLACE_TITLE: true` instead to show string value in knob, show under the knob. Can be useful for long string value.
-
 ## FmAlgo
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/fm/algo1.png" />
@@ -313,6 +272,45 @@ Keyboard components to display keyboard.
 - `SELECTION_COLOR: color` is the color of the selection.
 
 - `ITEM_BACKGROUND: color` is the color of the item background.
+
+## KnobValue
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/KnobValue.png" />
+
+KnobValue is used to display current audio plugin value for a given parameter.
+
+
+- `VALUE: pluginName keyName` is used to set the value to control
+
+- `ENCODER_ID: 0` is used to set the encoder id that will interract with this component
+
+- `TYPE: TWO_SIDED` is used to set the encoder type
+    - `TYPE: TWO_SIDED` when there is a centered value like PAN and you want to show both side value: 20%|80%
+
+
+- `LABEL: custom_label` overwrite the value label
+
+- `COLOR: #3791a1` set the ring color
+
+- `BACKGROUND_COLOR: #000000` set the background color
+
+- `TEXT_COLOR: #ffffff` set the text color
+
+- `FLOAT_PRECISION: 2` set how many digits after the decimal point (by default none)
+
+- `USE_SECOND_COLOR: value` set the percentage value when `BAR2_COLOR` should be used instead of `BAR_COLOR`, e.g. 0.5 will switch at 50%
+
+- `SHOW_VALUE: TRUE` show value (default TRUE)
+
+- `SHOW_UNIT: TRUE` show unit (default TRUE)
+
+- `FONT_UNIT_SIZE: 12` set the unit font size
+
+- `FONT_VALUE_SIZE: 12` set the value font size
+
+- `FONT_TITLE_SIZE: 12` set the title font size
+
+- `STRING_VALUE_REPLACE_TITLE: true` instead to show string value in knob, show under the knob. Can be useful for long string value.
 
 ## List
 
