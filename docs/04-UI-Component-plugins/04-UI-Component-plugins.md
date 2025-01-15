@@ -404,7 +404,7 @@ The little green dot are the current playing positions of the sample.
 
 **Config**:
 
-- `SEQ_PLUGIN: plugin_name [get_steps_data_id]` set plugin target for sequencer
+- `SEQ_PLUGIN: plugin_name [track]` set plugin target for sequencer
 
 - `VOLUME_PLUGIN: plugin_name value_key` is used for the volume bar (but can be any else).
 
@@ -415,6 +415,8 @@ The little green dot are the current playing positions of the sample.
 - `ACTIVE_COLOR: color` is the color of the active step.
 
 - `SELECTION_COLOR: color` is the selection color.
+
+- `SHOW_STEPS: true` show sequencer step value (default: false).
 
 ## SeqSynthBar
 
