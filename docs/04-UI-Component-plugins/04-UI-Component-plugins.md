@@ -346,12 +346,6 @@ Show a representation of a macro envelop (envelop with relative time and modulat
 
 - `ENVELOP_DATA_ID: id` is the id of the envelope data.
 
-- `STEP_DATA_ID: id` is the data id to get/set the current step/phase to edit.
-
-- `TIME_DATA_ID: id` is the data id to get/set the step to time.
-
-- `MOD_DATA_ID: id` is the data id to get/set the step to mod.
-
 - `OUTLINE: true/false` is if the envelop should be outlined (default: true).
 
 - `FILLED: true/false` is if the envelop should be filled (default: true).

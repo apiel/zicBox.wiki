@@ -457,7 +457,7 @@ Synth engine to generate drum sounds using wavetables.
 
 - `ENV_AMP_MOD` update the amplitude modulation value for current step
 
-- `ENV_FREQ` update the frequency for current step
+- `ENV_FREQ` get the frequency envelop
 
 - `ENV_FREQ_EDIT` set/get the frequency edit point for current step
 
@@ -465,11 +465,17 @@ Synth engine to generate drum sounds using wavetables.
 
 - `ENV_FREQ_MOD` update the frequency modulation value for current step
 
+- `ENV_FREQ2` get the frequency envelop
+
 - `ENV_FREQ_MODE` update the envelop frequency mode
 
-- `ENV_FREQ_USE_MACRO` get the envelop frequency edit mode
+- `ENV_FREQ_IS_MACRO` get the envelop frequency edit mode
 
-- `ENV_FREQ_SET_MACRO` set the envelop frequency edit mode
+- `ENV_FREQ_MACRO1` set the macro 1 value for frequency envelop
+
+- `ENV_FREQ_MACRO2` set the macro 2 value for frequency envelop
+
+- `ENV_FREQ_MACRO3` set the macro 3 value for frequency envelop
 
 - `WAVEFORM` return a representation of the selected waveform
 
