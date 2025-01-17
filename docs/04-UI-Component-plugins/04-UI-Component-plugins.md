@@ -333,6 +333,43 @@ List components to display list of items.
 
 - `ITEM_BACKGROUND: color` is the color of the item background.
 
+## Macro envelop
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/MacroEnvelop.png" />
+
+Show a representation of a macro envelop (envelop with relative time and modulation, without sustain).
+
+
+**Config**:
+
+- `PLUGIN: plugin_name` set plugin target
+
+- `ENVELOP_DATA_ID: id` is the id of the envelope data.
+
+- `STEP_DATA_ID: id` is the data id to get/set the current step/phase to edit.
+
+- `TIME_DATA_ID: id` is the data id to get/set the step to time.
+
+- `MOD_DATA_ID: id` is the data id to get/set the step to mod.
+
+- `OUTLINE: true/false` is if the envelop should be outlined (default: true).
+
+- `FILLED: true/false` is if the envelop should be filled (default: true).
+
+- `ENCODER_PHASE: mode macro1 macro2 macro3` is the id of the encoders.
+
+- `BACKGROUND_COLOR: color` is the background color of the component.
+
+- `FILL_COLOR: color` is the color of the envelop.
+
+- `OUTLINE_COLOR: color` is the color of the envelop outline.
+
+- `TEXT_COLOR: color` is the color of the text.
+
+- `CURSOR_COLOR: color` is the color of the cursor.
+
+- `INACTIVE_COLOR_RATIO: 0.0 - 1.0` is the ratio of darkness for the inactive color (default: 0.5).
+
 ## Rect
 
 Rect components to draw a rectangle.

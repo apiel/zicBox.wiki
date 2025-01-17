@@ -465,6 +465,12 @@ Synth engine to generate drum sounds using wavetables.
 
 - `ENV_FREQ_MOD` update the frequency modulation value for current step
 
+- `ENV_FREQ_MODE` update the envelop frequency mode
+
+- `ENV_FREQ_USE_MACRO` get the envelop frequency edit mode
+
+- `ENV_FREQ_SET_MACRO` set the envelop frequency edit mode
+
 - `WAVEFORM` return a representation of the selected waveform
 
 ## SynthDrumSample

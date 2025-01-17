@@ -18,6 +18,7 @@
  - [Keyboard](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#keyboard)
  - [KnobValue](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#knobvalue)
  - [List](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#list)
+ - [Macro envelop](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#macro-envelop)
  - [Rect](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#rect)
  - [Sample](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sample)
  - [SeqBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#seqbar)
