@@ -649,6 +649,10 @@ Synth engine to generate snare sounds.
 
 - `DURATION` set the duration of the envelop.
 
+**Values**:
+
+- `DURATION` set the duration of the envelop.
+
 ## TapeRecording
 
 TapeRecording plugin is used to record audio buffer for a given track.
