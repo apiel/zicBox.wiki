@@ -31,6 +31,7 @@
  - [SynthMonoSample](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthmonosample)
  - [SynthPd](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthpd)
  - [SynthSample](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthsample)
+ - [SynthSnare](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthsnare)
  - [TapeRecording](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#taperecording)
  - [Tempo](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#tempo)
 

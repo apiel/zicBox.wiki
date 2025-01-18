@@ -640,6 +640,15 @@ SynthSample is a multi voice sample player with a bunch of tweaking to transform
 
 - `BASE_NOTE: 52` set the base note. The base note is used to determine how many semitone must be added compare to the original sample. Default is `60` (middle C).
 
+## SynthSnare
+
+Synth engine to generate snare sounds.
+
+
+**Values**:
+
+- `DURATION` set the duration of the envelop.
+
 ## TapeRecording
 
 TapeRecording plugin is used to record audio buffer for a given track.
