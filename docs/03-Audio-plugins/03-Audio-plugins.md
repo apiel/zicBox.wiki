@@ -649,6 +649,18 @@ Synth engine to generate snare sounds.
 
 - `DURATION` set the duration of the envelop.
 
+- `TONE_FREQ` set the frequency of the tone.
+
+- `HARMONICS_COUNT` set the harmonics count in the tone.
+
+- `PINK_NOISE` set the pink noise amount.
+
+- `NOISE_MIX` set the noise mix.
+
+- `TRANSIENT_DURATION` set the transient duration.
+
+- `TRANSIENT_INTENSITY` set the transient intensity.
+
 ## TapeRecording
 
 TapeRecording plugin is used to record audio buffer for a given track.
