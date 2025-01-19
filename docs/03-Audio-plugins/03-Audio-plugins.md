@@ -398,6 +398,13 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 
 - `DELETE_WORKSPACE` delete workspace
 
+## Synth303
+
+Synth engine to generate 303 bass.
+
+
+**Values**:
+
 **Values**:
 
 - `PITCH` set the pitch.
