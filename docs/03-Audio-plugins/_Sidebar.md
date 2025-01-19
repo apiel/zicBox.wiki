@@ -29,6 +29,7 @@
  - [SynthDrumSample](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthdrumsample)
  - [SynthFM](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthfm)
  - [SynthFM2](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthfm2)
+ - [SynthFmDrum](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthfmdrum)
  - [SynthHiHat](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthhihat)
  - [SynthKick23](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthkick23)
  - [SynthMonoSample](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthmonosample)

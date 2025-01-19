@@ -546,6 +546,27 @@ Work in progress
 
 - `ALGO` return current algorithm
 
+## SynthFmDrum
+
+Synth engine to make FM drum.
+
+
+**Values**:
+
+- CARRIER_FREQ sets the frequency of the carrier wave.
+
+- MOD_FREQ sets the frequency of the modulator wave.
+
+- MOD_INDEX controls the intensity of frequency modulation.
+
+- ATTACK_TIME sets the attack time of the envelope.
+
+- DECAY_TIME sets the decay time of the envelope.
+
+- NOISE_LEVEL adds white noise to the output.
+
+- OUTPUT_LEVEL adjusts the final output level.
+
 ## SynthHiHat
 
 Synth engine to generate HiHat sounds.
