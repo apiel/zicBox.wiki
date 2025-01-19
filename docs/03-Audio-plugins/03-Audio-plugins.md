@@ -567,6 +567,8 @@ Synth engine to make FM drum.
 
 - HARMONICITY adjusts the harmonic relationship between carrier and modulator frequencies.
 
+- `DISTORTION` to set distortion.
+
 ## SynthHiHat
 
 Synth engine to generate HiHat sounds.
