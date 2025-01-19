@@ -522,6 +522,27 @@ Work in progress
 
 - `ALGO` return current algorithm
 
+## SynthHiHat
+
+Synth engine to generate HiHat sounds.
+
+
+**Values**:
+
+- `DURATION` set the duration of the envelop.
+
+- `TONE_FREQ` set the frequency of the tone.
+
+- `HARMONICS_COUNT` set the harmonics count in the tone.
+
+- `PINK_NOISE` set the pink noise amount.
+
+- `NOISE_MIX` set the noise mix.
+
+- `TRANSIENT_DURATION` set the transient duration.
+
+- `TRANSIENT_INTENSITY` set the transient intensity.
+
 ## SynthKick23
 
 Synth engine to generate drum sounds using wavetables.
