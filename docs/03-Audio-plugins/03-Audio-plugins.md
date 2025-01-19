@@ -565,7 +565,7 @@ Synth engine to make FM drum.
 
 - NOISE_LEVEL adds white noise to the output.
 
-- OUTPUT_LEVEL adjusts the final output level.
+- HARMONICITY adjusts the harmonic relationship between carrier and modulator frequencies.
 
 ## SynthHiHat
 
