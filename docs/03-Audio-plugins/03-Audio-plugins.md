@@ -565,9 +565,15 @@ Synth engine to make FM drum.
 
 - NOISE_LEVEL adds white noise to the output.
 
-- HARMONICITY adjusts the harmonic relationship between carrier and modulator frequencies.
-
 - `DISTORTION` to set distortion.
+
+- DELAY_TIME sets the delay time in seconds.
+
+- DELAY_FEEDBACK controls the amount of signal fed back into the delay.
+
+- DELAY_MIX sets the mix level between dry and wet signals for the delay.
+
+- REVERB controls delay time, feedback, and mix with one parameter.
 
 ## SynthHiHat
 
