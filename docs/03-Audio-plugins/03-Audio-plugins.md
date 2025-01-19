@@ -537,6 +537,10 @@ Synth engine to generate HiHat sounds.
 
 - `TRANSIENT_INTENSITY` set the transient intensity.
 
+- `METALLIC_TONE_MIX` set the metallic tone mix.
+
+- `TONE_BRIGHTNESS` set the tone brightness.
+
 ## SynthKick23
 
 Synth engine to generate drum sounds using wavetables.
