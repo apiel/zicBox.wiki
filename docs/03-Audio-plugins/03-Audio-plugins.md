@@ -531,15 +531,9 @@ Synth engine to generate HiHat sounds.
 
 - `DURATION` set the duration of the envelop.
 
-- `TONE_FREQ` set the frequency of the tone.
+- `BAND_FREQ` set the band frequency.
 
-- `HARMONICS_COUNT` set the harmonics count in the tone.
-
-- `PINK_NOISE` set the pink noise amount.
-
-- `NOISE_MIX` set the noise mix.
-
-- `TRANSIENT_DURATION` set the transient duration.
+- `BAND_Q` set the band Q.
 
 - `TRANSIENT_INTENSITY` set the transient intensity.
 
