@@ -427,6 +427,23 @@ Synth engine to generate 303 bass.
 
 - `GAIN_CLIPPING` set the clipping level.
 
+## SynthClap
+
+Synth engine to generate drum clap.
+
+
+**Values**:
+
+- DURATION sets the total duration of the clap envelope.
+
+- TONE_CUTOFF sets the base high-pass filter cutoff frequency.
+
+- TRANSIENT_SPREAD adjusts the spread between transients.
+
+- SINE_FREQUENCY sets the frequency of the sine wave transient component.
+
+- SINE_BLEND sets the amplitude of the sine wave transient component.
+
 ## SynthDrum23
 
 Synth engine to generate drum sounds using wavetables.
