@@ -34,6 +34,7 @@
  - [SynthKick23](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthkick23)
  - [SynthMonoSample](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthmonosample)
  - [SynthPd](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthpd)
+ - [SynthPerc](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthperc)
  - [SynthSample](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthsample)
  - [SynthSnare](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthsnare)
  - [TapeRecording](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#taperecording)

@@ -673,6 +673,27 @@ make -C plugins/audio SynthPd
 
 - `ASSIGN_FLOAT: key label default_val` assign float value to be sent to pd `r key`. To use value in the UI, use the key as reference. So if you pd receiver is `r FREQ`, then the config is `ASSIGN_FLOAT FREQ Frequency 440` and the value key is `FREQ`.
 
+## SynthPerc
+
+Synth engine to generate percussion.
+
+
+**Values**:
+
+- `DURATION` controls the duration of the envelope.
+
+- `BASE_FREQ` sets the base frequency of the percussive tone.
+
+- `OVERTONES` adjusts the number of harmonic overtones.
+
+- `RES_DECAY` sets the decay rate of the resonator for body tone.
+
+- `PUNCH` controls the attack sharpness of the transient.
+
+- `HARMONIC_BALANCE` balances the strength of overtones.
+
+- `DECAY_SHAPE` controls the exponential decay curve shape.
+
 ## SynthSample
 
 SynthSample is a multi voice sample player with a bunch of tweaking to transform a simple sample to something completely different...
