@@ -684,13 +684,13 @@ Synth engine to generate percussion.
 
 - `BASE_FREQ` sets the base frequency of the percussive tone.
 
-- `OVERTONES` adjusts the number of harmonic overtones.
+- `TONE_DECAY` adjusts the decay rate of the tonal component.
 
-- `RES_DECAY` sets the decay rate of the resonator for body tone.
+- `BODY_RESONANCE` controls the strength of the resonator.
 
 - `PUNCH` controls the attack sharpness of the transient.
 
-- `HARMONIC_BALANCE` balances the strength of overtones.
+- `HIT_POSITION` modulates the tonal quality based on hit position.
 
 - `DECAY_SHAPE` controls the exponential decay curve shape.
 
