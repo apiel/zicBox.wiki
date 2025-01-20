@@ -686,9 +686,11 @@ Synth engine to generate percussion.
 
 - `TONE_DECAY` adjusts the decay rate of the tonal component.
 
-- `BODY_RESONANCE` controls the strength of the resonator.
+- `RESONATOR` controls the strength of the resonator.
 
 - `TIMBRE` adjusts the tonal character by shaping the harmonic content.
+
+- `BOOST` boost transient or add some distortion.
 
 - `TRANSIENT_BOOST` amplifies the sharpness and volume of the attack transient.
 
