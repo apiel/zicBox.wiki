@@ -684,17 +684,15 @@ Synth engine to generate percussion.
 
 - `BASE_FREQ` sets the base frequency of the percussive tone.
 
-- `TONE_DECAY` adjusts the decay rate of the tonal component.
-
 - `RESONATOR` controls the strength of the resonator.
 
 - `TIMBRE` adjusts the tonal character by shaping the harmonic content.
 
 - `BOOST` boost transient or add some distortion.
 
-- `TRANSIENT_BOOST` amplifies the sharpness and volume of the attack transient.
+- `TONE_DECAY` adjusts the decay rate of the tonal component.
 
-- `DISTORTION` adds a nonlinear distortion effect to the tone for aggressive and punchy sounds.
+- REVERB controls delay time, feedback, and mix with one parameter.
 
 ## SynthSample
 
