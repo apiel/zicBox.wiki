@@ -575,11 +575,42 @@ StepEdit component is used to edit a step value.
 
 - `TEXT_MOTION2_COLOR: color` is the second color of the motion text.
 
-## StepEdit2
+## StepEditDrum
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEditDrum.png" />
 
 StepEditDrum component is used to edit a step value for drums.
+
+
+**Config**:
+
+- `DATA: plugin_name get_step_data_id step_index [sequence_data_id] [counter_data_id]` set plugin target
+
+- `ENCODERS: encoder_id1 encoder_id2 encoder_id3 encoder_id4` is the id of the encoder to update step value.
+
+- `BACKGROUND_COLOR: color` is the background color of the component.
+
+- `PLAYING_COLOR: color` is the color of actual playing step.
+
+- `NOTE_COLOR: color` is the color of the note.
+
+- `NOTE2_COLOR: color` is the color of the note.
+
+- `TEXT_COLOR: color` is the color of the text.
+
+- `BAR_COLOR: color` is the color of the velocity bar.
+
+- `TEXT_MOTION1_COLOR: color` is the first color of the motion text.
+
+- `TEXT_MOTION2_COLOR: color` is the second color of the motion text.
+
+- `SELECTED_COLOR: color` is the color of the selected step.
+
+## StepEditSmall
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEditSmall.png" />
+
+StepEditSmall component is used to edit a step value using only one knob.
 
 
 **Config**:
