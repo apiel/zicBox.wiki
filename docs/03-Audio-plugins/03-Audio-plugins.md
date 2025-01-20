@@ -688,11 +688,11 @@ Synth engine to generate percussion.
 
 - `BODY_RESONANCE` controls the strength of the resonator.
 
-- `PUNCH` controls the attack sharpness of the transient.
+- `TIMBRE` adjusts the tonal character by shaping the harmonic content.
 
-- `HIT_POSITION` modulates the tonal quality based on hit position.
+- `TRANSIENT_BOOST` amplifies the sharpness and volume of the attack transient.
 
-- `DECAY_SHAPE` controls the exponential decay curve shape.
+- `DISTORTION` adds a nonlinear distortion effect to the tone for aggressive and punchy sounds.
 
 ## SynthSample
 
