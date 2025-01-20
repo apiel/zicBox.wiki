@@ -27,6 +27,7 @@
  - [Spectrogram](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#spectrogram)
  - [StepEdit2](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#stepedit2)
  - [StepEdit](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#stepedit)
+ - [StepEdit2](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#stepedit2)
  - [Tape](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#tape)
  - [Rect](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#rect)
  - [Text](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#text)
