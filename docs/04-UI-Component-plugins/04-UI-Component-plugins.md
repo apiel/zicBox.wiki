@@ -606,11 +606,11 @@ StepEditDrum component is used to edit a step value for drums.
 
 - `SELECTED_COLOR: color` is the color of the selected step.
 
-## StepEditSmall
+## StepEditMono
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEditSmall.png" />
 
-StepEditSmall component is used to edit a step value using only one knob.
+StepEditMono component is used to edit a step value using only one knob.
 
 
 **Config**:
