@@ -300,9 +300,9 @@ KnobValue is used to display current audio plugin value for a given parameter.
 
 - `USE_SECOND_COLOR: value` set the percentage value when `BAR2_COLOR` should be used instead of `BAR_COLOR`, e.g. 0.5 will switch at 50%
 
-- `SHOW_VALUE: TRUE` show value (default TRUE)
+- `SHOW_VALUE: true` show value (default true)
 
-- `SHOW_UNIT: TRUE` show unit (default TRUE)
+- `SHOW_UNIT: true` show unit (default true)
 
 - `FONT_UNIT_SIZE: 12` set the unit font size
 
