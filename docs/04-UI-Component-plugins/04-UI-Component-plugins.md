@@ -623,6 +623,8 @@ StepEditSmall component is used to edit a step value using only one knob.
 
 - `PLAYING_COLOR: color` is the color of actual playing step.
 
+- `SHOW_PLAYING_STEP: true` is to enable the task to show actual playing step.
+
 - `ON_COLOR: color` is the color of the note.
 
 - `OFF_COLOR: color` is the color of the text.
