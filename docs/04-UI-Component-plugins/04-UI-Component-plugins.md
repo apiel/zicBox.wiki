@@ -617,7 +617,7 @@ StepEditSmall component is used to edit a step value using only one knob.
 
 - `DATA: plugin_name get_step_data_id step_index [sequence_data_id] [counter_data_id]` set plugin target
 
-- `ENCODERS: encoder_id1 encoder_id2 encoder_id3 encoder_id4` is the id of the encoder to update step value.
+- `ENCODER: encoder_id` is the id of the encoder to update step value.
 
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
