@@ -623,17 +623,11 @@ StepEditSmall component is used to edit a step value using only one knob.
 
 - `PLAYING_COLOR: color` is the color of actual playing step.
 
-- `NOTE_COLOR: color` is the color of the note.
+- `ON_COLOR: color` is the color of the note.
 
-- `NOTE2_COLOR: color` is the color of the note.
+- `OFF_COLOR: color` is the color of the text.
 
-- `TEXT_COLOR: color` is the color of the text.
-
-- `BAR_COLOR: color` is the color of the velocity bar.
-
-- `TEXT_MOTION1_COLOR: color` is the first color of the motion text.
-
-- `TEXT_MOTION2_COLOR: color` is the second color of the motion text.
+- `CONDITION_COLOR: color` is the color of the text.
 
 - `SELECTED_COLOR: color` is the color of the selected step.
 
