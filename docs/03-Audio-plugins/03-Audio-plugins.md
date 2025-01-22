@@ -137,6 +137,10 @@ EffectDrum plugin is used to apply effect to drum tracks.
 
 - REVERB controls delay time, feedback, and mix with one parameter.
 
+- `CUTOFF` to set cutoff frequency and switch between low and high pass filter.
+
+- `RESONANCE` to set resonance.
+
 ## EffectFilter
 
 EffectFilter is a simple resonant filter.
