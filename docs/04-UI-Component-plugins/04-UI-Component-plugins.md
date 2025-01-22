@@ -137,6 +137,8 @@ Clips components to draw a rectangle.
 
 - `PLUGIN: plugin_name` set plugin target for serializer
 
+- `VISIBLE_COUNT: number` set the number of visible clips.
+
 - `SEQ_PLUGIN: plugin_name` set plugin target for sequencer.
 
 ## Drum envelop
