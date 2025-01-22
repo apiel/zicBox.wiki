@@ -388,6 +388,8 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 
 - `LOAD_VARIATION` load variation
 
+- `LOAD_VARIATION_NEXT` load variation at the next sequencer loop
+
 - `DELETE_VARIATION` delete variation
 
 - `CREATE_WORKSPACE` create workspace
