@@ -126,6 +126,17 @@ EffectDistortion2 plugin is used to apply distortion effect on audio buffer.
 
 - `WAVESHAPE` to set waveshape.
 
+## EffectDrum
+
+EffectDrum plugin is used to apply effect to drum tracks.
+
+
+**Values**:
+
+- `VOLUME_DRIVE` to set volume. Till 100, it is the volume percentage, after 100 it is the gain.
+
+- REVERB controls delay time, feedback, and mix with one parameter.
+
 ## EffectFilter
 
 EffectFilter is a simple resonant filter.

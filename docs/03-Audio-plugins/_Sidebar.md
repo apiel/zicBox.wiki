@@ -11,6 +11,7 @@
  - [EffectDelay](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectdelay)
  - [EffectDistortion](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectdistortion)
  - [EffectDistortion2](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectdistortion2)
+ - [EffectDrum](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectdrum)
  - [EffectFilter](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectfilter)
  - [EffectFilterMultiMode](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectfiltermultimode)
  - [EffectFilterMultiModeMoog](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#effectfiltermultimodemoog)
