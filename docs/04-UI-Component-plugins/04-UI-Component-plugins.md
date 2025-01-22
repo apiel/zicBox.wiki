@@ -127,6 +127,8 @@ Clips components to draw a rectangle.
 
 **Config**:
 
+- `GROUP_ALL: group` is the group to change clips for all tracks.
+
 - `BACKGROUND_COLOR: color` is the background color of the component.
 
 - `FOREGROUND_COLOR: color` is the foreground color of the component.
