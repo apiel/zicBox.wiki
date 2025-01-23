@@ -133,7 +133,7 @@ EffectDrum plugin is used to apply effect to drum tracks.
 
 **Values**:
 
-- `VOLUME_DRIVE` to set volume. Till 100, it is the volume percentage, after 100 it is the gain.
+- `VOLUME` to set volume. Till 100, it is the volume percentage, after 100 it is the gain.
 
 - REVERB controls delay time, feedback, and mix with one parameter.
 
