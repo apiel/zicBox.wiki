@@ -11,7 +11,7 @@
     </tr>
     <tr>
         <td><a href="https://github.com/apiel/zicBox/wiki/07-Hardware#zicpad"><img src="https://raw.githubusercontent.com/apiel/zicBox/main/hardware/ZicPad/zicpad.png" /></a></td>
-        <td><img src="https://raw.githubusercontent.com/apiel/zicBox/main/hardware/ZicPixel/pixel2.png" width='480' /></td>
+        <td><img src="https://raw.githubusercontent.com/apiel/zicBox/main/hardware/ZicPixel/pixel.png" width='480' /></td>
     </tr>
 </table>
 
@@ -141,8 +141,7 @@ A small version of ZicBox using capacitive PCB keyboard with MPR121 ICs and smal
 
 ## Zic Pixel
 
-Coming soon...
-
+<img src='https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pixel.png?raw=true' width='480'>
 
 
 ## ZicPad
