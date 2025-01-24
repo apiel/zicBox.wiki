@@ -21,6 +21,7 @@
  - [Macro envelop](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#macro-envelop)
  - [Rect](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#rect)
  - [Sample](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sample)
+ - [SampleEditor](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#sampleeditor)
  - [SeqBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#seqbar)
  - [SeqProgressBarComponent](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#seqprogressbarcomponent)
  - [SeqSynthBar](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins#seqsynthbar)

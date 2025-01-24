@@ -403,6 +403,27 @@ The little green dot are the current playing positions of the sample.
 
 - `PLUGIN: pluginName bufferDataId [sampleIndexDataId]` set the plugin to use from plugin
 
+## SampleEditor
+
+SampleEditor components to edit sample...
+
+
+**Config**:
+
+- `BACKGROUND_COLOR: background` is the color of the background of the component.
+
+- `TAPE_FOLDER` set samples folder path.
+
+- `FILENAME: filename` to set filename. By default it is `track`.
+
+- `BEAT_ENCODER: encoderId` to set the encoder id to define the beat where to start to display the waveform (default: 0).
+
+- `TRACK_ENCODER: encoderId` to set the encoder id to define the track number to record (default: 2).
+
+- `BPM_VALUE: plugin key` to get the bpm value.
+
+- `TAPE_PLUGIN: plugin [playStopDataId] [syncDataId]` to set the play/stop data id of the tape plugin.
+
 ## SeqBar
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/seqBar.png" />
