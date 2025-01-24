@@ -305,6 +305,36 @@ RamTapeRecording plugin is used to record audio buffer for a given track.
 
 - `CIRCULAR_BUFFER: true` to enable circular buffer. By default it is `true`.
 
+**Values**:
+
+- `DETUNE` detuning all playing step notes by semitones
+
+- `SELECTED_STEP` select the step to edit
+
+- `STEP_VELOCITY` set selected step velocity
+
+- `STEP_LENGTH` set selected step length
+
+- `STEP_ENABLED` toggle selected step
+
+**Data ID**:
+
+- `STEPS` return steps
+
+- `STEP_COUNTER` return current played step
+
+- `IS_PLAYING` return is playing
+
+- `STEP_CONDITION` return current step condition
+
+- `CLOCK_COUNTER` return clock counter
+
+- `GET_STEP` get step by index
+
+- `SELECTED_STEP_PTR` return selected step pointer
+
+- `STEP_TOGGLE` toggle selected step
+
 ## Sequencer
 
 Sequencer audio module can be used to sequence another audio plugin on 32 steps. Each step can be triggered by a condition:
