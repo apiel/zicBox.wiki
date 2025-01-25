@@ -315,6 +315,8 @@ RamTapeRecording plugin is used to record audio buffer for a given track.
 
 - `STEP_ENABLED` toggle selected step
 
+- `STEP_FILENAME` select sample file for selected step
+
 - `SELECTED_STEP` select the step to edit
 
 **Data ID**:
