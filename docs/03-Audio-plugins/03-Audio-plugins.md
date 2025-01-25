@@ -307,15 +307,15 @@ RamTapeRecording plugin is used to record audio buffer for a given track.
 
 **Values**:
 
-- `DETUNE` detuning all playing step notes by semitones
-
-- `SELECTED_STEP` select the step to edit
-
 - `STEP_VELOCITY` set selected step velocity
 
-- `STEP_LENGTH` set selected step length
+- `STEP_START` set selected step sample start point
+
+- `STEP_END` set selected step sample end point
 
 - `STEP_ENABLED` toggle selected step
+
+- `SELECTED_STEP` select the step to edit
 
 **Data ID**:
 
