@@ -500,7 +500,7 @@ Synth engine to generate drum sounds using wavetables.
 
 - `CLICK_CUTOFF` set the cutoff frequency of the click.
 
-- `CLICK_RESONANCE` set the resonance of the click.
+- `CLICK_TONE` set the click level.
 
 **Data ID**:
 
