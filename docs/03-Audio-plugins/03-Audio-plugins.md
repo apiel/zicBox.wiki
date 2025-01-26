@@ -500,10 +500,6 @@ Synth engine to generate drum sounds using wavetables.
 
 - `CLICK_CUTOFF` set the cutoff frequency of the click.
 
-- `RESONATOR` controls the strength of the resonator.
-
-- `TONE_DECAY` adjusts the decay rate of the tonal component.
-
 **Data ID**:
 
 - `ENV_AMP` update the amplitude for current step
