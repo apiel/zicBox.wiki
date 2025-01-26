@@ -675,7 +675,7 @@ StepEditSample component is used to edit a step value for samples.
 
 - `PLAYING_COLOR: color` is the color of actual playing step.
 
-- `NOTE_COLOR: color` is the color of the note.
+- `FILE_COLOR: color` is the color of the file.
 
 - `NOTE2_COLOR: color` is the color of the note.
 
