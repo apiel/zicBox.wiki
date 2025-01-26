@@ -667,7 +667,7 @@ StepEditSample component is used to edit a step value for samples.
 
 **Config**:
 
-- `DATA: plugin_name get_step_data_id step_index [sequence_data_id] [counter_data_id]` set plugin target
+- `DATA: plugin_name step_index [get_step_data_id]` set plugin target
 
 - `ENCODERS: encoder_id1 encoder_id2 encoder_id3 encoder_id4` is the id of the encoder to update step value.
 
