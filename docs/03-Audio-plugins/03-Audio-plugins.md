@@ -448,8 +448,6 @@ Synth engine to generate bass sounds.
 
 - `RESONANCE` to set resonance.
 
-- `STEP_FREQ` set how much the saw waveform ramp up increases on each sample.
-
 - `STAIRCASE` set how much the saw waveform morph to staircase.
 
 - `NOISE` set the noise level.
@@ -457,6 +455,8 @@ Synth engine to generate bass sounds.
 - `GAIN_CLIPPING` set the clipping level.
 
 - REVERB controls delay time, feedback, and mix with one parameter.
+
+- FREQ sets the frequency of the bass.
 
 ## SynthClap
 
