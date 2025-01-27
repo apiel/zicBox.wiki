@@ -456,6 +456,8 @@ Synth engine to generate bass sounds.
 
 - `GAIN_CLIPPING` set the clipping level.
 
+- REVERB controls delay time, feedback, and mix with one parameter.
+
 ## SynthClap
 
 Synth engine to generate drum clap.
