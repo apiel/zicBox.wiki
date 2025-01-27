@@ -456,7 +456,7 @@ Synth engine to generate bass sounds.
 
 - REVERB controls delay time, feedback, and mix with one parameter.
 
-- FREQ sets the frequency of the bass.
+- FREQ_RATIO sets the frequency of the bass.
 
 ## SynthClap
 
