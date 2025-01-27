@@ -436,6 +436,11 @@ Synth engine to generate 303 bass.
 
 **Values**:
 
+## SynthBass
+
+Synth engine to generate bass sounds.
+
+
 **Values**:
 
 - `PITCH` set the pitch.

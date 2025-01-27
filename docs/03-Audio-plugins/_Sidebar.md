@@ -25,6 +25,7 @@
  - [Sequencer](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#sequencer)
  - [SerializeTrack](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#serializetrack)
  - [Synth303](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synth303)
+ - [SynthBass](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthbass)
  - [SynthClap](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthclap)
  - [SynthDrum23](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthdrum23)
  - [SynthDrumSample](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#synthdrumsample)
