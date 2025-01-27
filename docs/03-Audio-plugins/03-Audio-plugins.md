@@ -450,6 +450,8 @@ Synth engine to generate bass sounds.
 
 - `STAIRCASE` set how much the saw waveform morph to staircase.
 
+- `MORPH` morph between sawtooth and triangle.
+
 - `NOISE` set the noise level.
 
 - `GAIN_CLIPPING` set the clipping level.
