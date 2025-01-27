@@ -247,6 +247,8 @@ Show a representation of data points and provide a way to control them.
 
 - `ENCODER: encoder_id value [string]` is the id of the encoder to update given value, e.g. `ENCODER: 0 LEVEL`. Set `string` to force using string rendering.
 
+- `IS_ARRAY: true/false` is if the data is an array.
+
 ## HiddenValue
 
 Hidden value component is used to change a value without showing it.
