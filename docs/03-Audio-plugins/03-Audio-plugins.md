@@ -460,6 +460,12 @@ Synth engine to generate bass sounds.
 
 - FREQ_RATIO sets the frequency of the bass.
 
+- `WAVEFORM_TYPE` Select waveform type (wavetable, sine, triangle...).
+
+- `SHAPE` Morhp over the waveform shape.
+
+- `MACRO` Macro is arbitrary parameter depending of selected waveform type.
+
 ## SynthClap
 
 Synth engine to generate drum clap.
