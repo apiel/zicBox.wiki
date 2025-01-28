@@ -448,19 +448,13 @@ Synth engine to generate bass sounds.
 
 - `RESONANCE` to set resonance.
 
-- `STAIRCASE` set how much the saw waveform morph to staircase.
-
-- `MORPH` morph between sawtooth and triangle.
-
-- `NOISE` set the noise level.
-
 - `GAIN_CLIPPING` set the clipping level.
 
 - REVERB controls delay time, feedback, and mix with one parameter.
 
 - FREQ_RATIO sets the frequency of the bass.
 
-- `WAVEFORM_TYPE` Select waveform type (wavetable, sine, triangle...).
+- `WAVEFORM_TYPE` Select waveform type (wavetable, sawtooth, square...).
 
 - `SHAPE` Morhp over the waveform shape.
 
