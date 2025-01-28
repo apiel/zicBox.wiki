@@ -460,6 +460,8 @@ Synth engine to generate bass sounds.
 
 - `MACRO` Macro is arbitrary parameter depending of selected waveform type.
 
+- `BOOST` to set compression or bass boost.
+
 ## SynthClap
 
 Synth engine to generate drum clap.
