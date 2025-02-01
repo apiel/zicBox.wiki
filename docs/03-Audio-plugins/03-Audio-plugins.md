@@ -621,6 +621,12 @@ Synth engine to generate HiHat sounds.
 
 - `TONE_BRIGHTNESS` set the tone brightness.
 
+**Values**:
+
+- `DISTORTION` to set distortion.
+
+- REVERB controls delay time, feedback, and mix with one parameter.
+
 ## SynthKick23
 
 Synth engine to generate drum sounds using wavetables.
