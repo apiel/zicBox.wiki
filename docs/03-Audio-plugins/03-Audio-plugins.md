@@ -627,6 +627,10 @@ Synth engine to generate HiHat sounds.
 
 - REVERB controls delay time, feedback, and mix with one parameter.
 
+- `OSC_MIX` to set oscillator substractive mix.
+
+- `FM_AMOUNT` to set FM amount.
+
 ## SynthKick23
 
 Synth engine to generate drum sounds using wavetables.
