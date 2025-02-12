@@ -1,7 +1,3 @@
-[01-Getting-started](https://github.com/apiel/zicBox/wiki/01-Getting-started)
-
-[02-Audio-host](https://github.com/apiel/zicBox/wiki/02-Audio-host)
-
 **03-Audio-plugins**
  - [AudioInputAlsa](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#audioinputalsa)
  - [AudioInputPulse](https://github.com/apiel/zicBox/wiki/03-Audio-plugins#audioinputpulse)
@@ -45,8 +41,10 @@
 
 [05-Controller-plugins](https://github.com/apiel/zicBox/wiki/05-Controller-plugins)
 
-[06-Config-plugins](https://github.com/apiel/zicBox/wiki/06-Config-plugins)
-
 [07-Hardware](https://github.com/apiel/zicBox/wiki/07-Hardware)
 
 [90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
+
+[Global-and-generic-config](https://github.com/apiel/zicBox/wiki/Global-and-generic-config)
+
+[PLUGIN_COMPONENT](https://github.com/apiel/zicBox/wiki/PLUGIN_COMPONENT)
