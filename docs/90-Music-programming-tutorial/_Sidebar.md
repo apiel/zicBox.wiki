@@ -1,5 +1,3 @@
-[>-Find-an-example-on-how-to-use-the-host-embedded-in-your-own-application:-`use_host_demo.cpp`.](https://github.com/apiel/zicBox/wiki/>-Find-an-example-on-how-to-use-the-host-embedded-in-your-own-application:-`use_host_demo.cpp`.)
-
 [01-Audio-plugins](https://github.com/apiel/zicBox/wiki/01-Audio-plugins)
 
 [02-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins)

@@ -1,5 +1,3 @@
-[>-Find-an-example-on-how-to-use-the-host-embedded-in-your-own-application:-`use_host_demo.cpp`.](https://github.com/apiel/zicBox/wiki/>-Find-an-example-on-how-to-use-the-host-embedded-in-your-own-application:-`use_host_demo.cpp`.)
-
 **01-Audio-plugins**
  - [AudioInputAlsa](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#audioinputalsa)
  - [AudioInputPulse](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#audioinputpulse)
