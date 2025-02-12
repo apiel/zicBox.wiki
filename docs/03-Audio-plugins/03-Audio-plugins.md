@@ -834,3 +834,5 @@ A good example is the sequencer.
 **Config**:
 
 - `BPM: 120.0` to set default beat per minute
+
+- `CLOCK_TRACK: 32` set the track for clock
