@@ -7,6 +7,6 @@
  - [Mpr121Controller](https://github.com/apiel/zicBox/wiki/03-Controller-plugins#mpr121controller)
  - [NeotrellisController](https://github.com/apiel/zicBox/wiki/03-Controller-plugins#neotrelliscontroller)
 
-[07-Hardware](https://github.com/apiel/zicBox/wiki/07-Hardware)
+[04-Hardware](https://github.com/apiel/zicBox/wiki/04-Hardware)
 
 [90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
