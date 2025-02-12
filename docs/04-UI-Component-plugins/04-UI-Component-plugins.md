@@ -184,8 +184,6 @@ Show a representation of a drum envelop (envelop with relative time and modulati
 
 - `CURSOR_COLOR: color` is the color of the cursor.
 
-- `INACTIVE_COLOR_RATIO: 0.0 - 1.0` is the ratio of darkness for the inactive color (default: 0.5).
-
 ## FmAlgo
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/fm/algo1.png" />
@@ -367,8 +365,6 @@ Show a representation of a macro envelop (envelop with relative time and modulat
 - `TEXT_COLOR: color` is the color of the text.
 
 - `CURSOR_COLOR: color` is the color of the cursor.
-
-- `INACTIVE_COLOR_RATIO: 0.0 - 1.0` is the ratio of darkness for the inactive color (default: 0.5).
 
 ## Rect
 
