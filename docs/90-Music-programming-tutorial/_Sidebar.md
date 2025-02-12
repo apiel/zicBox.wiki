@@ -16,5 +16,3 @@
  - [Lookup table](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#lookup-table)
  - [Linear interpolation](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#linear-interpolation)
  - [Wavetable](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#wavetable)
-
-[COMPONENT](https://github.com/apiel/zicBox/wiki/COMPONENT)
