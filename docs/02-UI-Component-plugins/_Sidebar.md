@@ -1,4 +1,4 @@
-[--`MIDI_CC:-CUTOFF-b0-4c-xx`-assign-a-midi-CC-command-to-a-given-plugin-value-(this-is-a-generic-config).](https://github.com/apiel/zicBox/wiki/--`MIDI_CC:-CUTOFF-b0-4c-xx`-assign-a-midi-CC-command-to-a-given-plugin-value-(this-is-a-generic-config).)
+[>-Find-an-example-on-how-to-use-the-host-embedded-in-your-own-application:-`use_host_demo.cpp`.](https://github.com/apiel/zicBox/wiki/>-Find-an-example-on-how-to-use-the-host-embedded-in-your-own-application:-`use_host_demo.cpp`.)
 
 [01-Audio-plugins](https://github.com/apiel/zicBox/wiki/01-Audio-plugins)
 
