@@ -1,8 +1,10 @@
-[03-Audio-plugins](https://github.com/apiel/zicBox/wiki/03-Audio-plugins)
+[--`MIDI_CC:-CUTOFF-b0-4c-xx`-assign-a-midi-CC-command-to-a-given-plugin-value-(this-is-a-generic-config).](https://github.com/apiel/zicBox/wiki/--`MIDI_CC:-CUTOFF-b0-4c-xx`-assign-a-midi-CC-command-to-a-given-plugin-value-(this-is-a-generic-config).)
 
-[04-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/04-UI-Component-plugins)
+[01-Audio-plugins](https://github.com/apiel/zicBox/wiki/01-Audio-plugins)
 
-[05-Controller-plugins](https://github.com/apiel/zicBox/wiki/05-Controller-plugins)
+[02-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins)
+
+[03-Controller-plugins](https://github.com/apiel/zicBox/wiki/03-Controller-plugins)
 
 **07-Hardware**
  - [PCB](https://github.com/apiel/zicBox/wiki/07-Hardware#pcb)
@@ -15,6 +17,4 @@
 
 [90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
 
-[Global-and-generic-config](https://github.com/apiel/zicBox/wiki/Global-and-generic-config)
-
-[PLUGIN_COMPONENT](https://github.com/apiel/zicBox/wiki/PLUGIN_COMPONENT)
+[COMPONENT](https://github.com/apiel/zicBox/wiki/COMPONENT)
