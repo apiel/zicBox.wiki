@@ -751,6 +751,10 @@ Synth engine to generate percussion.
 
 - `MIX` set the mix between tone and noise.
 
+- MOD_FREQ sets the frequency of the modulator wave.
+
+- MOD_AMP controls the intensity of frequency modulation.
+
 ## SynthSample
 
 SynthSample is a multi voice sample player with a bunch of tweaking to transform a simple sample to something completely different...
