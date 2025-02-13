@@ -755,6 +755,8 @@ Synth engine to generate percussion.
 
 - FM_AMP controls the intensity of frequency modulation.
 
+- ENV_MOD intensity of envelope modulation.
+
 ## SynthSample
 
 SynthSample is a multi voice sample player with a bunch of tweaking to transform a simple sample to something completely different...
