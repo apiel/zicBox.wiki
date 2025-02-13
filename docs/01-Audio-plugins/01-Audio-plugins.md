@@ -751,9 +751,9 @@ Synth engine to generate percussion.
 
 - `MIX` set the mix between tone and noise.
 
-- MOD_FREQ sets the frequency of the modulator wave.
+- FM_FREQ sets the frequency of the modulator wave.
 
-- MOD_AMP controls the intensity of frequency modulation.
+- FM_AMP controls the intensity of frequency modulation.
 
 ## SynthSample
 
