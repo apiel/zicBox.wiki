@@ -737,6 +737,20 @@ Synth engine to generate percussion.
 
 - REVERB controls delay time, feedback, and mix with one parameter.
 
+- `TRANSIENT_DURATION` set the transient duration.
+
+- `TRANSIENT_INTENSITY` set the transient intensity.
+
+- `BAND_FREQ` set the band frequency.
+
+- `BAND_Q` set the band Q.
+
+- `METALLIC_NOISE_MIX` set the metallic noise mix.
+
+- `NOISE_BRIGHTNESS` set the noise brightness.
+
+- `MIX` set the mix between tone and noise.
+
 ## SynthSample
 
 SynthSample is a multi voice sample player with a bunch of tweaking to transform a simple sample to something completely different...
