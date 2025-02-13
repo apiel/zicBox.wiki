@@ -757,6 +757,8 @@ Synth engine to generate percussion.
 
 - ENV_MOD intensity of envelope modulation.
 
+- ENV_SHAPE controls the shape of the envelope.
+
 ## SynthSample
 
 SynthSample is a multi voice sample player with a bunch of tweaking to transform a simple sample to something completely different...
