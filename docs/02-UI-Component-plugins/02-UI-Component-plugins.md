@@ -505,6 +505,15 @@ SampleEditor components to edit sample...
 
 - `SELECTION_COLOR: color` is the selection color.
 
+## Sequencer
+
+Sequencer components to draw the sequencer interface.
+
+
+**Config**:
+
+- `BACKGROUND_COLOR: color` is the color of the component.
+
 ## Spectrogram
 
 Spectrogram components to display audio spectrogram.
