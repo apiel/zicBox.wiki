@@ -434,10 +434,9 @@ Rect components to draw a rectangle.
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/text.png" />
 
 Text component is used to display text.
-
-**Config**: 
-```tsx
-<Text
+        **Config**:
+        ```tsx
+        <Text
   // The text to display.
   text="Hello World"
   // If true, the text will be centered. Default is false.
@@ -452,8 +451,8 @@ Text component is used to display text.
   bgColor="#000000"
   // The color of the text
   color="#ffffff"
-/>
-```
+        />
+        ```
 
 ## TextGrid
 
