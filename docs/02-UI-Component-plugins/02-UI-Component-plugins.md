@@ -153,10 +153,22 @@ Show a representation of data points and provide a way to control them.
 
 ## HiddenValue
 
-Hidden value component is used to change a value without showing it.
-- `VALUE: pluginName keyName` is used to set the value to control
-- `ENCODER_ID: 0` is used to set the encoder id that will interract with this component
-- `INVERTED: true` is used to invert the encoder direction
+Hidden value component is used to change a value without to have a specific UI for it.
+By default it will update the group number. If a plugin parameter is set, it will update the value of this parameter.
+
+```tsx
+<HiddenValue
+  // The audio plugin to get control on.
+  audioPlugin="audio_plugin_name"
+  // The audio plugin key parameter to get control on.
+  param="parameter_name"
+  // The encoder id that will interract with this component.
+  encoderId={0}
+ // Invert the encoder direction
+ inverted
+/>
+```
+                
 
 ## Keyboard
 
