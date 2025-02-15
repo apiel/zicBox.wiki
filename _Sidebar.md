@@ -1,5 +1,3 @@
-[--------------------------------\](https://github.com/apiel/zicBox/wiki/--------------------------------\)
-
 [01-Audio-plugins](https://github.com/apiel/zicBox/wiki/01-Audio-plugins)
 
 [02-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins)

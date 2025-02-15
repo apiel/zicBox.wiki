@@ -1,7 +1,5 @@
 [Home: Getting started](https://github.com/apiel/zicBox/wiki)
 
-[--------------------------------\](https://github.com/apiel/zicBox/wiki/--------------------------------\)
-
 **01-Audio-plugins**
  - [AudioInputAlsa](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#audioinputalsa)
  - [AudioInputPulse](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#audioinputpulse)
