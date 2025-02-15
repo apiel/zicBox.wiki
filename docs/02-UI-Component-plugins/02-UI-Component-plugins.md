@@ -222,10 +222,18 @@ Show a representation of a macro envelop (envelop with relative time and modulat
 
 ## Rect
 
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/rect.png" />
+
 Rect components to draw a rectangle.
 **Config**:
-- `COLOR: color` is the color of the component.
-- `FILLED: true/false` is if the rectangle should be filled (default: true).
+```tsx
+<Text
+  // The color of the rectangle.
+  color="#000000"
+  // If true, the rectangle will be filled. Default is true.
+  filled={false}
+/>
+```
 
 ## Sample
 
