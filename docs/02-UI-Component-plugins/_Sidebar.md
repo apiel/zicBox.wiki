@@ -31,7 +31,6 @@
  - [StepEditMono](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#stepeditmono)
  - [StepEditSample](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#stepeditsample)
  - [Tape](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#tape)
- - [Rect](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#rect)
  - [Text](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#text)
  - [Value](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#value)
  - [Workspaces](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#workspaces)
