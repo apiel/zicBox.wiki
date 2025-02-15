@@ -176,14 +176,25 @@ Keyboard components to display keyboard.
 KnobValue is used to display current audio plugin value for a given parameter.
 
 ```tsx
-<Text
+<KnobValue
+  // The audio plugin to get control on.
+  audioPlugin="audio_plugin_name"
+  // The audio plugin key parameter to get control on.
+  param="parameter_name"
+  // The encoder id that will interract with this component.
+  encoderId={0}
+  // The type of the encoder. By default the component will define the type own his own.
+  type="TWO_SIDED" // when there is a centered value like PAN and you want to show both side value: 20%|80%
+  type="TWO_VALUES" // when there is 2 possible values, for example one side is drive and the other side is compressor.
+  type="NUMBER" // when the value is of type string but we still want to enforce to see his numeric value
+  type="STRING"
+  // Override the label of the parameter.
+  label="custom_label"
+  // Set the color of the knob.
+  color="#FF0000"
 />
 ```
-- `VALUE: pluginName keyName` is used to set the value to control
-- `ENCODER_ID: 0` is used to set the encoder id that will interract with this component
-- `TYPE: TWO_SIDED` is used to set the encoder type
-    - `TYPE: TWO_SIDED` when there is a centered value like PAN and you want to show both side value: 20%|80%
-- `LABEL: custom_label` overwrite the value label
+                
 - `COLOR: #3791a1` set the ring color
 - `BACKGROUND_COLOR: #000000` set the background color
 - `TEXT_COLOR: #ffffff` set the text color
