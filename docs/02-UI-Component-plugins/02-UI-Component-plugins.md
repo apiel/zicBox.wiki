@@ -500,10 +500,6 @@ Value component is used to display an audio plugin parameter value.
   label="custom_label"
   // Set how many digits after the decimal point (by default none.
   floatPrecision={2}
-  // Hide the value of the parameter.
-  hideValue
-  // Hide the unit of the parameter.
-  hideUnit
   // Use the string value instead of the floating point one (default: false).
   useStringValue
   // Set the bar height (default: 2).
