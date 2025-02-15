@@ -45,15 +45,15 @@ EffectDelay plugin is used to apply delay or reverb effect on audio buffer.
 > - `TODO` add lfo on time ratio
 **Values**:
 - Delay has 8 voices
-- `AMPLITUDE_0` to set amplitude on voice 0.
-- `AMPLITUDE_1` to set amplitude on voice 1.
-- ...
-- `FEEDBACK_0` to set feedback on voice 0.
-- `FEEDBACK_1` to set feedback on voice 1.
-- ...
-- `TIME_0` to set time ratio for voice 0.
-- `TIME_1` to set time ratio for voice 1.
-- ...
+  - `AMPLITUDE_0` to set amplitude on voice 0.
+  - `AMPLITUDE_1` to set amplitude on voice 1.
+  - ...
+  - `FEEDBACK_0` to set feedback on voice 0.
+  - `FEEDBACK_1` to set feedback on voice 1.
+  - ...
+  - `TIME_0` to set time ratio for voice 0.
+  - `TIME_1` to set time ratio for voice 1.
+  - ...
 - `TIME_RATIO` to modulate time ratio for all voices.
 - `MASTER_AMPLITUDE` to set master amplitude.
 - `VOICE_EDIT` select the step to edit
