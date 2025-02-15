@@ -33,7 +33,6 @@
  - [Tape](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#tape)
  - [Rect](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#rect)
  - [Text](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#text)
- - [TextGrid](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#textgrid)
  - [Value](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#value)
  - [Workspaces](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#workspaces)
 
