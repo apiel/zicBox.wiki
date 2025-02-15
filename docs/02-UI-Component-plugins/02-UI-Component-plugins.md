@@ -5,7 +5,6 @@
 
 ScrollGroup is a container that scroll the grouped component together.
 
-
 - `CONTAINER_BACKGROUND_COLOR: color` is the background color of the component.
 
 - `SCROLL_TO_CENTER: true/false` scroll to center (default: false).
@@ -15,7 +14,6 @@ ScrollGroup is a container that scroll the grouped component together.
 ## Visibility
 
 Visibility is a container that show/hide the components for a given group index.
-
 
 - `CONTAINER_BACKGROUND_COLOR: color` is the background color of the component.
 
@@ -28,7 +26,6 @@ Visibility is a container that show/hide the components for a given group index.
 ## Icons
 
 List of icon used in plugin component:
-
 
 - `&icon::backspace`
 
@@ -80,7 +77,6 @@ List of icon used in plugin component:
 
 Some components might want to use a keypad layout.
 
-
 - `KEYMAP: controllerName key action [param] [color]` Map an action to a controller key. Use `Keyboard` as `controllerName` to use computer keyboard. Use 'A' to 'Z' and '0' to '9' to use computer keyboard. Other key should use scancode number without quotes.
 
 
@@ -94,7 +90,6 @@ ZicBox load UI plugin, called component, and organize them by views. Those compo
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/adsr.png" />
 
 Show a representation of the ADSR envdelop.
-
 
 **Config**:
 
@@ -124,7 +119,6 @@ Show a representation of the ADSR envdelop.
 
 Clips components to draw a rectangle.
 
-
 **Config**:
 
 - `GROUP_ALL: group` is the group to change clips for all tracks.
@@ -148,7 +142,6 @@ Clips components to draw a rectangle.
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/DrumEnvelop.png" />
 
 Show a representation of a drum envelop (envelop with relative time and modulation, without sustain).
-
 
 **Config**:
 
@@ -201,7 +194,6 @@ Show a representation of a drum envelop (envelop with relative time and modulati
 
 Show FM algorithm and change them. The filled square are the carrier where audio is outputted and the not filled square are the operators modulating the frequency.
 
-
 - `BACKGROUND_COLOR: #333333` set the background color.
 
 - `VALUE: pluginName keyName` is used to set the value to control.
@@ -219,7 +211,6 @@ Show FM algorithm and change them. The filled square are the carrier where audio
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/graphEncoder.png" />
 
 Show a representation of data points and provide a way to control them.
-
 
 **Config**:
 
@@ -251,7 +242,6 @@ Show a representation of data points and provide a way to control them.
 
 Hidden value component is used to change a value without showing it.
 
-
 - `VALUE: pluginName keyName` is used to set the value to control
 
 - `ENCODER_ID: 0` is used to set the encoder id that will interract with this component
@@ -261,7 +251,6 @@ Hidden value component is used to change a value without showing it.
 ## Keyboard
 
 Keyboard components to display keyboard.
-
 
 **Config**:
 
@@ -283,14 +272,12 @@ Keyboard components to display keyboard.
 
 KnobValue is used to display current audio plugin value for a given parameter.
 
-
 - `VALUE: pluginName keyName` is used to set the value to control
 
 - `ENCODER_ID: 0` is used to set the encoder id that will interract with this component
 
 - `TYPE: TWO_SIDED` is used to set the encoder type
     - `TYPE: TWO_SIDED` when there is a centered value like PAN and you want to show both side value: 20%|80%
-
 
 - `LABEL: custom_label` overwrite the value label
 
@@ -320,7 +307,6 @@ KnobValue is used to display current audio plugin value for a given parameter.
 
 List components to display list of items.
 
-
 **Config**:
 
 - `REDIRECT_VIEW: viewName` is the view to return when the edit is finished.
@@ -342,7 +328,6 @@ List components to display list of items.
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/MacroEnvelop.png" />
 
 Show a representation of a macro envelop (envelop with relative time and modulation, without sustain).
-
 
 **Config**:
 
@@ -370,7 +355,6 @@ Show a representation of a macro envelop (envelop with relative time and modulat
 
 Rect components to draw a rectangle.
 
-
 **Config**:
 
 - `COLOR: color` is the color of the component.
@@ -383,7 +367,6 @@ Rect components to draw a rectangle.
 
 Sample is used to display an audio sample, sustain position, and start/end position.
 The little green dot are the current playing positions of the sample.
-
 
 - `BACKGROUND_COLOR: #000000` set background color
 
@@ -405,7 +388,6 @@ The little green dot are the current playing positions of the sample.
 
 SampleEditor components to edit sample...
 
-
 **Config**:
 
 - `BACKGROUND_COLOR: background` is the color of the background of the component.
@@ -425,7 +407,6 @@ SampleEditor components to edit sample...
 ## SeqBar
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/seqBar.png" />
-
 
 **Config**:
 
@@ -455,7 +436,6 @@ SampleEditor components to edit sample...
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/seqProgressBar.png" />
 
-
 **Config**:
 
 - `SEQ_PLUGIN: plugin_name [track]` set plugin target for sequencer
@@ -475,7 +455,6 @@ SampleEditor components to edit sample...
 ## SeqSynthBar
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/seqSynthBar.png" />
-
 
 **Config**:
 
@@ -509,7 +488,6 @@ SampleEditor components to edit sample...
 
 Sequencer components to draw the sequencer interface.
 
-
 **Config**:
 
 - `BACKGROUND_COLOR: color` is the color of the component.
@@ -517,7 +495,6 @@ Sequencer components to draw the sequencer interface.
 ## Spectrogram
 
 Spectrogram components to display audio spectrogram.
-
 
 **Config**:
 
@@ -544,7 +521,6 @@ Spectrogram components to display audio spectrogram.
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEdit2.png" />
 
 StepEdit component is used to edit a step value.
-
 
 **Config**:
 
@@ -577,7 +553,6 @@ StepEdit component is used to edit a step value.
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEdit.png" />
 
 StepEdit component is used to edit a step value.
-
 
 **Config**:
 
@@ -613,7 +588,6 @@ StepEdit component is used to edit a step value.
 
 StepEditDrum component is used to edit a step value for drums.
 
-
 **Config**:
 
 - `DATA: plugin_name get_step_data_id step_index [sequence_data_id] [counter_data_id]` set plugin target
@@ -644,7 +618,6 @@ StepEditDrum component is used to edit a step value for drums.
 
 StepEditMono component is used to edit a step value using only one knob.
 
-
 **Config**:
 
 - `DATA: plugin_name get_step_data_id step_index [sequence_data_id] [counter_data_id]` set plugin target
@@ -670,7 +643,6 @@ StepEditMono component is used to edit a step value using only one knob.
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEditSample.png" />
 
 StepEditSample component is used to edit a step value for samples.
-
 
 **Config**:
 
@@ -700,7 +672,6 @@ StepEditSample component is used to edit a step value for samples.
 
 Tape components to draw a rectangle.
 
-
 **Config**:
 
 - `BACKGROUND_COLOR: background` is the color of the background of the component.
@@ -721,7 +692,6 @@ Tape components to draw a rectangle.
 
 Rect components to draw a rectangle.
 
-
 **Config**:
 
 - `BACKGROUND_COLOR: color` is the color of the component.
@@ -731,33 +701,10 @@ Rect components to draw a rectangle.
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/text.png" />
 
 Text component is used to display text.
-*/
 
-class TextComponent : public Component {
-    Color bgColor;
-    Color color;
-
-    std::string text;
-
-    bool centered = false;
-    int fontSize = 8;
-    int fontHeight = 0;
-    void* font = NULL;
-
-    KeypadLayout keypadLayout;
-
-public:
-    TextComponent(ComponentInterface::Props props)
-        : Component(props)
-        , bgColor(styles.colors.background)
-        , color(darken(styles.colors.text, 0.5))
-        , keypadLayout(this)
-    {
-        /*md 
 **Config**: 
 ```tsx
 <Text
-
 
 // The text to display.
 
@@ -773,7 +720,6 @@ centered
 
 />
 ```
-
 
 **Config**:
 
@@ -794,7 +740,6 @@ centered
 ## TextGrid
 
 TextGrid components to display text in a table.
-
 
 **Config**:
 
@@ -818,7 +763,6 @@ TextGrid components to display text in a table.
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/value2.png" />
 
 Value component is used to display an audio plugin value.
-
 
 **Config**:
 
@@ -871,7 +815,6 @@ Value component is used to display an audio plugin value.
 ## Workspaces
 
 Workspaces components show the list of available workspaces.
-
 
 **Config**:
 

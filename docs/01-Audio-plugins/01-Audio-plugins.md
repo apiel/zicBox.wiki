@@ -9,14 +9,12 @@ AudioInputAlsa plugin is used to read audio input from ALSA.
 **Value**:
 - `DEVICE: name` to set input device name. If not defined, default device will be used.
 
-
 ## AudioInputPulse
 
 AudioInputPulse plugin is used to read audio input from PulseAudio.
 
 **Value**:
 - `DEVICE: name` to set input device name. If not defined, default device will be used.
-
 
 ## AudioOutputAlsa
 
@@ -25,7 +23,6 @@ AudioOutputAlsa plugin is used to write audio output to ALSA.
 **Value**:
 - `DEVICE: name` to set output device name. If not defined, default device will be used.
 
-
 ## AudioOutputPulse
 
 AudioOutputPulse plugin is used to write audio output to PulseAudio.
@@ -33,11 +30,9 @@ AudioOutputPulse plugin is used to write audio output to PulseAudio.
 **Value**:
 - `DEVICE: name` to set output device name. If not defined, default device will be used.
 
-
 ## AudioSpectrogram
 
 AudioSpectrogram plugin is used to keep track of audio buffer.
-
 
 **Data ID**:
 
@@ -50,7 +45,6 @@ EffectDelay plugin is used to apply delay or reverb effect on audio buffer.
 > [!NOTE]
 > - `TODO` load/save different kind of delay and reverb from a config file
 > - `TODO` add lfo on time ratio
-
 
 **Values**:
 
@@ -96,7 +90,6 @@ EffectDelay plugin is used to apply delay or reverb effect on audio buffer.
 
 EffectDistortion plugin is used to apply distortion effect on audio buffer.
 
-
 **Values**:
 
 - `DRIVE` to set drive.
@@ -112,7 +105,6 @@ EffectDistortion plugin is used to apply distortion effect on audio buffer.
 ## EffectDistortion2
 
 EffectDistortion2 plugin is used to apply distortion effect on audio buffer.
-
 
 **Values**:
 
@@ -130,7 +122,6 @@ EffectDistortion2 plugin is used to apply distortion effect on audio buffer.
 
 EffectDrum plugin is used to apply effect to drum tracks.
 
-
 **Values**:
 
 - `VOLUME` to set volume. Till 100, it is the volume percentage, after 100 it is the gain.
@@ -145,7 +136,6 @@ EffectDrum plugin is used to apply effect to drum tracks.
 
 EffectFilter is a simple resonant filter.
 
-
 **Values**:
 
 - `CUTOFF` set cutoff.
@@ -158,7 +148,6 @@ EffectFilter is a simple resonant filter.
 
 EffectFilterMultiMode plugin is used to apply filter effect on audio buffer.
 Cutoff frequency will switch from low pass filter to high pass filter when reaching 50%.
-
 
 **Values**:
 
@@ -173,7 +162,6 @@ Cutoff frequency will switch from low pass filter to high pass filter when reach
 EffectFilterMultiModeMoog plugin is used to apply a simulation of the Moog filter on audio buffer.
 Cutoff frequency will switch from low pass filter to high pass filter when reaching 50%.
 
-
 **Values**:
 
 - `CUTOFF` to set cutoff frequency and switch between low and high pass filter.
@@ -184,7 +172,6 @@ Cutoff frequency will switch from low pass filter to high pass filter when reach
 
 EffectGainVolume plugin is used to apply gain and volume on audio buffer.
 
-
 **Values**:
 
 - `VOLUME` to set volume.
@@ -194,7 +181,6 @@ EffectGainVolume plugin is used to apply gain and volume on audio buffer.
 ## EffectGrain
 
 EffectGrain plugin is used to apply granular effect to a buffer audio.
-
 
 **Values**:
 
@@ -218,7 +204,6 @@ EffectGrain plugin is used to apply granular effect to a buffer audio.
 
 EffectSampleRateReducer plugin is used to reduce sample rate on audio buffer.
 
-
 **Values**:
 
 - `SAMPLE_STEP` to set sample step reduction.
@@ -226,7 +211,6 @@ EffectSampleRateReducer plugin is used to reduce sample rate on audio buffer.
 ## EffectVolumeClipping
 
 EffectVolumeClipping plugin is used to clipping and volume on audio buffer.
-
 
 **Values**:
 
@@ -239,7 +223,6 @@ EffectVolumeClipping plugin is used to clipping and volume on audio buffer.
 ## EffectVolumeDrive
 
 EffectVolumeDrive plugin is used to apply gain and volume on audio buffer.
-
 
 **Values**:
 
@@ -254,7 +237,6 @@ Mixer audio plugin is used to mix tracks together.
 - `Mixer4` is a 4-track mixer.
 - `Mixer8` is a 8-track mixer.
 - `Mixer12` is a 12-track mixer.
-
 
 And input tracks start at 1, then 2, 3, ....
 
@@ -290,7 +272,6 @@ And input tracks start at 1, then 2, 3, ....
 
 RamTapeRecording plugin is used to record audio buffer for a given track.
 
-
 **Values**:
 
 - `TRACK` to set the track number.
@@ -319,6 +300,9 @@ RamTapeRecording plugin is used to record audio buffer for a given track.
 
 - `SELECTED_STEP` select the step to edit
 
+- `STATUS` set status: off, on, next. Default: off
+    Play/Stop will answer to global event. However, you may want to the sequencer to not listen to those events or to only start to play on the next sequence iteration.
+
 ## Sequencer
 
 Sequencer audio module can be used to sequence another audio plugin on 32 steps. Each step can be triggered by a condition:
@@ -345,7 +329,6 @@ Sequencer audio module can be used to sequence another audio plugin on 32 steps.
 - `98%` - 98% probability
 - `99%` - 99% probability
 
-
 **Values**:
 
 - `DETUNE` detuning all playing step notes by semitones
@@ -363,6 +346,9 @@ Sequencer audio module can be used to sequence another audio plugin on 32 steps.
 - `STEP_NOTE` set selected step note
 
 - `STEP_ENABLED` toggle selected step
+
+- `STATUS` set status: off, on, next. Default: off
+    Play/Stop will answer to global event. However, you may want to the sequencer to not listen to those events or to only start to play on the next sequence iteration.
 
 **Data ID**:
 
@@ -385,7 +371,6 @@ Sequencer audio module can be used to sequence another audio plugin on 32 steps.
 ## SerializeTrack
 
 SerializeTrack plugin is used to serialize track on disk. It will scan all the plugins on the given track and save them on disk.
-
 
 **Values:**
 
@@ -433,7 +418,6 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 
 Synth engine to generate bass sounds.
 
-
 **Values**:
 
 - `PITCH` set the pitch.
@@ -466,7 +450,6 @@ Synth engine to generate bass sounds.
 
 Synth engine to generate drum clap.
 
-
 **Values**:
 
 - DURATION sets the total duration of the clap envelope.
@@ -482,7 +465,6 @@ Synth engine to generate drum clap.
 ## SynthDrum23
 
 Synth engine to generate drum sounds using wavetables.
-
 
 **Values**:
 
@@ -540,7 +522,6 @@ Synth engine to generate drum sounds using wavetables.
 
 SynthDrumSample is a very basic plugin to play one shot sample.
 
-
 **Values**:
 
 - `START` set the start position of the sample
@@ -559,7 +540,6 @@ Fm synth engine using 4 operators.
 
 Work in progress
 
-
 **Values**:
 
 - `ALGO` set the FM algorithm.
@@ -574,7 +554,6 @@ Fm synth engine using 4 operators.
 
 Work in progress
 
-
 **Data ID**:
 
 - `ALGO` return current algorithm
@@ -582,7 +561,6 @@ Work in progress
 ## SynthFmDrum
 
 Synth engine to make FM drum.
-
 
 **Values**:
 
@@ -605,7 +583,6 @@ Synth engine to make FM drum.
 ## SynthHiHat
 
 Synth engine to generate HiHat sounds.
-
 
 **Values**:
 
@@ -635,7 +612,6 @@ Synth engine to generate HiHat sounds.
 
 Synth engine to generate drum sounds using wavetables.
 
-
 **Values**:
 
 - `BROWSER` Select wavetable.
@@ -655,7 +631,6 @@ Synth engine to generate drum sounds using wavetables.
 ## SynthMonoSample
 
 SynthMonoSample is a very basic plugin to play sample.
-
 
 **Values**:
 
@@ -707,7 +682,6 @@ Finally, you need to compile SynthPd:
 make -C plugins/audio SynthPd
 ```
 
-
 **Config**:
 
 - `OPEN_PD: filename` open puredata patch.
@@ -719,7 +693,6 @@ make -C plugins/audio SynthPd
 ## SynthPerc
 
 Synth engine to generate percussion.
-
 
 **Values**:
 
@@ -763,7 +736,6 @@ Synth engine to generate percussion.
 
 SynthSample is a multi voice sample player with a bunch of tweaking to transform a simple sample to something completely different...
 
-
 **Values**:
 
 - `START` set the start position of the sample
@@ -796,7 +768,6 @@ SynthSample is a multi voice sample player with a bunch of tweaking to transform
 
 Synth engine to generate snare sounds.
 
-
 **Values**:
 
 - `DURATION` set the duration of the envelop.
@@ -816,7 +787,6 @@ Synth engine to generate snare sounds.
 ## TapeRecording
 
 TapeRecording plugin is used to record audio buffer for a given track.
-
 
 **Values**:
 
@@ -847,7 +817,6 @@ A good example is the sequencer.
 
 > [!NOTE]
 > - `TODO` select between internal vs midi clock
-
 
 **Values**:
 
