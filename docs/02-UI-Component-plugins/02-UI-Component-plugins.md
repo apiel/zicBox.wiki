@@ -461,6 +461,7 @@ Text component is used to display text.
   color="#ffffff"
 />
 ```
+                
 
 ## Value
 
