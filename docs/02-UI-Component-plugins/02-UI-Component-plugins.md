@@ -486,31 +486,65 @@ Text component is used to display text.
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/value.png" />
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/value2.png" />
 
-Value component is used to display an audio plugin value.
-**Config**:
-- `VALUE: pluginName keyName` is used to set the value to control
-- `ENCODER_ID: 0` is used to set the encoder id that will interract with this component
-- `FLOAT_PRECISION: 2` set how many digits after the decimal point (by default none)
-- `USE_STRING_VALUE: true` use the string value instead of the floating point one (default: false)
-- `BAR_HEIGHT: 2` set the bar height (default: 2)
-- `BAR_BG_HEIGHT: 1` set the bar background height (default: 1)
-- `VERTICAL_ALIGN_CENTER: true` set the text vertical alignment to center (default: false)
-- `SHOW_VALUE: true` shows the value (default: true)
-- `SHOW_UNIT: true` shows the unit (default: true)
-- `SHOW_LABEL: true` shows the label (default: true)
-- `SHOW_LABEL_OVER_VALUE: 4` shows the label over the value, 4 px from the top of the component (default: -1) `
-- `LABEL_OVER_VALUE_X: 0` set the distance from the left of the component where the label will be placed. If -1 it is centered (default: -1)
-- `LABEL: label` is the label of the component.
-- `VALUE_FONT_SIZE: size` is the font size of the component.
-- `LABEL_FONT_SIZE: size` is the font size of the component.
-- `UNIT_FONT_SIZE: size` is the font size of the component.
-- `FONT: font` is the font of the component.
-- `VALUE_FONT_HEIGHT: 16` is the font height of the value.
-- `BACKGROUND_COLOR: color` is the background color of the component.
-- `VALUE_COLOR: color` is the color of the value.
-- `BAR_COLOR: color` is the color of the bar.
-- `UNIT_COLOR: color` is the color of the unit.
-- `LABEL_COLOR: color` is the color of the label.
+Value component is used to display an audio plugin parameter value.
+
+```tsx
+<KnobValue
+  // The audio plugin to get control on.
+  audioPlugin="audio_plugin_name"
+  // The audio plugin key parameter to get control on.
+  param="parameter_name"
+  // The encoder id that will interract with this component.
+  encoderId={0}
+  // Override the label of the parameter.
+  label="custom_label"
+  // Set how many digits after the decimal point (by default none.
+  floatPrecision={2}
+  // Hide the value of the parameter.
+  hideValue
+  // Hide the unit of the parameter.
+  hideUnit
+  // Use the string value instead of the floating point one (default: false).
+  useStringValue
+  // Set the bar height (default: 2).
+  barHeight={2}
+  // Set the bar background height (default: 1).
+  barBgHeight={1}
+  // Set the text vertical alignment to center (default: false).
+  verticalAlignCenter
+  // Hide the label (default: false).
+  hideLabel
+  // Hide the unit (default: false).
+  hideUnit
+  // Hide the value (default: false).
+  hideValue
+  // Shows the label over the value, 4 px from the top of the component (default: -1) `
+  showLabelOverValue={4}
+  // Set the distance from the left of the component where the label will be placed. If -1 it is centered (default: -1)
+  labelOverValueX={0}
+  // Set the font size of the value (default: 8).
+  valueSize={8}
+  // Set the font size of the label (default: 6).
+  labelSize={6}
+  // Set the font size of the unit (default: 6).
+  unitSize={6}
+  // The font of the text. Default is null.
+  font="Sinclair_S"
+  // The font height of the text. Default is 0.
+  valueHeight=16
+  // Set the background color of the component.
+  bgColor="#000000"
+  // Set the color of the label.
+  valueColor="#FF0000"
+  // Set the color of the bar.
+  barColor="#FF0000"
+  // Set the color of the unit.
+  unitColor="#00FF00"
+  // Set the color of the label.
+  labelColor="#00FF00"
+/>
+```
+                
 
 ## Workspaces
 
