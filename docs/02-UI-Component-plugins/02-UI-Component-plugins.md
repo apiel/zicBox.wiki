@@ -174,6 +174,11 @@ Keyboard components to display keyboard.
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/KnobValue.png" />
 
 KnobValue is used to display current audio plugin value for a given parameter.
+
+```tsx
+<Text
+/>
+```
 - `VALUE: pluginName keyName` is used to set the value to control
 - `ENCODER_ID: 0` is used to set the encoder id that will interract with this component
 - `TYPE: TWO_SIDED` is used to set the encoder type
@@ -225,15 +230,10 @@ Show a representation of a macro envelop (envelop with relative time and modulat
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/rect.png" />
 
 Rect components to draw a rectangle.
-
-```tsx
-<Text
   // The color of the rectangle.
   color="#000000"
   // If true, the rectangle will be filled. Default is true.
   filled={false}
-/>
-```
 
 ## Sample
 
