@@ -441,19 +441,19 @@ Text component is used to display text.
   // The text to display.
   text="Hello World"
   // If true, the text will be centered. Default is false.
-  centered=true
-  // or simply
   centered
+  // The font size of the text. Default is 8.
+  fontSize=8
+  // The font of the text. Default is null.
+  font="Sinclair_S"
+  // The font height of the text. Default is 0.
+  fontHeight=0
+  // The background color of the text.
+  bgColor="#000000"
+  // The color of the text
+  color="#ffffff"
 />
 ```
-**Config**:
-- `TEXT: text` is the text of the component.
-- `CENTERED: true/false` is if the text should be centered (default: false).
-- `FONT_SIZE: size` is the font size of the component.
-- `FONT: font` is the font of the component.
-- `FONT_HEIGHT: height` is the font height of the component.
-- `BACKGROUND_COLOR: color` is the background color of the component.
-- `COLOR: color` is the color of the component.
 
 ## TextGrid
 
