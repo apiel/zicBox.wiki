@@ -225,7 +225,7 @@ Show a representation of a macro envelop (envelop with relative time and modulat
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/rect.png" />
 
 Rect components to draw a rectangle.
-**Config**:
+
 ```tsx
 <Text
   // The color of the rectangle.
@@ -436,7 +436,7 @@ Tape components to draw a rectangle.
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/text.png" />
 
 Text component is used to display text.
-**Config**:
+
 ```tsx
 <Text
   // The text to display.
