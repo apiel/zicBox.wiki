@@ -191,21 +191,28 @@ KnobValue is used to display current audio plugin value for a given parameter.
   // Override the label of the parameter.
   label="custom_label"
   // Set the color of the knob.
-  color="#FF0000"
+  color="#3791a1"
+  // Set the background color of the component.
+  bgColor="#000000"
+  // Set the color of the text.
+  textColor="#ffffff"
+  // Set how many digits after the decimal point (by default none.
+  floatPrecision={2}
+  // Hide the value of the parameter.
+  hideValue
+  // Hide the unit of the parameter.
+  hideUnit
+  // Set the font size of the unit.
+  unitSize={8}
+  // Set the font size of the value.
+  valueSize={8}
+  // Set the font size of the title.
+  titleSize={8}
+  // Instead to show the value of the parameter in knob, show it under the knob. Can be useful for long string value.
+  valueReplaceTitle
 />
 ```
                 
-- `COLOR: #3791a1` set the ring color
-- `BACKGROUND_COLOR: #000000` set the background color
-- `TEXT_COLOR: #ffffff` set the text color
-- `FLOAT_PRECISION: 2` set how many digits after the decimal point (by default none)
-- `USE_SECOND_COLOR: value` set the percentage value when `BAR2_COLOR` should be used instead of `BAR_COLOR`, e.g. 0.5 will switch at 50%
-- `SHOW_VALUE: true` show value (default true)
-- `SHOW_UNIT: true` show unit (default true)
-- `FONT_UNIT_SIZE: 12` set the unit font size
-- `FONT_VALUE_SIZE: 12` set the value font size
-- `FONT_TITLE_SIZE: 12` set the title font size
-- `STRING_VALUE_REPLACE_TITLE: true` instead to show string value in knob, show under the knob. Can be useful for long string value.
 
 ## List
 
