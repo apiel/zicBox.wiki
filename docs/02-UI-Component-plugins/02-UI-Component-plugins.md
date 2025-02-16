@@ -173,13 +173,26 @@ By default it will update the group number. If a plugin parameter is set, it wil
 ## Keyboard
 
 Keyboard components to display keyboard.
-**Config**:
-- `REDIRECT_VIEW: viewName` is the view to return when the edit is finished.
-- `DONE_DATA: plugin data_id` is the data id to return when the edit is done.
-- `BACKGROUND_COLOR: color` is the color of the background.
-- `TEXT_COLOR: color` is the color of the text.
-- `SELECTION_COLOR: color` is the color of the selection.
-- `ITEM_BACKGROUND: color` is the color of the item background.
+
+```tsx
+<Keyboard
+  // The view to redirect once edit is finished.
+  redirectView="view_name"
+  // The audio plugin to send the input value.
+  audioPlugin="audio_plugin_name"
+  // The data id of the audio plugin where the input value will be sent.
+  dataId="data_id"
+  // Set the background color of the component.
+  bgColor="#000000"
+  // Set the color of the text.
+  textColor="#ffffff"
+  // Set the color of the selection.
+  selectionColor="#ffffff"
+  // Set the color of the item background.
+  itemBackground="#ffffff"
+/>
+```
+                
 
 ## KnobValue
 
