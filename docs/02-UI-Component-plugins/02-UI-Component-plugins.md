@@ -233,7 +233,7 @@ List components to display list of items.
 ```tsx
 <List
   // The list of items to add in the list.
-  items=["item1", "item2", "item3"]
+  items={["item1", "item2", "item3"]}
   // The audio plugin to get control on.
   audioPlugin="audio_plugin_name"
   // Set the background color of the component.
