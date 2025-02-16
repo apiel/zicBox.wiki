@@ -130,21 +130,37 @@ Show FM algorithm and change them. The filled square are the carrier where audio
 ## GraphEncoderComponent
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/graphEncoder.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/graphEncoder2.png" />
 
 Show a representation of data points and provide a way to control them.
-**Config**:
-- `PLUGIN: plugin_name` set plugin target
-- `OUTLINE: true/false` is if the envelop should be outlined (default: true).
-- `FILLED: true/false` is if the envelop should be filled (default: true).
-- `BACKGROUND_COLOR: color` is the background color of the component.
-- `FILL_COLOR: color` is the color of the envelop.
-- `OUTLINE_COLOR: color` is the color of the envelop outline.
-- `TEXT_COLOR1: color` is the color of the value.
-- `TEXT_COLOR2: color` is the color of the unit.
-- `INACTIVE_COLOR_RATIO: 0.0 - 1.0` is the ratio of darkness for the inactive color (default: 0.5).
-- `DATA_ID: data_id` is the data id to get the shape/graph to draw.
-- `ENCODER: encoder_id value [string]` is the id of the encoder to update given value, e.g. `ENCODER: 0 LEVEL`. Set `string` to force using string rendering.
-- `IS_ARRAY: true/false` is if the data is an array.
+
+```tsx
+<GraphEncoder
+  // If true, the rectangle will be outlined. Default is true.
+  outline={false}
+  // Set the color of the graph.
+  fillColor="#000000"
+  // If true, the rectangle will be filled. Default is true.
+  filled={false}
+  // Set the color of the graph outline.
+  outlineColor="#000000"
+  // Set the color of the text.
+  textColor1="#000000"
+  // Set the color of the unit.
+  textColor2="#000000"
+  // Set the color of the background.
+  bgColor="#000000"
+  // The audio plugin to get control on.
+  plugin="audio_plugin_name"
+  // The data id of the audio plugin where the input value will be sent.
+  dataId="data_id"
+  // The encoders that will interract with this component. Set `string` to force using string rendering.
+  encoders={[{encoder_id: 0, value: "LEVEL", string: false}]}
+  // If true, the data is an array. Default is false.
+  isArrayData={false}
+/>
+```
+                
 
 ## HiddenValue
 
