@@ -388,6 +388,8 @@ Sequencer components to draw the sequencer interface.
 
 ```tsx
 <Sequencer
+  // The number of piano notes to display on the screen.
+  numNotes=24
   // The background color of the text.
   bgColor="#000000"
   // The color of the black keys.
