@@ -44,11 +44,6 @@ List of icon used in plugin component:
 - `&icon::trash`
 - `&empty`
 
-## KeypadLayout
-
-Some components might want to use a keypad layout.
-- `KEYMAP: controllerName key action [param] [color]` Map an action to a controller key. Use `Keyboard` as `controllerName` to use computer keyboard. Use 'A' to 'Z' and '0' to '9' to use computer keyboard. Other key should use scancode number without quotes.
-
 
 Pixel Components
 
