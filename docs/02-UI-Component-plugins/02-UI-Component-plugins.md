@@ -150,12 +150,14 @@ Show a representation of data points and provide a way to control them.
   textColor2="#000000"
   // Set the color of the background.
   bgColor="#000000"
+  // If true, the title will be rendered on top of the graph. Default is true.
+  renderValuesOnTop={false}
   // The audio plugin to get control on.
   plugin="audio_plugin_name"
   // The data id of the audio plugin where the input value will be sent.
   dataId="data_id"
   // The encoders that will interract with this component. Set `string` to force using string rendering.
-  encoders={[{encoder_id: 0, value: "LEVEL", string: false}]}
+  encoders={[{encoderId: 0, value: "LEVEL", string: false}]}
   // If true, the data is an array. Default is false.
   isArrayData={false}
 />
