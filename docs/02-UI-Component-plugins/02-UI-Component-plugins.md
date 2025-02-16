@@ -390,6 +390,22 @@ Sequencer components to draw the sequencer interface.
 <Sequencer
   // The background color of the text.
   bgColor="#000000"
+  // The color of the black keys.
+  blackKeyColor="#000000"
+  // The color of the white keys.
+  whiteKeyColor="#000000"
+  // The color of the row separators.
+  rowSeparatorColor="#000000"
+  // The color of the beats.
+  beatColor="#000000"
+  // The color of the bars.
+  barColor="#000000"
+  // The color of the column separators.
+  colSeparatorColor="#000000"
+  // The color of the C notes.
+  noteColor="#000000"
+  // The color of the other notes.
+  note2Color="#000000"
 />
 ```
                 
