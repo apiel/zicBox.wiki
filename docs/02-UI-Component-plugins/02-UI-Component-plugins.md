@@ -229,14 +229,24 @@ KnobValue is used to display current value of a parameter for a given audio plug
 ## List
 
 List components to display list of items.
-**Config**:
-- `REDIRECT_VIEW: viewName` is the view to return when the edit is finished.
-- `ADD_ITEM: text` is the item to add to the list.
-- `PLUGIN: plugin` is the plugin to use to make action on the list.
-- `BACKGROUND_COLOR: color` is the color of the background.
-- `TEXT_COLOR: color` is the color of the text.
-- `SELECTION_COLOR: color` is the color of the selection.
-- `ITEM_BACKGROUND: color` is the color of the item background.
+
+```tsx
+<List
+  // The list of items to add in the list.
+  items=["item1", "item2", "item3"]
+  // The audio plugin to get control on.
+  audioPlugin="audio_plugin_name"
+  // Set the background color of the component.
+  bgColor="#000000"
+  // Set the color of the text.
+  textColor="#ffffff"
+  // Set the color of the selection.
+  selectionColor="#ffffff"
+  // Set the color of the item background.
+  itemBackground="#ffffff"
+/>
+```
+                
 
 ## Macro envelop
 
