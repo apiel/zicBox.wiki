@@ -385,8 +385,14 @@ SampleEditor components to edit sample...
 ## Sequencer
 
 Sequencer components to draw the sequencer interface.
-**Config**:
-- `BACKGROUND_COLOR: color` is the color of the component.
+
+```tsx
+<Sequencer
+  // The background color of the text.
+  bgColor="#000000"
+/>
+```
+                
 
 ## Spectrogram
 
