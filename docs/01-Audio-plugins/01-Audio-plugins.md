@@ -247,6 +247,7 @@ Sequencer audio module can be used to sequence another audio plugin on 32 steps.
 - `CLOCK_COUNTER` return clock counter
 - `GET_STEP` get step by index
 - `SELECTED_STEP_PTR` return selected step pointer
+- `STEP_COUNT` return step count
 - `STEP_TOGGLE` toggle selected step
 
 ## SerializeTrack

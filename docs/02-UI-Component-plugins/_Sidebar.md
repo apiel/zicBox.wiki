@@ -20,7 +20,6 @@
  - [Sample](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#sample)
  - [SampleEditor](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#sampleeditor)
  - [SeqProgressBarComponent](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#seqprogressbarcomponent)
- - [SeqSynthBar](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#seqsynthbar)
  - [Sequencer](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#sequencer)
  - [Spectrogram](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#spectrogram)
  - [StepEditDrum](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#stepeditdrum)

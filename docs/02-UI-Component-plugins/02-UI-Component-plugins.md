@@ -364,24 +364,6 @@ SampleEditor components to edit sample...
 - `SELECTION_COLOR: color` is the selection color.
 - `SHOW_STEPS: true` show sequencer step value (default: false).
 
-## SeqSynthBar
-
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/seqSynthBar.png" />
-**Config**:
-- `SEQ_PLUGIN: plugin_name [get_steps_data_id]` set plugin target for sequencer
-- `NAME_PLUGIN: plugin_name value_key` set the plugin target to be used for the name.
-- `NAME: name` set the name of the component.
-- `VOLUME_PLUGIN: plugin_name value_key` is used for the volume bar (but can be any else).
-- `SELECT_MENU_CONTEXT: context_id` is the context id for the selected synth menu (default is 11).
-- `SELECT_ITEM_CONTEXT: context_id` is the context id for the selected item (default is 10).
-- `ITEMS: name name name name name` is the name of the items.
-- `BACKGROUND_COLOR: color` is the background color of the component.
-- `TEXT_COLOR: color` is the color of the text.
-- `FOREGROUND_COLOR: color` is the foreground color.
-- `ACTIVE_STEP_COLOR: color` is the color of the active step.
-- `NAME_COLOR: color` is the color of the name.
-- `SELECTION_COLOR: color` is the selection color.
-
 ## Sequencer
 
 Sequencer components to draw the sequencer interface.
