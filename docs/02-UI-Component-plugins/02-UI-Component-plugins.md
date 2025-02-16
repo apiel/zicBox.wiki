@@ -55,18 +55,34 @@ ZicBox load UI plugin, called component, and organize them by views. Those compo
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/adsr.png" />
 
 Show a representation of the ADSR envdelop.
-**Config**:
-- `PLUGIN: plugin_name` set plugin target
-- `OUTLINE: true/false` is if the envelop should be outlined (default: true).
-- `FILLED: true/false` is if the envelop should be filled (default: true).
-- `BACKGROUND_COLOR: color` is the background color of the component.
-- `FILL_COLOR: color` is the color of the envelop.
-- `OUTLINE_COLOR: color` is the color of the envelop outline.
-- `TEXT_COLOR1: color` is the color of the value.
-- `TEXT_COLOR2: color` is the color of the unit.
-- `INACTIVE_COLOR_RATIO: 0.0 - 1.0` is the ratio of darkness for the inactive color (default: 0.5).
-- `ENCODERS: A_encoder_id D_encoder_id S_encoder_id R_encoder_id` is the id of the encoder to update given value.
-- `VALUES: A_value D_value S_value R_value` are the values id for the encoders and data point.
+
+```tsx
+<Adsr
+  // If true, the rectangle will be outlined. Default is true.
+  outline={false}
+  // Set the color of the graph.
+  fillColor="#000000"
+  // If true, the rectangle will be filled. Default is true.
+  filled={false}
+  // Set the color of the graph outline.
+  outlineColor="#000000"
+  // Set the color of the text.
+  textColor1="#000000"
+  // Set the color of the unit.
+  textColor2="#000000"
+  // Set the color of the background.
+  bgColor="#000000"
+  // If true, the title will be rendered on top of the graph. Default is true.
+  renderValuesOnTop={false}
+  // The audio plugin to get control on.
+  plugin="audio_plugin_name"
+  // The encoders that will interract with the ADSR envelop.
+  encoders={[0, 1, 2, 3]}
+  // The values that will interract with the ADSR envelop.
+  values={["ATTACK", "DECAY", "SUSTAIN", "RELEASE"]}
+/>
+```
+                
 
 ## Clips
 
