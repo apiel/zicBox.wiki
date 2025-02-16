@@ -298,22 +298,6 @@ SampleEditor components to edit sample...
 - `BPM_VALUE: plugin key` to get the bpm value.
 - `TAPE_PLUGIN: plugin [playStopDataId] [syncDataId]` to set the play/stop data id of the tape plugin.
 
-## SeqBar
-
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/seqBar.png" />
-**Config**:
-- `SEQ_PLUGIN: plugin_name [get_steps_data_id]` set plugin target for sequencer
-- `NAME_PLUGIN: plugin_name value_key` set the plugin target to be used for the name.
-- `NAME: name` set the name of the component.
-- `VOLUME_PLUGIN: plugin_name value_key` is used for the volume bar (but can be any else).
-- `SELECT_ITEM_CONTEXT: context_id` is the context id for the selected item (default is 10).
-- `BACKGROUND_COLOR: color` is the background color of the component.
-- `TEXT_COLOR: color` is the color of the text.
-- `FOREGROUND_COLOR: color` is the foreground color.
-- `ACTIVE_STEP_COLOR: color` is the color of the active step.
-- `NAME_COLOR: color` is the color of the name.
-- `SELECTION_COLOR: color` is the selection color.
-
 ## SeqProgressBarComponent
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/seqProgressBar.png" />
@@ -364,45 +348,6 @@ Spectrogram components to display audio spectrogram.
 - `MIRROR: false` mirror the waveform horizontally (default: true).
 - `RAW_BUFFER: true` display the raw buffer (default: false).
 
-## StepEdit2
-
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEdit2.png" />
-
-StepEdit component is used to edit a step value.
-**Config**:
-- `DATA: plugin_name get_step_data_id step_index [sequence_data_id] [counter_data_id]` set plugin target
-- `ENCODERS: encoder_id1 encoder_id2 encoder_id3` is the id of the encoder to update step value. This component use 3 encoders. In standard view, it will change note, velocity and length. In shift view, it will change note, condition and motion.
-- `SHIFT_CONTEXT_INDEX: index` is the index of the context (default: 100).
-- `BACKGROUND_COLOR: color` is the background color of the component.
-- `PLAYING_COLOR: color` is the color of actual playing step.
-- `NOTE_COLOR: color` is the color of the note.
-- `NOTE2_COLOR: color` is the color of the note.
-- `TEXT_COLOR: color` is the color of the text.
-- `BAR_COLOR: color` is the color of the velocity bar.
-- `TEXT_MOTION1_COLOR: color` is the first color of the motion text.
-- `TEXT_MOTION2_COLOR: color` is the second color of the motion text.
-- `SELECTED_COLOR: color` is the color of the selected step.
-
-## StepEdit
-
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEdit.png" />
-
-StepEdit component is used to edit a step value.
-**Config**:
-- `GROUP_RANGE: index1 index2` is the index of the first and last group for selection.
-- `DATA: plugin_name data_id step_index` set plugin target
-- `COUNTER_DATA_ID: data_id` is the data id to show active step.
-- `SEQUENCE_DATA_ID: data_id` is the data id to show if the sequence is playing.
-- `ENCODERS: encoder_id1 encoder_id2 encoder_id3` is the id of the encoder to update step value. This component use 3 encoders. In standard view, it will change note, velocity and length. In shift view, it will change note, condition and motion.
-- `SHIFT_MODE: 255` set the index of the context variable bank to use to switch between velocity/length and condition/motion. There is 255 context variable banks share within the whole app.
-- `GLOBAL_SHIFT: 0` set the index of the context variable bank to detect gloabl shift value.
-- `BACKGROUND_COLOR: color` is the background color of the component.
-- `TEXT_COLOR: color` is the color of the text.
-- `BAR_COLOR: color` is the color of the velocity bar.
-- `BAR_BACKGROUND_COLOR: color` is the color of the velocity bar background.
-- `TEXT_MOTION1_COLOR: color` is the first color of the motion text.
-- `TEXT_MOTION2_COLOR: color` is the second color of the motion text.
-
 ## StepEditDrum
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEditDrum.png" />
@@ -419,22 +364,6 @@ StepEditDrum component is used to edit a step value for drums.
 - `BAR_COLOR: color` is the color of the velocity bar.
 - `TEXT_MOTION1_COLOR: color` is the first color of the motion text.
 - `TEXT_MOTION2_COLOR: color` is the second color of the motion text.
-- `SELECTED_COLOR: color` is the color of the selected step.
-
-## StepEditMono
-
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEditSmall.png" />
-
-StepEditMono component is used to edit a step value using only one knob.
-**Config**:
-- `DATA: plugin_name get_step_data_id step_index [sequence_data_id] [counter_data_id]` set plugin target
-- `ENCODER: encoder_id` is the id of the encoder to update step value.
-- `BACKGROUND_COLOR: color` is the background color of the component.
-- `PLAYING_COLOR: color` is the color of actual playing step.
-- `SHOW_PLAYING_STEP: true` is to enable the task to show actual playing step.
-- `ON_COLOR: color` is the color of the note.
-- `OFF_COLOR: color` is the color of the text.
-- `CONDITION_COLOR: color` is the color of the text.
 - `SELECTED_COLOR: color` is the color of the selected step.
 
 ## StepEditSample
