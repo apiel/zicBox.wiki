@@ -50,7 +50,7 @@ Pixel Components
 ZicBox load UI plugin, called component, and organize them by views. Those components have access to each others and to the audio plugins.
 
 
-## GraphComponent
+## AdsrComponent
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/adsr.png" />
 

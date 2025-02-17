@@ -6,7 +6,7 @@
  - [ScrollGroup](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#scrollgroup)
  - [Visibility](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#visibility)
  - [Icons](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#icons)
- - [GraphComponent](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#graphcomponent)
+ - [AdsrComponent](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#adsrcomponent)
  - [Clips](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#clips)
  - [Drum envelop](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#drum-envelop)
  - [FmAlgo](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#fmalgo)
