@@ -384,6 +384,10 @@ Sequencer components to draw the sequencer interface.
 
 ```tsx
 <Sequencer
+  // The audio plugin sequencer.
+  audioPlugin="audio_plugin_name"
+  // The data id to get steps from audio plugin sequencer.
+  stepsDataId="STEPS"
   // The number of piano notes to display on the screen.
   numNotes=24
   // The background color of the text.
@@ -404,6 +408,8 @@ Sequencer components to draw the sequencer interface.
   noteColor="#000000"
   // The color of the other notes.
   note2Color="#000000"
+  // The color of the steps.
+  stepColor="#000000"
 />
 ```
                 
