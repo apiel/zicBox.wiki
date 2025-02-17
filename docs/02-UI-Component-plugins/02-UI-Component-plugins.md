@@ -136,12 +136,26 @@ Show a representation of a drum envelop (envelop with relative time and modulati
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/fm/algo12.png" />
 
 Show FM algorithm and change them. The filled square are the carrier where audio is outputted and the not filled square are the operators modulating the frequency.
-- `BACKGROUND_COLOR: #333333` set the background color.
-- `VALUE: pluginName keyName` is used to set the value to control.
-- `ENCODER_ID: 0` is used to set the encoder id that will interract with this component.
-- `DATA_ID: 0` is used to set the data id that will return the current algorithm layout.
-- `TEXT_COLOR: #FFFFFF` set the text color.
-- `BORDER_COLOR: #888888` set the border color.
+
+```tsx
+<FmAlgo
+  // The background color of the text.
+  bgColor="#000000"
+  // The color of the text
+  textColor="#ffffff"
+  // The color of the border
+  borderColor="#ffffff"
+  // The encoder id that will interract with this component.
+        /*md   encoderId={0}
+  // The audio plugin to get control on.
+  audioPlugin="audio_plugin_name"
+  // The audio plugin key parameter to get control on.
+  param="parameter_name"
+  // The data id that will return the current algorithm layout.
+        /*md   dataId="ALGO"
+/>
+```
+                
 
 ## GraphEncoderComponent
 
