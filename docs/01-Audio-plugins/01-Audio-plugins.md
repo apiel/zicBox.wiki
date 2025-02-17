@@ -230,23 +230,14 @@ Sequencer audio module can be used to sequence another audio plugin on 32 steps.
 - `99%` - 99% probability
 **Values**:
 - `DETUNE` detuning all playing step notes by semitones
-- `SELECTED_STEP` select the step to edit
-- `STEP_VELOCITY` set selected step velocity
-- `STEP_LENGTH` set selected step length
-- `STEP_CONDITION` set selected step condition
-- `STEP_MOTION` set selected step motion
-- `STEP_NOTE` set selected step note
-- `STEP_ENABLED` toggle selected step
 - `STATUS` set status: off, on, next. Default: off
     Play/Stop will answer to global event. However, you may want to the sequencer to not listen to those events or to only start to play on the next sequence iteration.
 **Data ID**:
 - `STEPS` return steps
 - `STEP_COUNTER` return current played step
 - `IS_PLAYING` return is playing
-- `STEP_CONDITION` return current step condition
 - `CLOCK_COUNTER` return clock counter
 - `GET_STEP` get step by index
-- `SELECTED_STEP_PTR` return selected step pointer
 - `STEP_COUNT` return step count
 - `STEP_TOGGLE` toggle selected step
 
