@@ -141,7 +141,7 @@ A small version of ZicBox using capacitive PCB keyboard with MPR121 ICs and smal
 
 ## Zic Pixel
 
-<img src='https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pixel3A.png?raw=true' width='250'>
+<img src='https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pixel3A.png?raw=true' width='500'>
 
 <table>
 <tr>
@@ -196,8 +196,8 @@ A small version of ZicBox using capacitive PCB keyboard with MPR121 ICs and smal
 
 <table>
 <tr>
-    <td><img src='https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pcb.png?raw=true' width='200'></td>
-    <td><img src='https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pcb2d.png?raw=true' width='200'></td>
+    <td><img src='https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pcb.png?raw=true' width='400'></td>
+    <td><img src='https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pcb2d.png?raw=true' width='400'></td>
 </tr>
 </table>
 
