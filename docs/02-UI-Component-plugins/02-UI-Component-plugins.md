@@ -133,9 +133,8 @@ Show a representation of a drum envelop (envelop with relative time and modulati
   // Set the color of the outline.
   outlineColor="#000000"
   // Set the color of the cursor.
-  cursorColor="#000000"
+  cursorColor="#ffffff"
   // Set the color of the text.
-  textColor="#000000"
   textColor="#ffffff"
   // Set the id of the encoder to change time parameter.
   encoderTime={0}
