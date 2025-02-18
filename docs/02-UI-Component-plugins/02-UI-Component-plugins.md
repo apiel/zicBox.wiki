@@ -233,8 +233,8 @@ By default it will update the group number. If a plugin parameter is set, it wil
   param="parameter_name"
   // The encoder id that will interract with this component.
   encoderId={0}
- // Invert the encoder direction
- inverted
+  // Invert the encoder direction
+  inverted={true}
 />
 ```
                 
@@ -271,13 +271,13 @@ KnobValue is used to display current value of a parameter for a given audio plug
 
 ```tsx
 <KnobValue
-  // The audio plugin to get control on.
+  // The audio plugin to get control on. */
   audioPlugin="audio_plugin_name"
-  // The audio plugin key parameter to get control on.
+  // The audio plugin key parameter to get control on. */
   param="parameter_name"
-  // The encoder id that will interract with this component.
+  // The encoder id that will interract with this component. */
   encoderId={0}
-  // The type of the encoder. By default the component will define the type own his own.
+  // The type of the encoder. By default the component will define the type own his own. */
   type="TWO_SIDED" // when there is a centered value like PAN and you want to show both side value: 20%|80%
   type="TWO_VALUES" // when there is 2 possible values, for example one side is drive and the other side is compressor.
   type="NUMBER" // when the value is of type string but we still want to enforce to see his numeric value
@@ -293,9 +293,9 @@ KnobValue is used to display current value of a parameter for a given audio plug
   // Set how many digits after the decimal point (by default none.
   floatPrecision={2}
   // Hide the value of the parameter.
-  hideValue
+  hideValue={true}
   // Hide the unit of the parameter.
-  hideUnit
+  hideUnit={true}
   // Set the font size of the unit.
   unitSize={8}
   // Set the font size of the value.
@@ -303,7 +303,7 @@ KnobValue is used to display current value of a parameter for a given audio plug
   // Set the font size of the title.
   titleSize={8}
   // Instead to show the value of the parameter in knob, show it under the knob. Can be useful for long string value.
-  valueReplaceTitle
+  valueReplaceTitle={true}
 />
 ```
                 
