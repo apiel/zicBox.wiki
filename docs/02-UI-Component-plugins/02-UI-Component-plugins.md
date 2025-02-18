@@ -167,12 +167,11 @@ Show FM algorithm and change them. The filled square are the carrier where audio
 <FmAlgo
   // The background color of the text.
   bgColor="#000000"
-  // The color of the text
+  // The color of the text.
   textColor="#ffffff"
-  // The color of the border
+  // The color of the border.
   borderColor="#ffffff"
-  // The encoder id that will interract with this component.
-  encoderId={0}
+  // The encoder id that will interract with this component. */
   // The audio plugin to get control on.
   audioPlugin="audio_plugin_name"
   // The audio plugin key parameter to get control on.
