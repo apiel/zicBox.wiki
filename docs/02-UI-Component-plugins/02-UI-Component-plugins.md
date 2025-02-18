@@ -540,8 +540,18 @@ Value component is used to display an audio plugin parameter value.
 ## Workspaces
 
 Workspaces components show the list of available workspaces.
-**Config**:
-- `PLUGIN: plugin` is the plugin to use to make action on the list.
-- `WORKSPACE_FOLDER: workspaceFolder` to set workspace folder. By default it is `workspaces`.
-- `BADGE_COLOR: badgeColor` to set badge color. By default it is `#23a123`.
-- `ERROR_COLOR: errorColor` to set error color. By default it is `#ad6363`.
+
+```tsx
+<Workspaces
+  // The audio plugin to load serialized data.
+  audioPlugin="audio_plugin_name"
+  currentWorkspaceDataId="CURRENT_WORKSPACE"
+  refreshStateDataId="CREATE_WORKSPACE"
+  workspaceFolder="workspaces"
+  // The background color of the text.
+  bgColor="#000000"
+  badgeColor="#23a123"
+  errorColor="#ab6363"
+/>
+```
+                
