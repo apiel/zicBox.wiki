@@ -1,7 +1,5 @@
 [Home: Getting started](https://github.com/apiel/zicBox/wiki)
 
-[--------###-PLUGIN_COMPONENT](https://github.com/apiel/zicBox/wiki/--------###-PLUGIN_COMPONENT)
-
 **01-Audio-plugins**
  - [AudioInputAlsa](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#audioinputalsa)
  - [AudioInputPulse](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#audioinputpulse)
@@ -33,9 +31,6 @@
  - [SynthFmDrum](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthfmdrum)
  - [SynthHiHat](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthhihat)
  - [SynthKick23](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthkick23)
- - [SynthKick23](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthkick23)
- - [SynthKick23](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthkick23)
- - [SynthKick23](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthkick23)
  - [SynthMonoSample](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthmonosample)
  - [SynthPd](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthpd)
  - [SynthPerc](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthperc)
@@ -53,7 +48,3 @@
 [90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
 
 [EncoderController](https://github.com/apiel/zicBox/wiki/EncoderController)
-
-[Global-and-generic-config](https://github.com/apiel/zicBox/wiki/Global-and-generic-config)
-
-[SET_COLOR](https://github.com/apiel/zicBox/wiki/SET_COLOR)

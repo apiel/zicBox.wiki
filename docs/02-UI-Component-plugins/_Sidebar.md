@@ -1,7 +1,5 @@
 [Home: Getting started](https://github.com/apiel/zicBox/wiki)
 
-[--------###-PLUGIN_COMPONENT](https://github.com/apiel/zicBox/wiki/--------###-PLUGIN_COMPONENT)
-
 [01-Audio-plugins](https://github.com/apiel/zicBox/wiki/01-Audio-plugins)
 
 **02-UI-Component-plugins**
@@ -33,7 +31,3 @@
 [90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
 
 [EncoderController](https://github.com/apiel/zicBox/wiki/EncoderController)
-
-[Global-and-generic-config](https://github.com/apiel/zicBox/wiki/Global-and-generic-config)
-
-[SET_COLOR](https://github.com/apiel/zicBox/wiki/SET_COLOR)
