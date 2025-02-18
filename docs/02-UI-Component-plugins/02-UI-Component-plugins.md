@@ -409,8 +409,7 @@ Sequencer components to draw the sequencer interface.
 
 ```tsx
 <Sequencer
-  // The audio plugin sequencer. */
-  audioPlugin="audio_plugin_name"
+  // The audio plugin sequencer.
   // The data id to get steps from audio plugin sequencer.
   stepsDataId="STEPS"
   // The number of piano notes to display on the screen.
@@ -448,17 +447,16 @@ StepEditSample component is used to edit a step value for samples.
 ```tsx
 <StepEditSample
   // The audio plugin to get control on.
-  audioPlugin="audio_plugin_name"
   // Index of the step.
   stepIndex={0}
   // The background color of the text.
   bgColor="#000000"
   // The color of the text
   textColor="#ffffff"
-The color of the actual playing step.
-playingColor="#ffffff"
-The color of the selected step.
-selectedColor="#ffffff"
+  // The color of the actual playing step.
+  playingColor="#ffffff"
+  // The color of the selected step.
+  selectedColor="#ffffff"
 />
 ```
                 
@@ -474,13 +472,13 @@ Text component is used to display text.
   // The text to display.
   text="Hello World"
   // If true, the text will be centered. Default is false.
-  centered
+  centered={true}
   // The font size of the text. Default is 8.
-  fontSize=8
+  fontSize={8}
   // The font of the text. Default is null.
   font="Sinclair_S"
   // The font height of the text. Default is 0.
-  fontHeight=0
+  fontHeight={0}
   // The background color of the text.
   bgColor="#000000"
   // The color of the text
@@ -509,19 +507,19 @@ Value component is used to display an audio plugin parameter value.
   // Set how many digits after the decimal point (by default none.
   floatPrecision={2}
   // Use the string value instead of the floating point one (default: false).
-  useStringValue
+  useStringValue={true}
   // Set the bar height (default: 2).
   barHeight={2}
   // Set the bar background height (default: 1).
   barBgHeight={1}
   // Set the text vertical alignment to center (default: false).
-  verticalAlignCenter
+  verticalAlignCenter={true}
   // Hide the label (default: false).
-  hideLabel
+  hideLabel={true}
   // Hide the unit (default: false).
-  hideUnit
+  hideUnit={true}
   // Hide the value (default: false).
-  hideValue
+  hideValue={true}
   // Shows the label over the value, 4 px from the top of the component (default: -1) `
   showLabelOverValue={4}
   // Set the distance from the left of the component where the label will be placed. If -1 it is centered (default: -1)
@@ -535,7 +533,7 @@ Value component is used to display an audio plugin parameter value.
   // The font of the text. Default is null.
   font="Sinclair_S"
   // The font height of the text. Default is 0.
-  valueHeight=16
+  valueHeight={16}
   // Set the background color of the component.
   bgColor="#000000"
   // Set the color of the label.
@@ -543,9 +541,9 @@ Value component is used to display an audio plugin parameter value.
   // Set the color of the bar.
   barColor="#FF0000"
   // Set the color of the unit.
-  unitColor="#00FF00"
+  unitColor="#FF0000"
   // Set the color of the label.
-  labelColor="#00FF00"
+  labelColor="#FF0000"
 />
 ```
                 
