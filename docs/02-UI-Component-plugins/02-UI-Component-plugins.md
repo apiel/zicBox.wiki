@@ -171,7 +171,8 @@ Show FM algorithm and change them. The filled square are the carrier where audio
   textColor="#ffffff"
   // The color of the border.
   borderColor="#ffffff"
-  // The encoder id that will interract with this component. */
+  // The encoder id that will interract with this component.
+  encoderId={0}
   // The audio plugin to get control on.
   audioPlugin="audio_plugin_name"
   // The audio plugin key parameter to get control on.
