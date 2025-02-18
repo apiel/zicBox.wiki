@@ -212,7 +212,7 @@ Show a representation of data points and provide a way to control them.
   plugin="audio_plugin_name"
   // The data id of the audio plugin where the input value will be sent.
   dataId="data_id"
-  // The encoders that will interract with this component. Set `string` to force using string rendering.
+  // The encoders that will interract with this component. Set `string` to force using string rendering. */
   encoders={[{encoderId: 0, value: "LEVEL", string: false}]}
   // If true, the data is an array. Default is false.
   isArrayData={false}
