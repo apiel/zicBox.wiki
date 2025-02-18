@@ -381,14 +381,27 @@ Rect components to draw a rectangle.
 ## SeqProgressBarComponent
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/seqProgressBar.png" />
-**Config**:
-- `SEQ_PLUGIN: plugin_name [track]` set plugin target for sequencer
-- `VOLUME_PLUGIN: plugin_name value_key` is used for the volume bar (but can be any else).
-- `BACKGROUND_COLOR: color` is the background color of the component.
-- `FOREGROUND_COLOR: color` is the foreground color.
-- `ACTIVE_COLOR: color` is the color of the active step.
-- `SELECTION_COLOR: color` is the selection color.
-- `SHOW_STEPS: true` show sequencer step value (default: false).
+
+```tsx
+<SeqProgressBar
+  // The audio plugin sequencer.
+  audioPlugin="audio_plugin_name"
+  volumePlugin={{ plugin: "Volume", param: "VOLUME" }}
+  // The background color of the text.
+  bgColor="#000000"
+  // The foreground color of the text.
+  fgColor="#ffffff"
+  // The color of the active step.
+  activeColor="#ffffff"
+  // The color of the inactive step.
+  inactiveStepColor="#ffffff"
+  // The color of the selection.
+  selectionColor="#ffffff"
+  // Show sequencer step value.
+  showSteps
+/>
+```
+                
 
 ## Sequencer
 
