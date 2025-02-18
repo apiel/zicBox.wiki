@@ -87,15 +87,28 @@ Show a representation of the ADSR envdelop.
 ## Clips
 
 Clips components to draw a rectangle.
-**Config**:
-- `GROUP_ALL: group` is the group to change clips for all tracks.
-- `BACKGROUND_COLOR: color` is the background color of the component.
-- `FOREGROUND_COLOR: color` is the foreground color of the component.
-- `TEXT_COLOR: color` is the text color of the component.
-- `COLOR: color` is the foreground color of the component.
-- `PLUGIN: plugin_name` set plugin target for serializer
-- `VISIBLE_COUNT: number` set the number of visible clips.
-- `SEQ_PLUGIN: plugin_name` set plugin target for sequencer.
+
+```tsx
+<Clips
+  // The group to change clips for all tracks.
+  groupAll=10
+  // The background color of the text.
+  bgColor="#000000"
+  // The foreground color of the text.
+  foregroundColor="#ffffff"
+  // The color of the text
+  textColor="#ffffff"
+  // The identifier color of the component...
+  color="#ffffff"
+  // The number of visible clips
+  visibleCount=10
+  // The sequencer audio plugin.
+  sequencerPlugin="audio_plugin_name"
+  // The audio plugin to get serialized data.
+  serializerPlugin="audio_plugin_name"
+/>
+```
+                
 
 ## Drum envelop
 
@@ -339,21 +352,6 @@ Rect components to draw a rectangle.
 ```
                 
 
-## Sample
-
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/pixel/Sample.png" />
-
-Sample is used to display an audio sample, sustain position, and start/end position.
-The little green dot are the current playing positions of the sample.
-- `BACKGROUND_COLOR: #000000` set background color
-- `OVERLAY_COLOR:#a2beb8` set overlay color
-- `OVERLAY_EDGE_COLOR:#a6b1ab` set overlay edge color
-- `LOOP_START_COLOR:#548ebe` set loop start point color
-- `LOOP_END_COLOR:#548ebe` set loop end point color
-- `LOOP_POINTS_COLOR:#548ebe` set loop end and start point color
-- `KEYS: BROWSER START END SUSTAIN LENGTH` set the key parameter to use from plugin
-- `PLUGIN: pluginName bufferDataId [sampleIndexDataId]` set the plugin to use from plugin
-
 ## SampleEditor
 
 SampleEditor components to edit sample...
@@ -463,18 +461,6 @@ StepEditSample component is used to edit a step value for samples.
 - `TEXT_MOTION1_COLOR: color` is the first color of the motion text.
 - `TEXT_MOTION2_COLOR: color` is the second color of the motion text.
 - `SELECTED_COLOR: color` is the color of the selected step.
-
-## Tape
-
-Tape components to draw a rectangle.
-**Config**:
-- `BACKGROUND_COLOR: background` is the color of the background of the component.
-- `TAPE_FOLDER` set samples folder path.
-- `FILENAME: filename` to set filename. By default it is `track`.
-- `BEAT_ENCODER: encoderId` to set the encoder id to define the beat where to start to display the waveform (default: 0).
-- `TRACK_ENCODER: encoderId` to set the encoder id to define the track number to record (default: 2).
-- `BPM_VALUE: plugin key` to get the bpm value.
-- `TAPE_PLUGIN: plugin [playStopDataId] [syncDataId]` to set the play/stop data id of the tape plugin.
 
 ## Text
 
