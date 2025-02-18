@@ -62,6 +62,7 @@ Show a representation of the ADSR envdelop.
   outline={false}
   // Set the color of the graph.
   fillColor="#000000"
+  fillColor="#ffffff"
   // If true, the rectangle will be filled. Default is true.
   filled={false}
   // Set the color of the graph outline.
