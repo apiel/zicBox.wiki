@@ -141,6 +141,7 @@ encoderTime={0}
 // Set the id of the encoder to change phase parameter.
 encoderPhase={0}
 // Set the id of the encoder to change modulation parameter.
+encoderModulation={0}
 />
 ```
                 
