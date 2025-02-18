@@ -91,7 +91,7 @@ Clips components to draw a rectangle.
 ```tsx
 <Clips
   // The group to change clips for all tracks.
-  groupAll=10
+  groupAll={10}
   // The background color of the text.
   bgColor="#000000"
   // The foreground color of the text.
@@ -101,7 +101,7 @@ Clips components to draw a rectangle.
   // The identifier color of the component...
   color="#ffffff"
   // The number of visible clips
-  visibleCount=10
+  visibleCount={10}
   // The sequencer audio plugin.
   sequencerPlugin="audio_plugin_name"
   // The audio plugin to get serialized data.
@@ -136,6 +136,7 @@ Show a representation of a drum envelop (envelop with relative time and modulati
   cursorColor="#000000"
   // Set the color of the text.
   textColor="#000000"
+  textColor="#ffffff"
   // Set the id of the encoder to change time parameter.
   encoderTime={0}
   // Set the id of the encoder to change phase parameter.
