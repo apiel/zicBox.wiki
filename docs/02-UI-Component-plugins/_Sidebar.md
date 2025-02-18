@@ -11,8 +11,6 @@
  - [AdsrComponent](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#adsrcomponent)
  - [Clips](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#clips)
  - [Drum envelop](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#drum-envelop)
- - [Drum envelop](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#drum-envelop)
- - [Drum envelop](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#drum-envelop)
  - [FmAlgo](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#fmalgo)
  - [GraphEncoderComponent](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#graphencodercomponent)
  - [HiddenValue](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#hiddenvalue)
