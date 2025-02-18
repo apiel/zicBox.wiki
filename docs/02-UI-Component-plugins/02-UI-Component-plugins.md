@@ -349,7 +349,7 @@ Show a representation of a macro envelop (envelop with relative time and modulat
   // Set if the envelop should be filled or not. (default: true)
   filled={false}
   // Set the color of the graph.
-  fillColor="#000000"
+  fillColor="#ffffff"
   // Set the color of the outline.
   outlineColor="#000000"
   // Set the color of the cursor.
@@ -386,7 +386,7 @@ Rect components to draw a rectangle.
 <SeqProgressBar
   // The audio plugin sequencer.
   audioPlugin="audio_plugin_name"
-  volumePlugin={{ plugin: "Volume", param: "VOLUME" }}
+  volumePlugin={{ "plugin": "Volume", "param": "VOLUME" }}
   // The background color of the text.
   bgColor="#000000"
   // The foreground color of the text.
@@ -398,7 +398,7 @@ Rect components to draw a rectangle.
   // The color of the selection.
   selectionColor="#ffffff"
   // Show sequencer step value.
-  showSteps
+  showSteps={true}
 />
 ```
                 
@@ -409,12 +409,12 @@ Sequencer components to draw the sequencer interface.
 
 ```tsx
 <Sequencer
-  // The audio plugin sequencer.
+  // The audio plugin sequencer. */
   audioPlugin="audio_plugin_name"
   // The data id to get steps from audio plugin sequencer.
   stepsDataId="STEPS"
   // The number of piano notes to display on the screen.
-  numNotes=24
+  numNotes={24}
   // The background color of the text.
   bgColor="#000000"
   // The color of the black keys.
