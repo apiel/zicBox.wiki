@@ -122,28 +122,28 @@ Show a representation of a drum envelop (envelop with relative time and modulati
   audioPlugin="audio_plugin_name"
   // Envelop data id to get/set data in the audio plugin.
   envelopDataId="ENV_AMP"
-Set if the envelop should be outlined or not. (default: true)
+// Set if the envelop should be outlined or not. (default: true)
 outline={false}
-Set if the envelop should be filled or not. (default: true)
+// Set if the envelop should be filled or not. (default: true)
 filled={false}
-Set if the title should be rendered on top or not. (default: true)
+// Set if the title should be rendered on top or not. (default: true)
 renderTitleOnTop={false}
-Set the color of the graph.
+// Set the color of the graph.
 fillColor="#000000"
-Set the color of the outline.
+// Set the color of the outline.
 outlineColor="#000000"
-Set the color of the cursor.
+// Set the color of the cursor.
 cursorColor="#000000"
-Set the color of the text.
+// Set the color of the text.
 textColor="#000000"
-Set the id of the encoder to change time parameter.
+// Set the id of the encoder to change time parameter.
 encoderTime={0}
-Set the id of the encoder to change phase parameter.
+// Set the id of the encoder to change phase parameter.
 encoderPhase={0}
 />
 ```
                 
-Set the id of the encoder to change modulation parameter.
+// Set the id of the encoder to change modulation parameter.
 ## Drum envelop
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/DrumEnvelop.png" />
@@ -156,23 +156,23 @@ Show a representation of a drum envelop (envelop with relative time and modulati
   audioPlugin="audio_plugin_name"
   // Envelop data id to get/set data in the audio plugin.
   envelopDataId="ENV_AMP"
-Set if the envelop should be outlined or not. (default: true)
+// Set if the envelop should be outlined or not. (default: true)
 outline={false}
-Set if the envelop should be filled or not. (default: true)
+// Set if the envelop should be filled or not. (default: true)
 filled={false}
-Set if the title should be rendered on top or not. (default: true)
+// Set if the title should be rendered on top or not. (default: true)
 renderTitleOnTop={false}
-Set the color of the graph.
+// Set the color of the graph.
 fillColor="#000000"
-Set the color of the outline.
+// Set the color of the outline.
 outlineColor="#000000"
-Set the color of the cursor.
+// Set the color of the cursor.
 cursorColor="#000000"
-Set the color of the text.
+// Set the color of the text.
 textColor="#000000"
-Set the id of the encoder to change time parameter.
+// Set the id of the encoder to change time parameter.
 encoderTime={0}
-Set the id of the encoder to change phase parameter.
+// Set the id of the encoder to change phase parameter.
 encoderPhase={0}
 />
 ```
@@ -190,23 +190,23 @@ Show a representation of a drum envelop (envelop with relative time and modulati
   audioPlugin="audio_plugin_name"
   // Envelop data id to get/set data in the audio plugin.
   envelopDataId="ENV_AMP"
-Set if the envelop should be outlined or not. (default: true)
+// Set if the envelop should be outlined or not. (default: true)
 outline={false}
-Set if the envelop should be filled or not. (default: true)
+// Set if the envelop should be filled or not. (default: true)
 filled={false}
-Set if the title should be rendered on top or not. (default: true)
+// Set if the title should be rendered on top or not. (default: true)
 renderTitleOnTop={false}
-Set the color of the graph.
+// Set the color of the graph.
 fillColor="#000000"
-Set the color of the outline.
+// Set the color of the outline.
 outlineColor="#000000"
-Set the color of the cursor.
+// Set the color of the cursor.
 cursorColor="#000000"
-Set the color of the text.
+// Set the color of the text.
 textColor="#000000"
-Set the id of the encoder to change time parameter.
+// Set the id of the encoder to change time parameter.
 encoderTime={0}
-Set the id of the encoder to change phase parameter.
+// Set the id of the encoder to change phase parameter.
 encoderPhase={0}
 />
 ```
