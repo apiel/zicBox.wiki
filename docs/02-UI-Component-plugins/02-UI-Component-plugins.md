@@ -344,20 +344,20 @@ Show a representation of a macro envelop (envelop with relative time and modulat
   audioPlugin="audio_plugin_name"
   // Envelop data id to get/set data in the audio plugin.
   envelopDataId="ENV_AMP"
-Set if the envelop should be outlined or not. (default: true)
-outline={false}
-Set if the envelop should be filled or not. (default: true)
-filled={false}
-Set the color of the graph.
-fillColor="#000000"
-Set the color of the outline.
-outlineColor="#000000"
-Set the color of the cursor.
-cursorColor="#000000"
-Set the color of the text.
-textColor="#000000"
-Set the id of the encoder to change the envelop prarameters.
-encoders={[0, 1, 2, 3]}
+  // Set if the envelop should be outlined or not. (default: true)
+  outline={false}
+  // Set if the envelop should be filled or not. (default: true)
+  filled={false}
+  // Set the color of the graph.
+  fillColor="#000000"
+  // Set the color of the outline.
+  outlineColor="#000000"
+  // Set the color of the cursor.
+  cursorColor="#000000"
+  // Set the color of the text.
+  textColor="#000000"
+  // Set the id of the encoder to change the envelop prarameters.
+  encoders={[0, 1, 2, 3]}
 />
 ```
                 
