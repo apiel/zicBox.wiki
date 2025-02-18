@@ -337,17 +337,30 @@ List components to display list of items.
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/MacroEnvelop.png" />
 
 Show a representation of a macro envelop (envelop with relative time and modulation, without sustain).
-**Config**:
-- `PLUGIN: plugin_name` set plugin target
-- `ENVELOP_DATA_ID: id` is the id of the envelope data.
-- `OUTLINE: true/false` is if the envelop should be outlined (default: true).
-- `FILLED: true/false` is if the envelop should be filled (default: true).
-- `ENCODER_PHASE: mode macro1 macro2 macro3` is the id of the encoders.
-- `BACKGROUND_COLOR: color` is the background color of the component.
-- `FILL_COLOR: color` is the color of the envelop.
-- `OUTLINE_COLOR: color` is the color of the envelop outline.
-- `TEXT_COLOR: color` is the color of the text.
-- `CURSOR_COLOR: color` is the color of the cursor.
+
+```tsx
+<MacroEnvelop
+  // The audio plugin to get control on.
+  audioPlugin="audio_plugin_name"
+  // Envelop data id to get/set data in the audio plugin.
+  envelopDataId="ENV_AMP"
+Set if the envelop should be outlined or not. (default: true)
+outline={false}
+Set if the envelop should be filled or not. (default: true)
+filled={false}
+Set the color of the graph.
+fillColor="#000000"
+Set the color of the outline.
+outlineColor="#000000"
+Set the color of the cursor.
+cursorColor="#000000"
+Set the color of the text.
+textColor="#000000"
+Set the id of the encoder to change the envelop prarameters.
+encoders={[0, 1, 2, 3]}
+/>
+```
+                
 
 ## Rect
 
