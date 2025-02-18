@@ -129,7 +129,7 @@ Show a representation of a drum envelop (envelop with relative time and modulati
   // Set if the title should be rendered on top or not. (default: true)
   renderTitleOnTop={false}
   // Set the color of the graph.
-  fillColor="#000000"
+  fillColor="#ffffff"
   // Set the color of the outline.
   outlineColor="#000000"
   // Set the color of the cursor.
