@@ -378,18 +378,6 @@ Rect components to draw a rectangle.
 ```
                 
 
-## SampleEditor
-
-SampleEditor components to edit sample...
-**Config**:
-- `BACKGROUND_COLOR: background` is the color of the background of the component.
-- `TAPE_FOLDER` set samples folder path.
-- `FILENAME: filename` to set filename. By default it is `track`.
-- `BEAT_ENCODER: encoderId` to set the encoder id to define the beat where to start to display the waveform (default: 0).
-- `TRACK_ENCODER: encoderId` to set the encoder id to define the track number to record (default: 2).
-- `BPM_VALUE: plugin key` to get the bpm value.
-- `TAPE_PLUGIN: plugin [playStopDataId] [syncDataId]` to set the play/stop data id of the tape plugin.
-
 ## SeqProgressBarComponent
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/seqProgressBar.png" />
@@ -438,55 +426,29 @@ Sequencer components to draw the sequencer interface.
 ```
                 
 
-## Spectrogram
-
-Spectrogram components to display audio spectrogram.
-**Config**:
-- `BACKGROUND_COLOR: color` is the background color of the component.
-- `WAVE_COLOR: color` is the color of the wave.
-- `WAVE_COLOR_OUT: color` is the color of the wave.
-- `WAVE_COLOR_MIDDLE: color` is the color of the wave.
-- `WAVE_COLOR_IN: color` is the color of the wave.
-- `TEXT_COLOR: color` is the color of the text.
-- `TEXT: text` is the text to display.
-- `MIRROR: false` mirror the waveform horizontally (default: true).
-- `RAW_BUFFER: true` display the raw buffer (default: false).
-
-## StepEditDrum
-
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEditDrum.png" />
-
-StepEditDrum component is used to edit a step value for drums.
-**Config**:
-- `DATA: plugin_name get_step_data_id step_index [sequence_data_id] [counter_data_id]` set plugin target
-- `ENCODERS: encoder_id1 encoder_id2 encoder_id3 encoder_id4` is the id of the encoder to update step value.
-- `BACKGROUND_COLOR: color` is the background color of the component.
-- `PLAYING_COLOR: color` is the color of actual playing step.
-- `NOTE_COLOR: color` is the color of the note.
-- `NOTE2_COLOR: color` is the color of the note.
-- `TEXT_COLOR: color` is the color of the text.
-- `BAR_COLOR: color` is the color of the velocity bar.
-- `TEXT_MOTION1_COLOR: color` is the first color of the motion text.
-- `TEXT_MOTION2_COLOR: color` is the second color of the motion text.
-- `SELECTED_COLOR: color` is the color of the selected step.
-
 ## StepEditSample
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEditSample.png" />
 
 StepEditSample component is used to edit a step value for samples.
-**Config**:
-- `DATA: plugin_name step_index [get_step_data_id]` set plugin target
-- `ENCODERS: encoder_id1 encoder_id2 encoder_id3 encoder_id4` is the id of the encoder to update step value.
-- `BACKGROUND_COLOR: color` is the background color of the component.
-- `PLAYING_COLOR: color` is the color of actual playing step.
-- `FILE_COLOR: color` is the color of the file.
-- `NOTE2_COLOR: color` is the color of the note.
-- `TEXT_COLOR: color` is the color of the text.
-- `BAR_COLOR: color` is the color of the velocity bar.
-- `TEXT_MOTION1_COLOR: color` is the first color of the motion text.
-- `TEXT_MOTION2_COLOR: color` is the second color of the motion text.
-- `SELECTED_COLOR: color` is the color of the selected step.
+
+```tsx
+<StepEditSample
+  // The audio plugin to get control on.
+  audioPlugin="audio_plugin_name"
+  // Index of the step.
+  stepIndex={0}
+  // The background color of the text.
+  bgColor="#000000"
+  // The color of the text
+  textColor="#ffffff"
+The color of the actual playing step.
+playingColor="#ffffff"
+The color of the selected step.
+selectedColor="#ffffff"
+/>
+```
+                
 
 ## Text
 
