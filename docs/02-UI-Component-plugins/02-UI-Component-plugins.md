@@ -178,7 +178,7 @@ Show FM algorithm and change them. The filled square are the carrier where audio
   // The audio plugin key parameter to get control on.
   param="parameter_name"
   // The data id that will return the current algorithm layout.
-        /*md   dataId="ALGO"
+  dataId="ALGO"
 />
 ```
                 
