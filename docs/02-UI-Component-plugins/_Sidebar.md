@@ -3,8 +3,6 @@
 [01-Audio-plugins](https://github.com/apiel/zicBox/wiki/01-Audio-plugins)
 
 **02-UI-Component-plugins**
- - [ScrollGroup](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#scrollgroup)
- - [Visibility](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#visibility)
  - [Icons](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#icons)
  - [AdsrComponent](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#adsrcomponent)
  - [Clips](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#clips)
