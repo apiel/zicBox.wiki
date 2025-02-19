@@ -561,7 +561,9 @@ Workspaces components show the list of available workspaces.
   workspaceFolder="workspaces"
   // The background color of the text.
   bgColor="#000000"
+  // Color the active workspace badge.
   badgeColor="#23a123"
+  // Color of the error message.
   errorColor="#ab6363"
 />
 ```
