@@ -108,7 +108,6 @@ Cutoff frequency will switch from low pass filter to high pass filter when reach
 **Values**:
 - `CUTOFF` to set cutoff frequency and switch between low and high pass filter.
 - `RESONANCE` to set resonance.
-- `STRING_CUTOFF_FORMAT` set the string value format for the cutoff.
 
 ## EffectFilterMultiModeMoog
 
@@ -175,12 +174,8 @@ And input tracks start at 1, then 2, 3, ....
 - `MUTE_2` to mute track 2.
 - ...
 **Config**:
-- `TRACK_START: 7` to set track 7 as first track, then 8, 9, ...
-- `DIVIDER: 0.5` to set a custom divider. By default, divider equals 1 divided by the number of tracks.
-- `VALUE_1: 0.5` to set track 1 volume to 50%.
-- `TRACK_1: 1` to set track input 1 on track buffer 1.
-- `TRACK_2: 2` to set track input 2 on track buffer 2.
-- ...
+- `"trackStart": 7` to set track 7 as first track, then 8, 9, ...
+ - `"divider": 0.5` to set a custom divider. By default, divider equals 1 divided by the number of tracks.
 
 ## RamTapeRecording
 
@@ -188,10 +183,10 @@ RamTapeRecording plugin is used to record audio buffer for a given track.
 **Values**:
 - `TRACK` to set the track number.
 **Config**:
-- `TAPE_FOLDER` set samples folder path.
-- `FILENAME: filename` to set filename. By default it is `track`.
-- `MAX_FILE_SIZE: 200` to set max file size. By default it is `200MB`.
-- `CIRCULAR_BUFFER: true` to enable circular buffer. By default it is `true`.
+- `"folder": "tape"` to set samples folder path.
+- `"filename": "track"` to set filename. By default it is `track`.
+- `"maxFileSize": 200` to set max file size. By default it is `200MB`.
+- `"circularBuffer": true` to enable circular buffer. By default it is `true`.
 
 **Values**:
 - `STEP_VELOCITY` set selected step velocity
@@ -232,6 +227,8 @@ Sequencer audio module can be used to sequence another audio plugin on 32 steps.
 - `DETUNE` detuning all playing step notes by semitones
 - `STATUS` set status: off, on, next. Default: off
     Play/Stop will answer to global event. However, you may want to the sequencer to not listen to those events or to only start to play on the next sequence iteration.
+**Config**:
+- `"target": "pluginName"` the plugin to send notes to
 **Data ID**:
 - `STEPS` return steps
 - `STEP_COUNTER` return current played step
@@ -247,10 +244,10 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 **Values:**
 - `VARIATION` switch between different track serialization variations (clip).
 **Config**:
-- `FILENAME: filename` to set filename. By default it is `track`.
-- `WORKSPACE_FOLDER: workspaceFolder` to set workspace folder. By default it is `workspaces`.
-- `MAX_VARIATION: 12` to set max variation. By default it is `12`.
-- `EDIT_VARIATION: true` toggle to enable variation edit mode. If set to false variation will be read only. If set to true, every changes will be save before to switch to the next variation. Default is false`
+- `"filename": "track"` to set filename. By default it is `track`.
+- `"workspaceFolder": "workspaces"` to set workspace folder. By default it is `workspaces`.
+- `"maxVariation": 12` to set max variation. By default it is `12`.
+- `"saveBeforeChangingVariation": true` toggle to enable variation edit mode. If set to false variation will be read only. If set to true, every changes will be save before to switch to the next variation. Default is false`.
 **Data ID**:
 - `SET_FILENAME` set filename
 - `SERIALIZE` serialize
@@ -332,7 +329,7 @@ SynthDrumSample is a very basic plugin to play one shot sample.
 - `END` set the end position of the sample
 - `BROWSER` to browse between samples to play.
 **Config**:
-- `SAMPLES_FOLDER` set samples folder path.
+- `"samplesFolder": "samples"` set samples folder path.
 
 ## SynthFM
 
@@ -405,8 +402,8 @@ SynthMonoSample is a very basic plugin to play sample.
 - `LOOP_LENGTH` set the length of the sustain loop
 - `LOOP_RELEASE` set a delay before the sustain loop ends when note off is triggered
 **Config**:
-- `SAMPLES_FOLDER` set samples folder path.
-- `SHOW_LOOP_SUSTAIN_IN_UNIT: false` show the calculated number of loop before to finish release (default: true)
+- `"samplesFolder": "samples"` set samples folder path.
+- `"showLoopSustainInUnit": false` show the calculated number of loop before to finish release (default: true)
 **Data ID**:
 - `SAMPLE_BUFFER` return a representation of the current sample loaded in buffer
 - `SAMPLE_INDEX` return the current index of the playing sample
@@ -476,9 +473,9 @@ SynthSample is a multi voice sample player with a bunch of tweaking to transform
 - `DENSITY_RANDOMIZE` set the density randomize. If randomize is set, the density starting delay is random and while change on each sustain loop.
 - `BROWSER` to browse between samples to play.
 **Config**:
-- `SAMPLES_FOLDER` set samples folder path.
-- `VOICE_ALLOW_SAME_NOTE: false` toggle voice playing the same note. If true, same note can be played at the same time on different voices. Default is `true`.
-- `BASE_NOTE: 52` set the base note. The base note is used to determine how many semitone must be added compare to the original sample. Default is `60` (middle C).
+- `"sampleFolder": "samples"` set samples folder path.
+- `"voiceAllowSameNote": false` toggle voice playing the same note. If true, same note can be played at the same time on different voices. Default is `true`.
+- `"baseNote": 52` set the base note. The base note is used to determine how many semitone must be added compare to the original sample. Default is `60` (middle C).
 
 ## SynthSnare
 
@@ -498,10 +495,10 @@ TapeRecording plugin is used to record audio buffer for a given track.
 **Values**:
 - `TRACK` to set the track number.
 **Config**:
-- `TAPE_FOLDER` set samples folder path.
-- `FILENAME: filename` to set filename. By default it is `track`.
-- `MAX_FILE_SIZE: 200` to set max file size. By default it is `200MB`.
-- `MAX_TRACK` to set the max track number.
+- `"folder": "tape"` to set samples folder path.
+- `"filename": "track"` to set filename. By default it is `track`.
+- `"maxFileSize": 200` to set max file size. By default it is `200MB`.
+- `"maxTrack": 32` to set the max track number. By default it is `32`.
 **Data ID**:
 - `PLAY_STOP` play or stop the recorded wavfile
 - `SYNC` watch for file change and set play state
@@ -517,5 +514,5 @@ A good example is the sequencer.
 **Values**:
 - `BPM` in beats per minute
 **Config**:
-- `BPM: 120.0` to set default beat per minute
-- `CLOCK_TRACK: 32` set the track for clock
+- `"bpm": 120.0` to set default beat per minute
+- `"clockTrack": 32` set the track for clock
