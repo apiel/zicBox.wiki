@@ -417,6 +417,8 @@ Sequencer components to draw the sequencer interface.
   note2Color="#000000"
   // The color of the steps.
   stepColor="#000000"
+  // The color of the selected step.
+  selectedColor="#000000"
 />
 ```
                 
