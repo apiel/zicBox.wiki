@@ -1,10 +1,4 @@
 
-EncoderController is a controller for rotary encoders.
-**Config:**
-- `ENCODER: id gpioA gpioB [gpioBtn]` will connect to gpioA and gpioB as an encoder. If gpioBtn is set, then it will connect to gpioBtn as a button.
-
-## Mpr121Controller
-
 Mpr121Controller is a controller for MPR121 capacitive touch sensor.
 
 Those sensors used i2c bus. To be able to use it, you need to install pigpio library:

@@ -19,4 +19,4 @@
  - [Linear interpolation](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#linear-interpolation)
  - [Wavetable](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#wavetable)
 
-[EncoderController](https://github.com/apiel/zicBox/wiki/EncoderController)
+[Mpr121Controller](https://github.com/apiel/zicBox/wiki/Mpr121Controller)

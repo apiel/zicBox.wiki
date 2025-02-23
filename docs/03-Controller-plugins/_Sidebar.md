@@ -11,4 +11,4 @@
 
 [90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
 
-[EncoderController](https://github.com/apiel/zicBox/wiki/EncoderController)
+[Mpr121Controller](https://github.com/apiel/zicBox/wiki/Mpr121Controller)

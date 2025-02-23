@@ -10,6 +10,5 @@
 
 [90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
 
-**EncoderController**
- - [Mpr121Controller](https://github.com/apiel/zicBox/wiki/EncoderController#mpr121controller)
- - [NeotrellisController](https://github.com/apiel/zicBox/wiki/EncoderController#neotrelliscontroller)
+**Mpr121Controller**
+ - [NeotrellisController](https://github.com/apiel/zicBox/wiki/Mpr121Controller#neotrelliscontroller)
