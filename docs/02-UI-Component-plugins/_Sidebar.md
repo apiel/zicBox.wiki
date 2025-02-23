@@ -27,5 +27,3 @@
 [04-Hardware](https://github.com/apiel/zicBox/wiki/04-Hardware)
 
 [90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
-
-[Mpr121Controller](https://github.com/apiel/zicBox/wiki/Mpr121Controller)
