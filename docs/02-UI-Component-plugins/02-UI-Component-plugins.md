@@ -411,10 +411,10 @@ Sequencer components to draw the sequencer interface.
   barColor="#000000"
   // The color of the column separators.
   colSeparatorColor="#000000"
-  // The color of the C notes.
-  noteColor="#000000"
-  // The color of the other notes.
-  note2Color="#000000"
+  // The color of the C notes and parameter values.
+  textColor="#000000"
+  // The color of the other notes and parameter labels.
+  text2Color="#000000"
   // The color of the steps.
   stepColor="#000000"
   // The color of the selected step.
