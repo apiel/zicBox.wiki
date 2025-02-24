@@ -419,6 +419,8 @@ Sequencer components to draw the sequencer interface.
   stepColor="#000000"
   // The color of the selected step.
   selectedColor="#000000"
+  // Parameter selection. 0 = Velocity, 1 = Condition, 2 = Motion, -1 = Deactivated
+  parameterSelection={0}
 />
 ```
                 
