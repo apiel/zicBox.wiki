@@ -425,6 +425,8 @@ Sequencer components to draw the sequencer interface.
   textMotion2="#000000"
   // Parameter selection. 0 = Velocity, 1 = Condition, 2 = Motion, -1 = Deactivated
   parameterSelection={0}
+  // Max step length
+  maxStepLen={1}
 />
 ```
                 
