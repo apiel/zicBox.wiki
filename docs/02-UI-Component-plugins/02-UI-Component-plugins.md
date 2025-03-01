@@ -470,6 +470,8 @@ Text component is used to display text.
   text="Hello World"
   // If true, the text will be centered. Default is false.
   centered={true}
+  // If true, the text will be right aligned. Default is false.
+  right={true}
   // The font size of the text. Default is 8.
   fontSize={8}
   // The font of the text. Default is null.
