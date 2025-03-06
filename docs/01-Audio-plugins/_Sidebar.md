@@ -30,7 +30,6 @@
  - [SynthFM2](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthfm2)
  - [SynthFmDrum](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthfmdrum)
  - [SynthHiHat](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthhihat)
- - [SynthKick23](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthkick23)
  - [SynthMonoSample](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthmonosample)
  - [SynthPd](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthpd)
  - [SynthPerc](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthperc)
