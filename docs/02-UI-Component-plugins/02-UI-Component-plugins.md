@@ -49,10 +49,6 @@ Show a representation of the ADSR envdelop.
   filled={false}
   // Set the color of the graph outline.
   outlineColor="#000000"
-  // Set the color of the text.
-  textColor1="#000000"
-  // Set the color of the unit.
-  textColor2="#000000"
   // Set the color of the background.
   bgColor="#000000"
   // If true, the title will be rendered on top of the graph. Default is true.
@@ -183,10 +179,6 @@ Show a representation of data points and provide a way to control them.
   filled={false}
   // Set the color of the graph outline.
   outlineColor="#000000"
-  // Set the color of the text.
-  textColor1="#000000"
-  // Set the color of the unit.
-  textColor2="#000000"
   // Set the color of the background.
   bgColor="#000000"
   // If true, the title will be rendered on top of the graph. Default is true.
@@ -195,8 +187,8 @@ Show a representation of data points and provide a way to control them.
   plugin="audio_plugin_name"
   // The data id of the audio plugin where the input value will be sent.
   dataId="data_id"
-  // The encoders that will interract with this component. Set `string` to force using string rendering. */
-  encoders={[{encoderId: 0, value: "LEVEL", string: false}]}
+  // The values that will interract with this component in order to watch them for refreshing the graph. */
+  values={["LEVEL", "VOLUME"]}
   // If true, the data is an array. Default is false.
   isArrayData={false}
 />
@@ -513,6 +505,8 @@ Value component is used to display an audio plugin parameter value.
   barBgHeight={1}
   // Set the text vertical alignment to center (default: false).
   verticalAlignCenter={true}
+  // Set the text horizontal alignment to left (default: false).
+  alignLeft={true}
   // Hide the label (default: false).
   hideLabel={true}
   // Hide the unit (default: false).
@@ -523,14 +517,16 @@ Value component is used to display an audio plugin parameter value.
   showLabelOverValue={4}
   // Set the distance from the left of the component where the label will be placed. If -1 it is centered (default: -1)
   labelOverValueX={0}
+  // The font of the value. Default is null.
+  fontValue="PoppinsLight_8"
+  // The font of the label. Default is null.
+  fontLabel="PoppinsLight_8"
   // Set the font size of the value (default: 8).
   valueSize={8}
   // Set the font size of the label (default: 6).
   labelSize={6}
   // Set the font size of the unit (default: 6).
   unitSize={6}
-  // The font of the text. Default is null.
-  font="Sinclair_S"
   // The font height of the text. Default is 0.
   valueHeight={16}
   // Set the background color of the component.
