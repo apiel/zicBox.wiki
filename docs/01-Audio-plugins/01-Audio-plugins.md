@@ -84,15 +84,6 @@ EffectDistortion2 plugin is used to apply distortion effect on audio buffer.
 - `BASS` to set bass boost.
 - `WAVESHAPE` to set waveshape.
 
-## EffectDrum
-
-EffectDrum plugin is used to apply effect to drum tracks.
-**Values**:
-- `VOLUME` to set volume. Till 100, it is the volume percentage, after 100 it is the gain.
-- REVERB controls delay time, feedback, and mix with one parameter.
-- `CUTOFF` to set cutoff frequency and switch between low and high pass filter.
-- `RESONANCE` to set resonance.
-
 ## EffectFilter
 
 EffectFilter is a simple resonant filter.
@@ -176,17 +167,6 @@ And input tracks start at 1, then 2, 3, ....
 **Config**:
 - `"trackStart": 7` to set track 7 as first track, then 8, 9, ...
  - `"divider": 0.5` to set a custom divider. By default, divider equals 1 divided by the number of tracks.
-
-## RamTapeRecording
-
-RamTapeRecording plugin is used to record audio buffer for a given track.
-**Values**:
-- `TRACK` to set the track number.
-**Config**:
-- `"folder": "tape"` to set samples folder path.
-- `"filename": "track"` to set filename. By default it is `track`.
-- `"maxFileSize": 200` to set max file size. By default it is `200MB`.
-- `"circularBuffer": true` to enable circular buffer. By default it is `true`.
 
 **Values**:
 - `STEP_VELOCITY` set selected step velocity
@@ -281,16 +261,6 @@ Synth engine to generate bass sounds.
 - `MACRO` Macro is arbitrary parameter depending of selected waveform type.
 - `BOOST` to set compression or bass boost.
 
-## SynthClap
-
-Synth engine to generate drum clap.
-**Values**:
-- DURATION sets the total duration of the clap envelope.
-- TONE_CUTOFF sets the base high-pass filter cutoff frequency.
-- TRANSIENT_SPREAD adjusts the spread between transients.
-- SINE_FREQUENCY sets the frequency of the sine wave transient component.
-- SINE_BLEND sets the amplitude of the sine wave transient component.
-
 ## SynthDrum23
 
 Synth engine to generate drum sounds using wavetables.
@@ -331,16 +301,6 @@ SynthDrumSample is a very basic plugin to play one shot sample.
 **Config**:
 - `"samplesFolder": "samples"` set samples folder path.
 
-## SynthFM
-
-Fm synth engine using 4 operators.
-
-Work in progress
-**Values**:
-- `ALGO` set the FM algorithm.
-**Data ID**:
-- `ALGO` return current algorithm
-
 ## SynthFM2
 
 Fm synth engine using 4 operators.
@@ -348,36 +308,6 @@ Fm synth engine using 4 operators.
 Work in progress
 **Data ID**:
 - `ALGO` return current algorithm
-
-## SynthFmDrum
-
-Synth engine to make FM drum.
-**Values**:
-- CARRIER_FREQ sets the frequency of the carrier wave.
-- MOD_FREQ sets the frequency of the modulator wave.
-- MOD_INDEX controls the intensity of frequency modulation.
-- ATTACK_TIME sets the attack time of the envelope.
-- DECAY_TIME sets the decay time of the envelope.
-- NOISE_LEVEL adds white noise to the output.
-- `DISTORTION` to set distortion.
-- REVERB controls delay time, feedback, and mix with one parameter.
-
-## SynthHiHat
-
-Synth engine to generate HiHat sounds.
-**Values**:
-- `DURATION` set the duration of the envelop.
-- `BAND_FREQ` set the band frequency.
-- `BAND_Q` set the band Q.
-- `TRANSIENT_INTENSITY` set the transient intensity.
-- `METALLIC_TONE_MIX` set the metallic tone mix.
-- `TONE_BRIGHTNESS` set the tone brightness.
-
-**Values**:
-- `DISTORTION` to set distortion.
-- REVERB controls delay time, feedback, and mix with one parameter.
-- `OSC_MIX` to set oscillator substractive mix.
-- `FM_AMOUNT` to set FM amount.
 
 ## SynthMonoSample
 
@@ -395,34 +325,6 @@ SynthMonoSample is a very basic plugin to play sample.
 **Data ID**:
 - `SAMPLE_BUFFER` return a representation of the current sample loaded in buffer
 - `SAMPLE_INDEX` return the current index of the playing sample
-
-## SynthPd
-
-SynthPd is a plugin to play puredata patches.
-
-Patch use midi input `notein` to trigger notes. To modulate parameters, you can either use midi cc `ctlin` or float message `r KEY_MSG`.
-
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/audio/SynthPd.png" />
-
-> [!NOTE]
-> - `TODO` process audio input, e.g. apply effect using PD
-> - `FIXME` `apt install libpd` doesnt work on RPi. Need to embded libpd or to find a artifactory to download.
-
-On Raspberry, libpd is not available out of the box, this is why SynthPd has been commented out from makefile. To use it, you need to install [libpd](https://github.com/libpd/libpd) manually.
-
-On ubuntu, you can directly install it from the artifactory:
-```sh
-sudo apt-get install libpd-dev libpd0
-```
-
-Finally, you need to compile SynthPd:
-```sh
-make -C plugins/audio SynthPd
-```
-**Config**:
-- `OPEN_PD: filename` open puredata patch.
-- `ASSIGN_CC: cc label default_val` assign CC value to be sent to pd `ctlin cc`. To use value in the UI, use `CC_1`, `CC_2`, ...
-- `ASSIGN_FLOAT: key label default_val` assign float value to be sent to pd `r key`. To use value in the UI, use the key as reference. So if you pd receiver is `r FREQ`, then the config is `ASSIGN_FLOAT FREQ Frequency 440` and the value key is `FREQ`.
 
 ## SynthPerc
 
@@ -464,18 +366,6 @@ SynthSample is a multi voice sample player with a bunch of tweaking to transform
 - `"sampleFolder": "samples"` set samples folder path.
 - `"voiceAllowSameNote": false` toggle voice playing the same note. If true, same note can be played at the same time on different voices. Default is `true`.
 - `"baseNote": 52` set the base note. The base note is used to determine how many semitone must be added compare to the original sample. Default is `60` (middle C).
-
-## SynthSnare
-
-Synth engine to generate snare sounds.
-**Values**:
-- `DURATION` set the duration of the envelop.
-- `TONE_FREQ` set the frequency of the tone.
-- `HARMONICS_COUNT` set the harmonics count in the tone.
-- `PINK_NOISE` set the pink noise amount.
-- `NOISE_MIX` set the noise mix.
-- `TRANSIENT_DURATION` set the transient duration.
-- `TRANSIENT_INTENSITY` set the transient intensity.
 
 ## TapeRecording
 
