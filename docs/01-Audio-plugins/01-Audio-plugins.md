@@ -268,6 +268,7 @@ A simple synth engine that can generate a wide range of sounds but still quiet s
 - `PITCH` set the pitch.
 - `ATTACK` set the attack time.
 - `RELEASE` set the release time.
+- `FREQUENCY_MOD` set the frequency modulation using the envelope output.
 
 ## SynthDrum23
 
