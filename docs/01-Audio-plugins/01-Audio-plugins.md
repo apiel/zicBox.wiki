@@ -261,6 +261,14 @@ Synth engine to generate bass sounds.
 - `MACRO` Macro is arbitrary parameter depending of selected waveform type.
 - `BOOST` to set compression or bass boost.
 
+## SynthBuddy
+
+A simple synth engine that can generate a wide range of sounds but still quiet simple to use and cpu efficient.
+**Values**:
+- `PITCH` set the pitch.
+- `ATTACK` set the attack time.
+- `RELEASE` set the release time.
+
 ## SynthDrum23
 
 Synth engine to generate drum sounds using wavetables.
