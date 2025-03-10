@@ -269,6 +269,8 @@ A simple synth engine that can generate a wide range of sounds but still quiet s
 - `ATTACK` set the attack time.
 - `RELEASE` set the release time.
 - `FREQUENCY_MOD` set the frequency modulation using the envelope output.
+- `CUTOFF_MOD` set the cutoff modulation using the envelope output.
+- `RESONANCE_MOD` set the resonance modulation using the envelope output.
 - `FILTER_TYPE` Select filter type.
 - `FILTER_CUTOFF` set the filter cutoff frequency.
 - `FILTER_RESONANCE` set the filter resonance.
