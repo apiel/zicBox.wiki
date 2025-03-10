@@ -272,6 +272,8 @@ A simple synth engine that can generate a wide range of sounds but still quiet s
 - `FILTER_TYPE` Select filter type.
 - `FILTER_CUTOFF` set the filter cutoff frequency.
 - `FILTER_RESONANCE` set the filter resonance.
+- `WAVE` select the wavetable.
+- `WAVE_EDIT` morph the wavetable.
 
 ## SynthDrum23
 
