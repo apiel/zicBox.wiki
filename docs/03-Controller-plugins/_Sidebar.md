@@ -9,4 +9,6 @@
 
 [04-Hardware](https://github.com/apiel/zicBox/wiki/04-Hardware)
 
+[10-Old-Prototypes](https://github.com/apiel/zicBox/wiki/10-Old-Prototypes)
+
 [90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
