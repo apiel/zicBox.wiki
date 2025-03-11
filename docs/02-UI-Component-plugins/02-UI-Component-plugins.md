@@ -271,6 +271,8 @@ KnobValue is used to display current value of a parameter for a given audio plug
   hideValue={true}
   // Hide the unit of the parameter.
   hideUnit={true}
+  // Hide middle circle background.
+  hideCenterBackground={true}
   // Set the font size of the unit.
   unitSize={8}
   // Set the font size of the value.
