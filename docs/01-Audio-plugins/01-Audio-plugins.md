@@ -276,6 +276,8 @@ A simple synth engine that can generate a wide range of sounds but still quiet s
 - `FILTER_RESONANCE` set the filter resonance.
 - `WAVE` select the wavetable.
 - `WAVE_EDIT` morph the wavetable.
+- `FX_TYPE` select the effect.
+- `FX_AMOUNT` set the effect amount.
 
 ## SynthDrum23
 
