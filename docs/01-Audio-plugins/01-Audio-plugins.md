@@ -149,6 +149,15 @@ EffectVolumeDrive plugin is used to apply gain and volume on audio buffer.
 - `VOLUME` to set volume. Till 100, it is the volume percentage, after 100 it is the gain.
 - `DRIVE` to set drive and compression.
 
+## EffectVolumeMultiFx
+
+EffectVolumeMultiFx plugin is used to apply gain and volume on audio buffer, as well to apply a selected effect.
+**Values**:
+- `VOLUME` to set volume.
+- `GAIN` to set gain.
+- `FX_TYPE` select the effect.
+- `FX_AMOUNT` set the effect amount.
+
 ## Mixer
 
 Mixer audio plugin is used to mix tracks together.
@@ -276,8 +285,6 @@ A simple synth engine that can generate a wide range of sounds but still quiet s
 - `FILTER_RESONANCE` set the filter resonance.
 - `WAVE` select the wavetable.
 - `WAVE_EDIT` morph the wavetable.
-- `FX_TYPE` select the effect.
-- `FX_AMOUNT` set the effect amount.
 
 ## SynthDrum23
 

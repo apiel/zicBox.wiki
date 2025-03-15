@@ -17,6 +17,7 @@
  - [EffectSampleRateReducer](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectsampleratereducer)
  - [EffectVolumeClipping](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectvolumeclipping)
  - [EffectVolumeDrive](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectvolumedrive)
+ - [EffectVolumeMultiFx](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectvolumemultifx)
  - [Mixer](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#mixer)
  - [Sequencer](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#sequencer)
  - [SerializeTrack](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#serializetrack)
