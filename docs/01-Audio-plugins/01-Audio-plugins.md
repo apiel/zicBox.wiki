@@ -270,22 +270,6 @@ Synth engine to generate bass sounds.
 - `MACRO` Macro is arbitrary parameter depending of selected waveform type.
 - `BOOST` to set compression or bass boost.
 
-## SynthBuddy
-
-A simple synth engine that can generate a wide range of sounds but still quiet simple to use and cpu efficient.
-**Values**:
-- `PITCH` set the pitch.
-- `ATTACK` set the attack time.
-- `RELEASE` set the release time.
-- `FREQUENCY_MOD` set the frequency modulation using the envelope output.
-- `CUTOFF_MOD` set the cutoff modulation using the envelope output.
-- `RESONANCE_MOD` set the resonance modulation using the envelope output.
-- `FILTER_TYPE` Select filter type.
-- `FILTER_CUTOFF` set the filter cutoff frequency.
-- `FILTER_RESONANCE` set the filter resonance.
-- `WAVE` select the wavetable.
-- `WAVE_EDIT` morph the wavetable.
-
 ## SynthDrum23
 
 Synth engine to generate drum sounds using wavetables.
@@ -391,6 +375,22 @@ SynthSample is a multi voice sample player with a bunch of tweaking to transform
 - `"sampleFolder": "samples"` set samples folder path.
 - `"voiceAllowSameNote": false` toggle voice playing the same note. If true, same note can be played at the same time on different voices. Default is `true`.
 - `"baseNote": 52` set the base note. The base note is used to determine how many semitone must be added compare to the original sample. Default is `60` (middle C).
+
+## SynthWavetable
+
+A simple synth engine that can generate a wide range of sounds but still quiet simple to use and cpu efficient.
+**Values**:
+- `PITCH` set the pitch.
+- `ATTACK` set the attack time.
+- `RELEASE` set the release time.
+- `FREQUENCY_MOD` set the frequency modulation using the envelope output.
+- `CUTOFF_MOD` set the cutoff modulation using the envelope output.
+- `RESONANCE_MOD` set the resonance modulation using the envelope output.
+- `FILTER_TYPE` Select filter type.
+- `FILTER_CUTOFF` set the filter cutoff frequency.
+- `FILTER_RESONANCE` set the filter resonance.
+- `WAVE` select the wavetable.
+- `WAVE_EDIT` morph the wavetable.
 
 ## TapeRecording
 
