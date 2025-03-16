@@ -181,8 +181,6 @@ Show a representation of data points and provide a way to control them.
   outlineColor="#000000"
   // Set the color of the background.
   bgColor="#000000"
-  // If true, the title will be rendered on top of the graph. Default is true.
-  renderValuesOnTop={false}
   // The audio plugin to get control on.
   plugin="audio_plugin_name"
   // The data id of the audio plugin where the input value will be sent.
@@ -246,11 +244,11 @@ KnobValue is used to display current value of a parameter for a given audio plug
 
 ```tsx
 <KnobValue
-  // The audio plugin to get control on. */
+  // The audio plugin to get control on.
   audioPlugin="audio_plugin_name"
-  // The audio plugin key parameter to get control on. */
+  // The audio plugin key parameter to get control on.
   param="parameter_name"
-  // The encoder id that will interract with this component. */
+  // The encoder id that will interract with this component.
   encoderId={0}
   // The type of the encoder. By default the component will define the type own his own. */
   type="TWO_SIDED" // when there is a centered value like PAN and you want to show both side value: 20%|80%
@@ -351,6 +349,35 @@ Rect components to draw a rectangle.
   color="#000000"
   // If true, the rectangle will be filled. Default is true.
   filled={false}
+/>
+```
+                
+
+## Sample
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/pixel/Sample.png" />
+
+Sample is used to display an audio sample, sustain position, and start/end position.
+The little green dot are the current playing positions of the sample.
+
+```tsx
+<Rect
+  // The background color of the component
+  bgColor="#000000"
+  // The overlay color of the component
+  overlayColor="#a2beb8"
+  // The overlay edge color of the component
+  overlayEdgeColor="#a2beb8"
+  // The loop start color of the component
+  loopStartColor="#548ebe"
+  // The loop end color of the component
+  loopEndColor="#548ebe"
+  // The sample color of the component
+  sampleColor="#548ebe"
+  // Value keys
+  valueKeys={{"browser": "BROWSER", "start": "START", "end": "END", "loopPosition": "LOOP_POSITION", "loopLength": "LOOP_LENGTH"}}
+  // The audio plugin to get control on.
+  audioPlugin="audio_plugin_name"
 />
 ```
                 
