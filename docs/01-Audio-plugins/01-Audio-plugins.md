@@ -62,7 +62,7 @@ EffectDelay plugin is used to apply delay or reverb effect on audio buffer.
 - `VOICE_SEC` to set sec on selected voice.
 - `CUTOFF` to set cutoff on delay buffer.
 - `RESONANCE` to set resonance on delay buffer.
-- `MODE` to set filter mode.
+- `FILTER_TYPE` to set filter mode.
 
 ## EffectDistortion
 
@@ -88,9 +88,9 @@ EffectDistortion2 plugin is used to apply distortion effect on audio buffer.
 
 EffectFilter is a simple resonant filter.
 **Values**:
-- `CUTOFF` set cutoff.
-- `RESONANCE` set resonance.
-- `MODE` set filter mode.
+- `FILTER_TYPE` Select filter type.
+- `FILTER_CUTOFF` set the filter cutoff frequency.
+- `FILTER_RESONANCE` set the filter resonance.
 
 ## EffectFilterMultiMode
 
