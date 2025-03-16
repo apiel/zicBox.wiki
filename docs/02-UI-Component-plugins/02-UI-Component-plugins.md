@@ -355,7 +355,7 @@ Rect components to draw a rectangle.
 
 ## Sample
 
-<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/pixel/Sample.png" />
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/Sample.png" />
 
 Sample is used to display an audio sample, sustain position, and start/end position.
 The little green dot are the current playing positions of the sample.
@@ -493,7 +493,7 @@ Text component is used to display text.
   centered={true}
   // If true, the text will be right aligned. Default is false.
   right={true}
-  // The font size of the text. Default is 8.
+  // The font size of the text.
   fontSize={8}
   // The font of the text. Default is null.
   font="Sinclair_S"
