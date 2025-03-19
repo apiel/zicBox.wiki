@@ -73,12 +73,14 @@ Clips components to draw a rectangle.
   groupAll={10}
   // The background color of the text.
   bgColor="#000000"
-  // The foreground color of the text.
-  foregroundColor="#ffffff"
+  // Selection forground color.
+  selectionColor="#ffffff"
   // The color of the text
   textColor="#ffffff"
   // The identifier color of the component...
   color="#ffffff"
+  // Show rectangle around selected clip.
+  showSelectionRect={true}
   // The number of visible clips
   visibleCount={10}
   // The sequencer audio plugin.
