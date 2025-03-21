@@ -9,6 +9,7 @@
  - [Drum envelop](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#drum-envelop)
  - [FmAlgo](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#fmalgo)
  - [GraphEncoderComponent](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#graphencodercomponent)
+ - [HiddenContext](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#hiddencontext)
  - [HiddenValue](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#hiddenvalue)
  - [Keyboard](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#keyboard)
  - [KnobValue](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#knobvalue)

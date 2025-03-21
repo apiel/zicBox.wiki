@@ -83,6 +83,8 @@ Clips components to draw a rectangle.
   showSelectionRect={true}
   // The number of visible clips
   visibleCount={10}
+  // Id of the encoder to use in order to change selected row.
+  encoderId={0}
   // The sequencer audio plugin.
   sequencerPlugin="audio_plugin_name"
   // The audio plugin to get serialized data.
@@ -191,6 +193,28 @@ Show a representation of data points and provide a way to control them.
   values={["LEVEL", "VOLUME"]}
   // If true, the data is an array. Default is false.
   isArrayData={false}
+/>
+```
+                
+
+## HiddenContext
+
+Hidden context component is used to change a context without to have a specific UI for it.
+
+```tsx
+<HiddenValue
+  // The encoder id that will interract with this component.
+  encoderId={0}
+  // Invert the encoder direction
+  inverted={true}
+  // Set min value
+  min={0}
+  // Set max value
+  max={100}
+  // Set step incrementation
+  stepIncrementation={1.0}
+  // Set context id
+  contextId={0}
 />
 ```
                 
