@@ -305,6 +305,8 @@ KnobValue is used to display current value of a parameter for a given audio plug
   titleSize={8}
   // Instead to show the value of the parameter in knob, show it under the knob. Can be useful for long string value.
   valueReplaceTitle={true}
+  // Set inside radius of the knob.
+  insideRadius={15        }
 />
 ```
                 
