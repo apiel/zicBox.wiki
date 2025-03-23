@@ -391,6 +391,9 @@ A simple synth engine that can generate a wide range of sounds but still quiet s
 - `FILTER_RESONANCE` set the filter resonance.
 - `WAVE` select the wavetable.
 - `WAVE_EDIT` morph the wavetable.
+- `LFO_RATE` set the LFO rate.
+- `LFO_DEPTH` set the LFO depth.
+- `LFO_WAVEFORM` set the LFO waveform.
 
 ## TapeRecording
 
