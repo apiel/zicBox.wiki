@@ -395,6 +395,7 @@ A simple synth engine that can generate a wide range of sounds but still quiet s
 - `LFO_WAVEFORM` set the LFO waveform.
 - `LFO_FREQ_MOD` set the LFO depth for frequency modulation.
 - `LFO_AMPLITUDE_MOD` set the LFO depth for amplitude modulation.
+- `LFO_WAVE_MOD` set the LFO depth for wave modulation.
 - `LFO_CUTOFF_MOD` set the LFO depth for cutoff modulation.
 - `LFO_RESONANCE_MOD` set the LFO depth for resonance modulation.
 
