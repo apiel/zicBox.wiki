@@ -393,7 +393,7 @@ A simple synth engine that can generate a wide range of sounds but still quiet s
 - `WAVE_EDIT` morph the wavetable.
 - `LFO_RATE` set the LFO rate.
 - `LFO_WAVEFORM` set the LFO waveform.
-- `LFO_FREQ` set the LFO depth for frequency modulation.
+- `LFO_FREQ_MOD` set the LFO depth for frequency modulation.
 
 ## TapeRecording
 
