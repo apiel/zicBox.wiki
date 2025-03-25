@@ -280,6 +280,7 @@ Synth engine to generate drum sounds using wavetables.
 - `PITCH` Modulate the pitch.
 - `DURATION` set the duration of the envelop.
 - `GAIN_CLIPPING` set the clipping level.
+- `HIGH_FREQ_BOOST` set the high boost level.
 - `CLICK` set the click level.
 - `CLICK_DURATION` set the duration of the click.
 - `CLICK_CUTOFF` set the cutoff frequency of the click.
