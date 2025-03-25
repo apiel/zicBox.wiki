@@ -318,6 +318,22 @@ Work in progress
 **Data ID**:
 - `ALGO` return current algorithm
 
+## SynthMetalic
+
+Synth engine to generate metalic sounds.
+**Values**:
+- `DURATION` controls the duration of the envelope.
+- `BASE_FREQ` sets the base frequency of the percussive tone.
+- `RESONATOR` controls the strength of the resonator.
+- `TIMBRE` adjusts the tonal character by shaping the harmonic content.
+- `BOOST` boost transient or add some distortion.
+- `TONE_DECAY` adjusts the decay rate of the tonal component.
+- REVERB controls delay time, feedback, and mix with one parameter.
+- FM_FREQ sets the frequency of the modulator wave.
+- FM_AMP controls the intensity of frequency modulation.
+- ENV_MOD intensity of envelope modulation.
+- ENV_SHAPE controls the shape of the envelope.
+
 ## SynthMonoSample
 
 SynthMonoSample is a very basic plugin to play sample.
@@ -334,29 +350,6 @@ SynthMonoSample is a very basic plugin to play sample.
 **Data ID**:
 - `SAMPLE_BUFFER` return a representation of the current sample loaded in buffer
 - `SAMPLE_INDEX` return the current index of the playing sample
-
-## SynthPerc
-
-Synth engine to generate percussion.
-**Values**:
-- `DURATION` controls the duration of the envelope.
-- `BASE_FREQ` sets the base frequency of the percussive tone.
-- `RESONATOR` controls the strength of the resonator.
-- `TIMBRE` adjusts the tonal character by shaping the harmonic content.
-- `BOOST` boost transient or add some distortion.
-- `TONE_DECAY` adjusts the decay rate of the tonal component.
-- REVERB controls delay time, feedback, and mix with one parameter.
-- `TRANSIENT_DURATION` set the transient duration.
-- `TRANSIENT_INTENSITY` set the transient intensity.
-- `BAND_FREQ` set the band frequency.
-- `BAND_Q` set the band Q.
-- `METALLIC_NOISE_MIX` set the metallic noise mix.
-- `NOISE_BRIGHTNESS` set the noise brightness.
-- `MIX` set the mix between tone and noise.
-- FM_FREQ sets the frequency of the modulator wave.
-- FM_AMP controls the intensity of frequency modulation.
-- ENV_MOD intensity of envelope modulation.
-- ENV_SHAPE controls the shape of the envelope.
 
 ## SynthSample
 
