@@ -286,6 +286,8 @@ Synth engine to generate drum sounds using wavetables.
 - `CLICK` set the click level.
 - `CLICK_DURATION` set the duration of the click.
 - `CLICK_CUTOFF` set the cutoff frequency of the click.
+- `LAYER2_FILTER_TYPE` Select filter type.
+- `LAYER2_FILTER_RESONANCE` set the filter resonance.
 
 ## SynthDrumSample
 
