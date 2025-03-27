@@ -282,29 +282,10 @@ Synth engine to generate drum sounds using wavetables.
 - `GAIN_CLIPPING` set the clipping level.
 - `HIGH_FREQ_BOOST` set the high boost level.
 - `OSC2` second oscillator.
+- `OSC2_FREQ` sets the base frequency of the percussive tone.
 - `CLICK` set the click level.
 - `CLICK_DURATION` set the duration of the click.
 - `CLICK_CUTOFF` set the cutoff frequency of the click.
-**Data ID**:
-- `ENV_AMP` update the amplitude for current step
-- `ENV_AMP_EDIT` set/get the amplitude edit point for current step
-- `ENV_AMP_TIME` update the amplitude time for current step
-- `ENV_AMP_MOD` update the amplitude modulation value for current step
-- `ENV_FREQ` get the frequency envelop
-- `ENV_FREQ_EDIT` set/get the frequency edit point for current step
-- `ENV_FREQ_TIME` update the frequency time for current step
-- `ENV_FREQ_MOD` update the frequency modulation value for current step
-- `ENV_FREQ2` get the frequency envelop
-- `ENV_FREQ_MODE` update the envelop frequency mode
-- `ENV_FREQ_IS_MACRO` get the envelop frequency edit mode
-- `ENV_FREQ_MACRO1` set the macro 1 value for frequency envelop
-- `ENV_FREQ_MACRO2` set the macro 2 value for frequency envelop
-- `ENV_FREQ_MACRO3` set the macro 3 value for frequency envelop
-- `WAVEFORM` return a representation of the selected waveform
-- `ENV_AMP_OSC2` update the amplitude for current step
-- `ENV_AMP_OSC2_EDIT` set/get the amplitude edit point for current step
-- `ENV_AMP_OSC2_TIME` update the amplitude time for current step
-- `ENV_AMP_OSC2_MOD` update the amplitude modulation value for current step
 
 ## SynthDrumSample
 
