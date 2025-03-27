@@ -301,6 +301,10 @@ Synth engine to generate drum sounds using wavetables.
 - `ENV_FREQ_MACRO2` set the macro 2 value for frequency envelop
 - `ENV_FREQ_MACRO3` set the macro 3 value for frequency envelop
 - `WAVEFORM` return a representation of the selected waveform
+- `ENV_AMP_OSC2` update the amplitude for current step
+- `ENV_AMP_OSC2_EDIT` set/get the amplitude edit point for current step
+- `ENV_AMP_OSC2_TIME` update the amplitude time for current step
+- `ENV_AMP_OSC2_MOD` update the amplitude modulation value for current step
 
 ## SynthDrumSample
 
