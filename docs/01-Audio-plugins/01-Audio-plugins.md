@@ -92,18 +92,18 @@ EffectFilter is a simple resonant filter.
 - `FILTER_CUTOFF` set the filter cutoff frequency.
 - `FILTER_RESONANCE` set the filter resonance.
 
-## EffectFilterMultiMode
+## EffectFilterMultiMode2
 
-EffectFilterMultiMode plugin is used to apply filter effect on audio buffer.
+EffectFilterMultiMode2 plugin is used to apply filter effect on audio buffer.
 Cutoff frequency will switch from low pass filter to high pass filter when reaching 50%.
 **Values**:
 - `CUTOFF` to set cutoff frequency and switch between low and high pass filter.
 - `RESONANCE` to set resonance.
 
-## EffectFilterMultiMode2
+## EffectFilterMultiModeMix
 
-EffectFilterMultiMode2 plugin is used to apply filter effect on audio buffer.
-Cutoff frequency will switch from low pass filter to high pass filter when reaching 50%.
+EffectFilterMultiModeMix plugin is used to apply filter effect on audio buffer.
+Cutoff frequency mixing from low pass filter to high pass filter.
 **Values**:
 - `CUTOFF` to set cutoff frequency and switch between low and high pass filter.
 - `RESONANCE` to set resonance.
