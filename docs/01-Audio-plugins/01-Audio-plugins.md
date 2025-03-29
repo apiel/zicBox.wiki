@@ -291,6 +291,8 @@ Synth engine to generate drum sounds using wavetables.
 - `HIGH_FREQ_BOOST` set the high boost level.
 - `OSC2` second oscillator.
 - `OSC2_FREQ` sets the base frequency of the percussive tone.
+- `LAYER2_CUTOFF` to set cutoff frequency and switch between low and high pass filter.
+- `LAYER2_RESONANCE` to set resonance.
 - `CLICK` set the click level.
 - `CLICK_DURATION` set the duration of the click.
 - `CLICK_CUTOFF` set the cutoff frequency of the click.
