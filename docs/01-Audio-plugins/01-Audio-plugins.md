@@ -100,6 +100,14 @@ Cutoff frequency will switch from low pass filter to high pass filter when reach
 - `CUTOFF` to set cutoff frequency and switch between low and high pass filter.
 - `RESONANCE` to set resonance.
 
+## EffectFilterMultiMode2
+
+EffectFilterMultiMode2 plugin is used to apply filter effect on audio buffer.
+Cutoff frequency will switch from low pass filter to high pass filter when reaching 50%.
+**Values**:
+- `CUTOFF` to set cutoff frequency and switch between low and high pass filter.
+- `RESONANCE` to set resonance.
+
 ## EffectFilterMultiModeMoog
 
 EffectFilterMultiModeMoog plugin is used to apply a simulation of the Moog filter on audio buffer.

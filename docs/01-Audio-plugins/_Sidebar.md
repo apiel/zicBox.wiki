@@ -11,6 +11,7 @@
  - [EffectDistortion2](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectdistortion2)
  - [EffectFilter](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectfilter)
  - [EffectFilterMultiMode](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectfiltermultimode)
+ - [EffectFilterMultiMode2](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectfiltermultimode2)
  - [EffectFilterMultiModeMoog](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectfiltermultimodemoog)
  - [EffectGainVolume](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectgainvolume)
  - [EffectGrain](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectgrain)
