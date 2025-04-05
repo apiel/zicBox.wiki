@@ -11,7 +11,7 @@
     </tr>
     <tr>
         <td><a href="https://github.com/apiel/zicBox/wiki/07-Hardware#zicpad"><img src="https://raw.githubusercontent.com/apiel/zicBox/main/hardware/ZicPad/zicpad.png" /></a></td>
-        <td><img src="https://raw.githubusercontent.com/apiel/zicBox/main/hardware/ZicPixel/pixel.png" width='480' /></td>
+        <td><img src="https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pixel3A_2.png" width='480' /></td>
     </tr>
 </table>
 
@@ -97,7 +97,8 @@ Then reboot. Check if serial is gone by running `ls -l /dev/serial*`
 
 ## Zic Pixel
 
-<img src='https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pixel3A.png?raw=true' width='500'>
+<img src='https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pixel3A.png?raw=true' width='350'>
+<img src='https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pixel3A_2.png?raw=true' width='350'>
 
 <table>
 <tr>
