@@ -97,8 +97,8 @@ Then reboot. Check if serial is gone by running `ls -l /dev/serial*`
 
 ## Zic Pixel
 
-<img src='https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pixel3A.png?raw=true' width='350'>
-<img src='https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pixel3A_2.png?raw=true' width='350'>
+<img src='https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pixel3A.png?raw=true' height='350'>
+<img src='https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pixel3A_2.png?raw=true' height='350'>
 
 <table>
 <tr>
