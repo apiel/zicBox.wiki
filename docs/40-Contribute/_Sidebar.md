@@ -8,7 +8,9 @@
 
 [04-Hardware](https://github.com/apiel/zicBox/wiki/04-Hardware)
 
-**10-Old-Prototypes**
+**40-Contribute**
+ - [Install Cross-Compilation Tools](https://github.com/apiel/zicBox/wiki/40-Contribute#install-cross-compilation-tools)
 
+[70-Old-Prototypes](https://github.com/apiel/zicBox/wiki/70-Old-Prototypes)
 
 [90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
