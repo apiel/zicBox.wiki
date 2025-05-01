@@ -1,9 +1,4 @@
 
-> [!TIP]
-> If you any idea or suggestion about the hardware, share them here: https://github.com/apiel/zicBox/discussions/2
->
-> If you need help for building, feel free to create a new discussion.
-
 <table>
     <tr>
         <td><a href="https://github.com/apiel/zicBox/wiki/07-Hardware#zicpad"><b>ZicPad</b></a></td>
@@ -14,6 +9,9 @@
         <td><img src="https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pixel3A_2.png" width='480' /></td>
     </tr>
 </table>
+
+> [!TIP]
+> Before to order pcb, I would recommend you to join the [discord channel](https://discord.gg/65HTx7z9qg) to have a chat on the current status of the project and see which version might be the most suited for you. This project is in constant evolution and new PCB versions are regularly designed.
 
 ## PCB
 
@@ -95,13 +93,10 @@ Then reboot. Check if serial is gone by running `ls -l /dev/serial*`
 
 
 
-> [!TIP]
-> Before to order pcb, I would recommend you to join the [discord channel](https://discord.gg/65HTx7z9qg) to have a chat on the current status of the project and see which version might be the most suited for you. This project is in constant evolution and new PCB versions are regularly designed.
-
 ## Zic Pixel plus
 
 > [!WARNING]
-> Work in progress
+> **Work in progress**: join the [discord channel](https://discord.gg/65HTx7z9qg) to discuss about the current status
 
 This is a new version of Zic Pixel called Zic Pixel Plus. This version, base on CM4, will have more buttons, thanks to an I2C IO expander. It's still a work in progress, and I'm in the middle of building and testing it.
 
