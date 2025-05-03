@@ -28,7 +28,7 @@
 
 [04-Hardware](https://github.com/apiel/zicBox/wiki/04-Hardware)
 
-[40-Contribute](https://github.com/apiel/zicBox/wiki/40-Contribute)
+[40-Contribute-to-zicBox](https://github.com/apiel/zicBox/wiki/40-Contribute-to-zicBox)
 
 [70-Old-Prototypes](https://github.com/apiel/zicBox/wiki/70-Old-Prototypes)
 

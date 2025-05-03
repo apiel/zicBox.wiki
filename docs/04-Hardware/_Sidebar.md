@@ -14,7 +14,7 @@
  - [Zic Pixel](https://github.com/apiel/zicBox/wiki/04-Hardware#zic-pixel)
  - [ZicPad](https://github.com/apiel/zicBox/wiki/04-Hardware#zicpad)
 
-[40-Contribute](https://github.com/apiel/zicBox/wiki/40-Contribute)
+[40-Contribute-to-zicBox](https://github.com/apiel/zicBox/wiki/40-Contribute-to-zicBox)
 
 [70-Old-Prototypes](https://github.com/apiel/zicBox/wiki/70-Old-Prototypes)
 
