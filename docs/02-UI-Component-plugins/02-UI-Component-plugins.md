@@ -25,6 +25,7 @@ List of icon used in plugin component:
 - `&icon::toggle`
 - `&icon::toggle::rect`
 - `&icon::trash`
+- `&icon::shutdown`
 - `&empty`
 
 
