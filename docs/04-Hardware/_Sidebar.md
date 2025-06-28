@@ -12,7 +12,7 @@
  - [Gpio](https://github.com/apiel/zicBox/wiki/04-Hardware#gpio)
  - [Zic Pixel plus](https://github.com/apiel/zicBox/wiki/04-Hardware#zic-pixel-plus)
  - [Zic Pixel](https://github.com/apiel/zicBox/wiki/04-Hardware#zic-pixel)
- - [ZicPad](https://github.com/apiel/zicBox/wiki/04-Hardware#zicpad)
+ - [Zic Orion](https://github.com/apiel/zicBox/wiki/04-Hardware#zic-orion)
 
 [40-Contribute-to-zicBox](https://github.com/apiel/zicBox/wiki/40-Contribute-to-zicBox)
 
