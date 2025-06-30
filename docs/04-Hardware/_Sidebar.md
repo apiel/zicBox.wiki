@@ -10,7 +10,6 @@
  - [PCB](https://github.com/apiel/zicBox/wiki/04-Hardware#pcb)
  - [Audio DAC](https://github.com/apiel/zicBox/wiki/04-Hardware#audio-dac)
  - [Gpio](https://github.com/apiel/zicBox/wiki/04-Hardware#gpio)
- - [Zic Pixel plus](https://github.com/apiel/zicBox/wiki/04-Hardware#zic-pixel-plus)
  - [Zic Pixel](https://github.com/apiel/zicBox/wiki/04-Hardware#zic-pixel)
  - [Zic Grid](https://github.com/apiel/zicBox/wiki/04-Hardware#zic-grid)
 

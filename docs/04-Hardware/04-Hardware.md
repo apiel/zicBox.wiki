@@ -101,90 +101,13 @@ Then reboot. Check if serial is gone by running `ls -l /dev/serial*`
 
 
 
-## Zic Pixel plus
-
-> [!WARNING]
-> **Work in progress**: join the [discord channel](https://discord.gg/65HTx7z9qg) to discuss about the current status
-
-This is a new version of Zic Pixel called Zic Pixel Plus. This version, base on CM4, will have more buttons, thanks to an I2C IO expander. It's still a work in progress, and I'm in the middle of building and testing it.
-
-I'll keep you posted as things move along. Stay tuned!
-
-<img src='https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pixel+pcb.png?raw=true' height='250'>
-<img src='https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pixel+pcb2.png?raw=true' height='250'>
-<img src='https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pixel+pcb3.png?raw=true' height='250'>
-
-📁 **File**: [`Gerber_zicPublic_zicpixel_plus_st7789_240x320_cm4_v1_2025-05-01.zip`](https://github.com/apiel/zicBox/raw/refs/heads/main/hardware/Gerber_zicPublic_zicpixel_plus_st7789_240x320_cm4_v1_2025-05-01.zip)
-
-<table>
-<tr>
-    <th>Image</th>
-    <th>Qty</th>
-    <th>Description</th>
-    <th>Price</th>
-<tr>
-<tr>
-    <td><img src='https://github.com/apiel/zicBox/blob/main/hardware/cm4.png?raw=true' width='100'></td>
-    <td>1</td>
-    <td>Raspberry Pi CM4 (CM4101000) Lite with wifi</td>
-    <td>38.90€ for 1 piece at <a href="https://www.berrybase.de/en/detail/019234a45898725c99b2c2a1fba7011b">Berrybase</a></td>
-</tr>
-<tr>
-    <td><img src='https://github.com/apiel/zicBox/blob/main/hardware/cm4-nano.png?raw=true' width='100'></td>
-    <td>1</td>
-    <td>CM4-NANO-A Nano Base Board</td>
-    <td>19.28€ for 1 piece at <a href="https://www.aliexpress.com/item/1005008111657527.html">Aliexpress</a></td>
-</tr>
-<tr>
-    <td><img src='https://github.com/apiel/zicBox/blob/main/hardware/MCP23017.png?raw=true' width='100'></td>
-    <td>1</td>
-    <td>MCP23017</td>
-    <td>2.57€ for 1 piece at <a href="https://www.aliexpress.com/item/32846321922.html">Aliexpress</a></td>
-</tr>
-<tr>
-    <td><img src='https://github.com/apiel/zicBox/blob/main/hardware/encoderPEC12R.png?raw=true' width='100'></td>
-    <td>4</td>
-    <td>Encoder PEC12R-4025F-N0024</td>
-    <td>1.04€ per piece at <a href="https://eu.mouser.com/ProductDetail/Bourns/PEC12R-4025F-N0024?qs=Zq5ylnUbLm4HSBD7%2FFgU%2FA%3D%3D&countryCode=DE&currencyCode=EUR&_gl=1*1nd7s7x*_ga*Nzc0OTY5NDMwLjE2OTg1MDM2NzE.*_ga_15W4STQT4T*MTcwNTk0NTcwNi4xMi4wLjE3MDU5NDU3MDcuNTkuMC4w*_ga_1KQLCYKRX3*MTcwNTk0NTcwNi4yLjAuMTcwNTk0NTcwNy4wLjAuMA..">mouser</a></td>
-</tr>
-<tr>
-    <td><img src='https://github.com/apiel/zicBox/blob/main/hardware/keysRedragon.png?raw=true' width='100'></td>
-    <td>16</td>
-    <td>REDRAGON SMD RGB MX Low Profile 5.5 Switch 3Pin</td>
-    <td>4.17€ for 30 piece at <a href="https://www.aliexpress.com/item/1005005895774028.html">Aliexpress</a></td>
-</tr>
-<tr>
-    <td><img src='https://github.com/apiel/zicBox/blob/main/hardware/keycap.png?raw=true' width='100'></td>
-    <td>16</td>
-    <td>Key Caps for Mx Switch Mechanical Keyboard</td>
-    <td>4.66€ for 20 piece at <a href="https://www.aliexpress.com/item/1005008052800345.html">Aliexpress</a></td>
-</tr>
-<tr>
-    <td><img src='https://github.com/apiel/zicBox/blob/main/hardware/2inScreen.png?raw=true' width='100'></td>
-    <td>1</td>
-    <td>2.0 inch TFT Display OLED LCD Drive IC ST7789V</td>
-    <td>4.46€ for 1 piece at <a href="https://www.aliexpress.com/item/1005006423091182.html">Aliexpress</a></td>
-</tr>
-<tr>
-    <td><img src='https://github.com/apiel/zicBox/blob/main/hardware/rpiPinHeader.png?raw=true' width='100'></td>
-    <td>1</td>
-    <td>2x20 Pin Header for raspberry</td>
-    <td>1.47€ for 1 piece at <a href="https://www.aliexpress.com/item/32843300706.html">Aliexpress</a></td>
-</tr>
-<tr>
-    <td><img src='https://github.com/apiel/zicBox/blob/main/hardware/dac.png?raw=true' width='100'></td>
-    <td>1</td>
-    <td>PCM5102A DAC</td>
-    <td>2.73€ for 1 piece at <a href="https://www.aliexpress.com/item/1005006198619536.html">Aliexpress</a></td>
-</tr>
-</table>
-
 ## Zic Pixel
 
 <img src='https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pixel3A.png?raw=true' height='350'>
 <img src='https://github.com/apiel/zicBox/blob/main/hardware/ZicPixel/pixel3A_2.png?raw=true' height='350'>
 
-This option is slightly more cost-effective than the Zic Pixel Plus, as it utilizes a Raspberry Pi 3A+ instead of a Raspberry Pi Compute Module 4 (CM4). The CM4 configuration tends to be more expensive due to the need for both the CM4 module and its carrier board, which together exceed the cost of the more affordable Raspberry Pi 3A+. However, the Raspberry Pi 3A+ offers significantly less processing power, resulting in fewer tracks and more limited synthesis engine capabilities.
+> [!NOTE]
+> The original build was based on the Raspberry Pi 3 Model A+, but for the final version, the plan is to switch to the Raspberry Pi Zero 2 W. It’s a bit smaller and more affordable, which makes it a better fit for this kind of DIY groovebox/drum machine. Since this "pixel" version is meant to be a budget-friendly and lightweight setup, there's no need for a high-performance CPU. The focus should be on keeping the software as minimal and efficient as possible so it runs smoothly on the Zero 2 W. This change will also require updating the PCB design to match the Zero’s layout and connectors, but it should help simplify and lower the overall cost of the build.
 
 <table>
 <tr>
@@ -282,7 +205,24 @@ Zic Grid is an advance hardware version of ZicBox with a big touch screen, 12 en
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/hardware/ZicGrid/zicgrid.png" />
 
-Note that this design doesn't have DAC and this might be problematic for some of us. The built-in DAC from RPi4 did improve a little bit but is far from being optimal. When I made this design, I was building it with using USB as audio interface in mind, in my case using my Elektron Digitone or my Behringer Xenyx 302 USB mixer... This is the point, many device today support audio in/out over USB and this is why I prefered to had more encoder instead of using a DAC. Having a DAC would not be so hard, but would require some small change on the PCB to move the encoder on a separate ICs instead to connect them directly to the RPi GPIO.
+**Audio Output Considerations**
+
+This design currently does not include a dedicated DAC, which may be a limitation for some users. While the built-in audio output on the Raspberry Pi 4 saw some improvement, it's still far from ideal for high-quality audio applications. When I initially put this build together, the idea was to rely on USB audio devices instead. In my setup, for example, I use either an Elektron Digitone or a Behringer Xenyx 302 USB mixer as the audio interface.
+
+The decision to leave out a DAC was intentional, to prioritize simplicity and interface usability, allowing for more encoders to be connected directly to the Pi's GPIO instead. Given that many modern devices support class-compliant USB audio in/out, this approach felt like a practical trade-off for a DIY groovebox.
+
+Adding a DAC is definitely possible and wouldn’t be particularly difficult, but it would require some PCB modifications. Specifically, the encoders would need to be moved to a separate controller IC and connected via I²C, rather than taking up direct GPIO pins on the Pi.
+
+**Next Steps: CM4-Based Design**
+
+The long-term goal is to transition from this prototype to a more compact and integrated version based on the Raspberry Pi Compute Module 4 (CM4). This would allow for a significant size reduction, potentially cutting the footprint by half, and offer more flexibility in hardware design.
+
+In this future version:
+- A built-in DAC would be included for higher-quality onboard audio.
+- A custom or existing CM4 carrier board would be required.
+- To free up GPIO for audio and other features, encoders would need to be driven by a GPIO expander (e.g., via I²C).
+
+This approach would make the system cleaner, more compact, and better suited for integration into a standalone unit, while improving audio quality and still maintaining good hands-on control.
 
 ### Material
 
