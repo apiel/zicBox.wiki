@@ -312,6 +312,22 @@ Work in progress
 **Data ID**:
 - `ALGO` return current algorithm
 
+## SynthKick23
+
+Synth engine to generate drum sounds using wavetables (copy of SynthDrum23 slighlty simpler but optimized).
+**Values**:
+- `WAVEFORM_TYPE` Select waveform type (wavetable, sine, triangle...).
+- `SHAPE` Morhp over the waveform shape.
+- `MACRO` Macro is arbitrary parameter depending of selected waveform type.
+- `PITCH` Modulate the pitch.
+- `DURATION` set the duration of the envelop.
+- `GAIN_CLIPPING` set the clipping level.
+- `HIGH_FREQ_BOOST` set the high boost level.
+- `OSC2` second oscillator.
+- `OSC2_FREQ` sets the base frequency of the percussive tone.
+- `LAYER2_CUTOFF` to set cutoff frequency and switch between low and high pass filter.
+- `LAYER2_RESONANCE` to set resonance.
+
 ## SynthMetalic
 
 Synth engine to generate metalic sounds.
