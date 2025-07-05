@@ -321,6 +321,7 @@ Synth engine to generate drum sounds using wavetables (copy of SynthDrum23 sligh
 - `MACRO` Macro is arbitrary parameter depending of selected waveform type.
 - `PITCH` Modulate the pitch.
 - `DURATION` set the duration of the envelop.
+- `AMP_MORPH` morph on the shape of the envelop of the amplitude.
 - `GAIN_CLIPPING` set the clipping level.
 - `HIGH_FREQ_BOOST` set the high boost level.
 - `OSC2` second oscillator.
