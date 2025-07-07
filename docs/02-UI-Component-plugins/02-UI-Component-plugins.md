@@ -360,8 +360,12 @@ Show a representation of a macro envelop (envelop with relative time and modulat
   cursorColor="#000000"
   // Set the color of the text.
   textColor="#000000"
+  // Set the color of the title.
+  titleColor="#000000"
   // Set the id of the encoder to change the envelop prarameters.
   encoders={[0, 1, 2, 3]}
+  // Set title to be displayed on bttom of the envelop.
+  title="Macro Envelop"
 />
 ```
                 
