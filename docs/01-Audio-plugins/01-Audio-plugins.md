@@ -328,6 +328,8 @@ Synth engine to generate drum sounds using wavetables (copy of SynthDrum23 sligh
 - `OSC2_FREQ` sets the base frequency of the percussive tone.
 - `LAYER2_CUTOFF` to set cutoff frequency and switch between low and high pass filter.
 - `LAYER2_RESONANCE` to set resonance.
+- `LAYER2_AMP_MORPH` morph on the shape of the envelop of the amplitude from the second layer.
+- `LAYER2_DURATION` set the duration of the second layer.
 
 ## SynthMetalic
 
