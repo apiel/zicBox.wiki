@@ -330,6 +330,10 @@ Synth engine to generate drum sounds using wavetables (copy of SynthDrum23 sligh
 - `LAYER2_RESONANCE` to set resonance.
 - `LAYER2_AMP_MORPH` morph on the shape of the envelop of the amplitude from the second layer.
 - `LAYER2_DURATION` set the duration of the second layer.
+- `DRIVE` to set distortion drive.
+- `COMPRESS` to set distortion compression.
+- `BASS` to set bass boost.
+- `WAVESHAPE` to set waveshape.
 
 ## SynthMetalic
 
