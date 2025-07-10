@@ -322,6 +322,8 @@ Synth engine to generate drum sounds using wavetables (copy of SynthDrum23 sligh
 - `PITCH` Modulate the pitch.
 - `DURATION` set the duration of the envelop.
 - `AMP_MORPH` morph on the shape of the envelop of the amplitude.
+- `CUTOFF` to set cutoff frequency and switch between low and high pass filter.
+- `RESONANCE` to set resonance.
 - `GAIN_CLIPPING` set the clipping level.
 - `HIGH_FREQ_BOOST` set the high boost level.
 - `OSC2` second oscillator.
