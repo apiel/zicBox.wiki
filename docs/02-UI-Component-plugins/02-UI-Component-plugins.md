@@ -440,6 +440,29 @@ The little green dot are the current playing positions of the sample.
 ```
                 
 
+## SequencerCard
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/sequencerCard.png" />
+
+```tsx
+<Sequencer
+  // The audio plugin sequencer.
+  // The data id to get steps from audio plugin sequencer.
+  stepsDataId="STEPS"
+  // The number of steps per row.
+  stepPerRow={8}
+  // The maximum number of steps.
+  maxSteps={64}
+  // The background color of the text.
+  bgColor="#000000"
+  // Color of the active step.
+  activeStepColor="#000000"
+  // Color of the step background.
+  stepBackground="#000000"
+/>
+```
+                
+
 ## Sequencer
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/sequencer.png" />
