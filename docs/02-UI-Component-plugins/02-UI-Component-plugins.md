@@ -449,6 +449,8 @@ The little green dot are the current playing positions of the sample.
   // The audio plugin sequencer.
   // The data id to get steps from audio plugin sequencer.
   stepsDataId="STEPS"
+  // The data id to get steps count from audio plugin sequencer.
+  stepCountDataId="STEP_COUNT"
   // The number of steps per row.
   stepPerRow={8}
   // The maximum number of steps.
@@ -459,6 +461,8 @@ The little green dot are the current playing positions of the sample.
   activeStepColor="#000000"
   // Color of the step background.
   stepBackground="#000000"
+  // Color of the inactive step.
+  inactiveStepColor="#000000"
 />
 ```
                 
