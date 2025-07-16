@@ -463,6 +463,14 @@ The little green dot are the current playing positions of the sample.
   stepBackground="#000000"
   // Color of the inactive step.
   inactiveStepColor="#000000"
+  // Color of the selected step.
+  stepSelectedColor="#000000"
+  // Color of the rows selection.
+  rowsSelectionColor="#000000"
+  // Set how many rows are selected, for example to show which rows are currently displayed on the keypad grid.
+  rowsSelection={2}
+  // Set context id shared between components to show selected step, must be different than 0.
+  contextId={10}
 />
 ```
                 
