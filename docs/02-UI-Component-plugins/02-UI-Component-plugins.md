@@ -543,8 +543,8 @@ Sequencer components to draw the sequencer interface.
   labelColor="#FFFFFF"
   // The color of the value.
   valueColor="#FFFFFF"
-  // The color of the unit.
-  unitColor="#FFFFFF"
+  // Set the color of the bar.
+  barColor="#FF0000"
   // Set context id shared between components to show selected step, must be different than 0.
   contextId={10}
   // The font of the value. Default is null.
@@ -553,6 +553,7 @@ Sequencer components to draw the sequencer interface.
   fontLabel="PoppinsLight_8"
   // The encoder id that will interract with this component.
   encoderId={0}
+  // Type: "STEP_SELECTION", "STEP_TOGGLE"
 />
 ```
                 
