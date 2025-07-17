@@ -20,6 +20,7 @@
  - [SeqProgressBarComponent](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#seqprogressbarcomponent)
  - [SequencerCard](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#sequencercard)
  - [Sequencer](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#sequencer)
+ - [SequencerValue](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#sequencervalue)
  - [StepEditSample](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#stepeditsample)
  - [Text](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#text)
  - [Value](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#value)

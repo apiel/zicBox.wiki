@@ -524,6 +524,39 @@ Sequencer components to draw the sequencer interface.
 ```
                 
 
+## SequencerValue
+
+<img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/SequencerValue.png" />
+
+```tsx
+<Sequencer
+  // The audio plugin sequencer.
+  // The data id to get steps from audio plugin sequencer.
+  stepsDataId="STEPS"
+  // The data id to get steps count from audio plugin sequencer.
+  stepCountDataId="STEP_COUNT"
+  // The maximum number of steps.
+  maxSteps={64}
+  // The background color of the text.
+  bgColor="#000000"
+  // The color of the text.
+  labelColor="#FFFFFF"
+  // The color of the value.
+  valueColor="#FFFFFF"
+  // The color of the unit.
+  unitColor="#FFFFFF"
+  // Set context id shared between components to show selected step, must be different than 0.
+  contextId={10}
+  // The font of the value. Default is null.
+  fontValue="PoppinsLight_8"
+  // The font of the label. Default is null.
+  fontLabel="PoppinsLight_8"
+  // The encoder id that will interract with this component.
+  encoderId={0}
+/>
+```
+                
+
 ## StepEditSample
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/stepEditSample.png" />
