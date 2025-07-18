@@ -226,6 +226,7 @@ Sequencer audio module can be used to sequence another audio plugin on 32 steps.
     Play/Stop will answer to global event. However, you may want to the sequencer to not listen to those events or to only start to play on the next sequence iteration.
 **Config**:
 - `"target": "pluginName"` the plugin to send notes to
+- `"stepCount": 32` set the number of steps
 **Data ID**:
 - `STEPS` return steps
 - `STEP_COUNTER` return current played step
