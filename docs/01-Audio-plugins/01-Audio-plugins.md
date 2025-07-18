@@ -227,14 +227,6 @@ Sequencer audio module can be used to sequence another audio plugin on 32 steps.
 **Config**:
 - `"target": "pluginName"` the plugin to send notes to
 - `"stepCount": 32` set the number of steps
-**Data ID**:
-- `STEPS` return steps
-- `STEP_COUNTER` return current played step
-- `IS_PLAYING` return is playing
-- `CLOCK_COUNTER` return clock counter
-- `GET_STEP` get step by index
-- `STEP_COUNT` return step count
-- `STEP_TOGGLE` toggle selected step
 
 ## SerializeTrack
 
