@@ -29,6 +29,7 @@
  - [SynthKick23](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthkick23)
  - [SynthMetalic](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthmetalic)
  - [SynthMonoSample](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthmonosample)
+ - [SynthMultiDrum](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthmultidrum)
  - [SynthSample](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthsample)
  - [SynthWavetable](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthwavetable)
  - [TapeRecording](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#taperecording)
