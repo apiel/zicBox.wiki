@@ -586,6 +586,12 @@ StepEditSample component is used to edit a step value for samples.
 ```
                 
 
+  audioPlugin="audio_plugin_name"
+  param="parameter_name"
+  labelSize={6}
+  bgColor="#000000"
+  labelColor="#FF0000"
+
 ## Text
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/text.png" />
