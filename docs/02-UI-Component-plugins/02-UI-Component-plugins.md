@@ -559,6 +559,7 @@ Sequencer components to draw the sequencer interface.
   // The encoder id that will interract with this component.
   encoderId={0}
   // Type: "STEP_SELECTION", "STEP_TOGGLE", "STEP_NOTE", "STEP_VELOCITY", "STEP_CONDITION", "STEP_LENGTH"
+  // Select step using as well the length, meaning the step will be selected not only from his starting position but also any following steps covered by his length.
 />
 ```
                 
