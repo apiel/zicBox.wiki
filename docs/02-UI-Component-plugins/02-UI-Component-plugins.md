@@ -464,6 +464,8 @@ The little green dot are the current playing positions of the sample.
   bgColor="#000000"
   // Color of the active step.
   activeStepColor="#000000"
+  // Color of the step length.
+  stepLengthColor="#000000"
   // Color of the step background.
   stepBackground="#000000"
   // Color of the inactive step.
