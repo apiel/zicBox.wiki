@@ -1,5 +1,3 @@
-[--`FX_TYPE`-select-the-effect.](https://github.com/apiel/zicBox/wiki/--`FX_TYPE`-select-the-effect.)
-
 [01-Audio-plugins](https://github.com/apiel/zicBox/wiki/01-Audio-plugins)
 
 [02-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins)
