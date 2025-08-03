@@ -1,0 +1,3 @@
+- `FX_AMOUNT` set the effect amount.
+- `FX_TYPE2` select the effect.
+- `FX_AMOUNT2` set the effect amount.

@@ -1,5 +1,7 @@
 [Home: Getting started](https://github.com/apiel/zicBox/wiki)
 
+[--`FX_TYPE`-select-the-effect.](https://github.com/apiel/zicBox/wiki/--`FX_TYPE`-select-the-effect.)
+
 **01-Audio-plugins**
  - [AudioInputAlsa](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#audioinputalsa)
  - [AudioInputPulse](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#audioinputpulse)
