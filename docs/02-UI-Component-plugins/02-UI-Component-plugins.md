@@ -259,6 +259,32 @@ Keyboard components to display keyboard.
   selectionColor="#ffffff"
   // Set the color of the item background.
   itemBackground="#ffffff"
+  // The font
+  font="PoppinsLight_8"
+/>
+```
+                
+
+## Keyboard
+
+Keyboard components to display keyboard.
+
+```tsx
+<Keyboard
+  // The view to redirect once edit is finished.
+  redirectView="view_name"
+  // The audio plugin to send the input value.
+  audioPlugin="audio_plugin_name"
+  // The data id of the audio plugin where the input value will be sent.
+  dataId="data_id"
+  // Set the background color of the component.
+  bgColor="#000000"
+  // Set the color of the text.
+  textColor="#ffffff"
+  // Set the color of the selection.
+  selectionColor="#ffffff"
+  // Set the color of the item background.
+  itemBackground="#ffffff"
 />
 ```
                 

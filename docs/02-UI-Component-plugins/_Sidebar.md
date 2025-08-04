@@ -12,6 +12,7 @@
  - [HiddenContext](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#hiddencontext)
  - [HiddenValue](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#hiddenvalue)
  - [Keyboard](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#keyboard)
+ - [Keyboard](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#keyboard)
  - [KnobValue](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#knobvalue)
  - [List](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#list)
  - [Macro envelop](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#macro-envelop)
