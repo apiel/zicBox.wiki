@@ -259,6 +259,8 @@ Keyboard components to display keyboard.
   selectionColor="#ffffff"
   // Set the color of the item background.
   itemBackground="#ffffff"
+  // Set context id shared to define the shift.
+  shiftContextId={10}
   // The font
   font="PoppinsLight_8"
 />
