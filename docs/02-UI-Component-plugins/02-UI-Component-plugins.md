@@ -255,14 +255,16 @@ Keyboard components to display keyboard.
   bgColor="#000000"
   // Set the color of the text.
   textColor="#ffffff"
-  // Set the color of the selection.
-  selectionColor="#ffffff"
   // Set the color of the item background.
   itemBackground="#ffffff"
   // Set context id shared to define the shift.
   shiftContextId={10}
   // The font
   font="PoppinsLight_8"
+  // Keys labels
+  keyLabels={["a", "b", "c", ...]}
+  // Keys labels shifted
+  keyLabelsShifted={["A", "B", "C", ...]}
 />
 ```
                 
