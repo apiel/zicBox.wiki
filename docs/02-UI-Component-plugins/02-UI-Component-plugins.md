@@ -70,22 +70,18 @@ Clips components to draw a rectangle.
 
 ```tsx
 <Clips
-  // The group to change clips for all tracks.
-  groupAll={10}
   // The background color of the text.
   bgColor="#000000"
-  // Selection forground color.
-  selectionColor="#ffffff"
   // The color of the text
   textColor="#ffffff"
-  // The identifier color of the component...
+  // The color of the text
+  playColor="#ffffff"
+  // The color of the text
+  playNextColor="#ffffff"
+  // The color of the text
   color="#ffffff"
-  // Show rectangle around selected clip.
-  showSelectionRect={true}
   // The number of visible clips
   visibleCount={10}
-  // Id of the encoder to use in order to change selected row.
-  encoderId={0}
   // The sequencer audio plugin.
   sequencerPlugin="audio_plugin_name"
   // The audio plugin to get serialized data.
