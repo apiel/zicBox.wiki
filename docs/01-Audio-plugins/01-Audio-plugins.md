@@ -238,20 +238,6 @@ SerializeTrack plugin is used to serialize track on disk. It will scan all the p
 - `"workspaceFolder": "workspaces"` to set workspace folder. By default it is `data/workspaces`.
 - `"maxVariation": 12` to set max variation. By default it is `12`.
 - `"saveBeforeChangingVariation": true` toggle to enable variation edit mode. If set to false variation will be read only. If set to true, every changes will be save before to switch to the next variation. Default is false`.
-**Data ID**:
-- `SET_FILENAME` set filename
-- `SERIALIZE` serialize
-- `HYDRATE` hydrate
-- `GET_VARIATION` get variation
-- `GET_VARIATION_PATH` get variation path
-- `SAVE_VARIATION` save variation
-- `LOAD_VARIATION` load variation
-- `LOAD_VARIATION_NEXT` load variation at the next sequencer loop
-- `DELETE_VARIATION` delete variation
-- `CREATE_WORKSPACE` create workspace
-- `LOAD_WORKSPACE` load workspace
-- `CURRENT_WORKSPACE` get current workspace
-- `DELETE_WORKSPACE` delete workspace
 
 ## SynthBass
 
