@@ -114,11 +114,6 @@ stages, feedback and routing (serial/parallel).
 A dual-filter "Sherman-like" filterbank: two multimode biquad filters, drives/clipping
 stages, feedback and routing (serial/parallel).
 
-## EffectFilterBank
-**Values**:
-- `CUTOFF` to set cutoff frequency and switch between low and high pass filter.
-- `RESONANCE` to set resonance.
-
 ## EffectFilterMultiMode
 
 EffectFilterMultiMode plugin is used to apply filter effect on audio buffer.
@@ -142,6 +137,15 @@ Cutoff frequency will switch from low pass filter to high pass filter when reach
 **Values**:
 - `CUTOFF` to set cutoff frequency and switch between low and high pass filter.
 - `RESONANCE` to set resonance.
+
+## EffectFilteredMultiFx
+**Values**:
+- `CUTOFF` to set cutoff frequency and switch between low and high pass filter.
+- `RESONANCE` to set resonance.
+- `FX_TYPE` select the effect.
+- `FX_AMOUNT` set the effect amount.
+- `FEEDBACK` to set feedback.
+- `MIX` set the effect mix vs the original signal.
 
 ## EffectGainVolume
 
