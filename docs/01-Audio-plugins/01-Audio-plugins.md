@@ -36,6 +36,8 @@ AudioSpectrogram plugin is used to keep track of audio buffer.
 **Data ID**:
 - `BUFFER` return a representation of the current audio track
 
+## EffectBandIsolatorFx
+
 ## EffectDelay
 
 EffectDelay plugin is used to apply delay or reverb effect on audio buffer.
@@ -108,14 +110,6 @@ A dual-filter "Sherman-like" filterbank: two multimode biquad filters, drives/cl
 stages, feedback and routing (serial/parallel).
 
 ## EffectFilterBank
-
-A dual-filter "Sherman-like" filterbank: two multimode biquad filters, drives/clipping
-stages, feedback and routing (serial/parallel).
-
-## EffectFilterBank
-
-A dual-filter "Sherman-like" filterbank: two multimode biquad filters, drives/clipping
-stages, feedback and routing (serial/parallel).
 **Values**:
 - `CUTOFF` to set cutoff frequency and switch between low and high pass filter.
 - `RESONANCE` to set resonance.
