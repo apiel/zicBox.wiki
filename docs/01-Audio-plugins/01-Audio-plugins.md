@@ -97,6 +97,11 @@ EffectFilter is a simple resonant filter.
 A dual-filter "Sherman-like" filterbank: two multimode biquad filters, drives/clipping
 stages, feedback and routing (serial/parallel).
 
+## EffectFilterBank
+
+A dual-filter "Sherman-like" filterbank: two multimode biquad filters, drives/clipping
+stages, feedback and routing (serial/parallel).
+
 ## EffectFilterMultiMode
 
 EffectFilterMultiMode plugin is used to apply filter effect on audio buffer.
