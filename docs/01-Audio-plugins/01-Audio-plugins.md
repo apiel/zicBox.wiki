@@ -37,6 +37,11 @@ AudioSpectrogram plugin is used to keep track of audio buffer.
 - `BUFFER` return a representation of the current audio track
 
 ## EffectBandIsolatorFx
+- `FREQ` set the center frequency of the effect.
+- `RANGE` set the range of the effect.
+- `FX_TYPE` select the effect.
+- `FX_AMOUNT` set the effect amount.
+- `MIX` set the effect mix vs the original signal.
 
 ## EffectDelay
 
