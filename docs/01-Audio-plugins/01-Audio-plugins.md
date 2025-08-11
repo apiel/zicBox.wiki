@@ -42,6 +42,7 @@ AudioSpectrogram plugin is used to keep track of audio buffer.
 - `FX_TYPE` select the effect.
 - `FX_AMOUNT` set the effect amount.
 - `MIX` set the effect mix vs the original signal.
+- `ENV_SENS` set the envelope sensitivity.
 
 ## EffectDelay
 
