@@ -12,6 +12,8 @@
  - [EffectFilter](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectfilter)
  - [EffectFilterBank](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectfilterbank)
  - [EffectFilterBank](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectfilterbank)
+ - [EffectFilterBank](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectfilterbank)
+ - [EffectFilterBank](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectfilterbank)
  - [EffectFilterMultiMode](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectfiltermultimode)
  - [EffectFilterMultiModeMix](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectfiltermultimodemix)
  - [EffectFilterMultiModeMoog](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectfiltermultimodemoog)
