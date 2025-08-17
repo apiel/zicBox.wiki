@@ -74,6 +74,7 @@ Clips components to draw a rectangle.
   bgColor="#000000"
   // The color of the text
   textColor="#ffffff"
+  // Add extra index base on the current index and bank
   // The color of the text
   playColor="#ffffff"
   // The color of the text
