@@ -89,6 +89,8 @@ Clips components to draw a rectangle.
   sequencerPlugin="audio_plugin_name"
   // The audio plugin to get serialized data.
   serializerPlugin="audio_plugin_name"
+  // The view to redirect once variation saved or selected.
+  redirectView="view_name"
 />
 ```
                 
