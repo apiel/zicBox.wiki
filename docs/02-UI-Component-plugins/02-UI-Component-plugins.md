@@ -83,6 +83,7 @@ Clips components to draw a rectangle.
   color="#ffffff"
   // The number of visible clips
   visibleCount={10}
+  // Size of bank
   // Context id to trigger re-rendering if multiple instance of this component on the same view. (must be different to 0)
   // The sequencer audio plugin.
   sequencerPlugin="audio_plugin_name"
