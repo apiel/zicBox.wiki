@@ -736,6 +736,8 @@ Value component is used to display an audio plugin parameter value.
   color="#ffffff"
   // The color of the text
   labelColor="#ffffff"
+  // Color the active workspace badge.
+  badgeColor="#23a123"
 />
 ```
                 
