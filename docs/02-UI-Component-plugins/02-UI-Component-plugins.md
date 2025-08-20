@@ -719,6 +719,9 @@ Value component is used to display an audio plugin parameter value.
 ```
                 
 
+## WorkspaceKnob
+
+A knob to switch between workspaces
 
 ```tsx
 <Text
@@ -738,6 +741,11 @@ Value component is used to display an audio plugin parameter value.
   labelColor="#ffffff"
   // Color the active workspace badge.
   badgeColor="#23a123"
+  // The encoder id that will interract with this component.
+  encoderId={0}
+  // The audio plugin to get control on.
+  audioPlugin="audio_plugin_name"
+  currentWorkspaceDataId="CURRENT_WORKSPACE"
 />
 ```
                 

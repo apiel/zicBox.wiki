@@ -25,6 +25,7 @@
  - [StepEditSample](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#stepeditsample)
  - [Text](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#text)
  - [Value](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#value)
+ - [WorkspaceKnob](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#workspaceknob)
  - [Workspaces](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins#workspaces)
 
 [03-Controller-plugins](https://github.com/apiel/zicBox/wiki/03-Controller-plugins)
