@@ -719,6 +719,27 @@ Value component is used to display an audio plugin parameter value.
 ```
                 
 
+
+```tsx
+<Text
+  // The font size of the text.
+  fontSize={8}
+  // The font of the text. Default is null.
+  font="Sinclair_S"
+  // The font size of the text.
+  labelFontSize={8}
+  // The font of the text. Default is null.
+  labelFont="Sinclair_S"
+  // The background color of the text.
+  bgColor="#000000"
+  // The color of the text
+  color="#ffffff"
+  // The color of the text
+  labelColor="#ffffff"
+/>
+```
+                
+
 ## Workspaces
 
 Workspaces components show the list of available workspaces.
