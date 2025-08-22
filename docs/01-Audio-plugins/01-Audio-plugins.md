@@ -241,6 +241,7 @@ Sequencer audio module can be used to sequence another audio plugin on 32 steps.
 - `DETUNE` detuning all playing step notes by semitones
 - `STATUS` set status: off, on, next. Default: off
     Play/Stop will answer to global event. However, you may want to the sequencer to not listen to those events or to only start to play on the next sequence iteration.
+- `NOTE_REPEAT` set note repeat mode: 1/32 bar, 1/16 bar, 1/8 bar, 1/4 bar, 1/2 bar, 1 bar
 **Config**:
 - `"target": "pluginName"` the plugin to send notes to
 - `"stepCount": 32` set the number of steps
