@@ -622,6 +622,7 @@ StepEditSample component is used to edit a step value for samples.
 
   audioPlugin="audio_plugin_name"
   param="parameter_name"
+  fontLabel="PoppinsLight_8"
   labelSize={6}
   bgColor="#000000"
   labelColor="#FF0000"
