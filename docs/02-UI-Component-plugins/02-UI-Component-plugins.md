@@ -509,6 +509,8 @@ The little green dot are the current playing positions of the sample.
   rowsSelection={2}
   // Set context id shared between components to show selected step, must be different than 0.
   contextId={10}
+  // The encoder id to scroll.
+  encoderId={0}
 />
 ```
                 
