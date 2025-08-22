@@ -366,6 +366,14 @@ SynthMonoSample is a very basic plugin to play sample.
 - `SAMPLE_BUFFER` return a representation of the current sample loaded in buffer
 - `SAMPLE_INDEX` return the current index of the playing sample
 
+## SynthMulti
+
+Synth engine to generate multiple kind of sounds.
+**Values**:
+- `ENGINE` select the drum engine.
+- `ATTACK` controls the duration of the envelope.
+- `RELEASE` controls the duration of the envelope.
+
 ## SynthMultiDrum
 
 Synth engine to generate multiple kind of drum sounds.
