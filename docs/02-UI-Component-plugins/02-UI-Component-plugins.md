@@ -674,10 +674,8 @@ Value component is used to display an audio plugin parameter value.
   encoderId={0}
   // Override the label of the parameter.
   label="custom_label"
-  // Set how many digits after the decimal point (by default none.
-  floatPrecision={2}
-  // Use the string value instead of the floating point one (default: false).
-  useStringValue={true}
+  // Use the number value instead of string value (default: false).
+  useNumberValue={true}
   // Set the bar height (default: 2).
   barHeight={2}
   // Set the bar background height (default: 1).
