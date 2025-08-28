@@ -33,6 +33,7 @@
  - [SynthMonoSample](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthmonosample)
  - [SynthMulti](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthmulti)
  - [SynthMultiDrum](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthmultidrum)
+ - [SynthMultiSample](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthmultisample)
  - [SynthSample](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthsample)
  - [SynthWavetable](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#synthwavetable)
  - [TapeRecording](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#taperecording)
