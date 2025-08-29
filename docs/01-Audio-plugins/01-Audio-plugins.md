@@ -388,13 +388,7 @@ Synth engine to generate multiple kind of drum sounds.
 Multiple engines to play with samples.
 **Values**:
 - `ENGINE` select the drum engine.
-**Values**:
-- `START` set the start position of the sample
-- `END` set the end position of the sample
 - `BROWSER` to browse between samples to play.
-- `LOOP_POSITION` set the position of the sustain loop
-- `LOOP_LENGTH` set the length of the sustain loop
-- `LOOP_RELEASE` set a delay before the sustain loop ends when note off is triggered
 **Data ID**:
 - `SAMPLE_BUFFER` return a representation of the current sample loaded in buffer
 - `SAMPLE_INDEX` return the current index of the playing sample
