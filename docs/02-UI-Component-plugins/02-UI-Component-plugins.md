@@ -401,6 +401,16 @@ Show a representation of a macro envelop (envelop with relative time and modulat
 ```
                 
 
+
+```tsx
+<Rect
+  // The color of the rectangle.
+  color="#000000"
+  // The number of pixels to draw.
+/>
+```
+                
+
 ## Rect
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/rect.png" />
