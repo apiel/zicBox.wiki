@@ -5,7 +5,6 @@
 **01-Audio-plugins**
  - [AudioInputAlsa](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#audioinputalsa)
  - [AudioInputPulse](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#audioinputpulse)
- - [AudioOutputAlsa](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#audiooutputalsa)
  - [AudioOutputPulse](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#audiooutputpulse)
  - [AudioSpectrogram](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#audiospectrogram)
  - [EffectBandIsolatorFx](https://github.com/apiel/zicBox/wiki/01-Audio-plugins#effectbandisolatorfx)

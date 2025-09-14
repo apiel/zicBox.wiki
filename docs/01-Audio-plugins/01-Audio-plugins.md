@@ -16,13 +16,6 @@ AudioInputPulse plugin is used to read audio input from PulseAudio.
 **Value**:
 - `DEVICE: name` to set input device name. If not defined, default device will be used.
 
-## AudioOutputAlsa
-
-AudioOutputAlsa plugin is used to write audio output to ALSA.
-
-**Value**:
-- `DEVICE: name` to set output device name. If not defined, default device will be used.
-
 ## AudioOutputPulse
 
 AudioOutputPulse plugin is used to write audio output to PulseAudio.
