@@ -190,6 +190,9 @@ Mixer audio plugin is used to mix tracks together.
 - `Mixer4` is a 4-track mixer.
 - `Mixer8` is a 8-track mixer.
 - `Mixer12` is a 12-track mixer.
+**Config**:
+- `"trackStart": 7` to set track 7 as first track, then 8, 9, ...
+ - `"divider": 0.5` to set a custom divider. By default, divider equals 1 divided by the number of tracks.
 And input tracks start at 1, then 2, 3, ....
 **Value**:
 - `TRACK_1` to set volume on track 1, min = 0.0, max = 100.
@@ -198,9 +201,6 @@ And input tracks start at 1, then 2, 3, ....
 - `MUTE_1` to mute track 1, `0.0` to unmute, `1.0` to mute.
 - `MUTE_2` to mute track 2.
 - ...
-**Config**:
-- `"trackStart": 7` to set track 7 as first track, then 8, 9, ...
- - `"divider": 0.5` to set a custom divider. By default, divider equals 1 divided by the number of tracks.
 
 **Values**:
 - `STEP_VELOCITY` set selected step velocity
