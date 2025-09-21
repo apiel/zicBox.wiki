@@ -1,6 +1,10 @@
 [Home: Getting started](https://github.com/apiel/zicBox/wiki)
 
-[04-Hardware](https://github.com/apiel/zicBox/wiki/04-Hardware)
+[05-Hardware](https://github.com/apiel/zicBox/wiki/05-Hardware)
+
+[10-Zic-Grid](https://github.com/apiel/zicBox/wiki/10-Zic-Grid)
+
+[15-Zic-Pixel](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel)
 
 [30-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/30-UI-Component-plugins)
 
