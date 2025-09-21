@@ -1,7 +1,5 @@
 [Home: Getting started](https://github.com/apiel/zicBox/wiki)
 
-[03-Controller-plugins](https://github.com/apiel/zicBox/wiki/03-Controller-plugins)
-
 **04-Hardware**
  - [PCB](https://github.com/apiel/zicBox/wiki/04-Hardware#pcb)
  - [Audio DAC](https://github.com/apiel/zicBox/wiki/04-Hardware#audio-dac)
