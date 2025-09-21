@@ -1,12 +1,10 @@
 [Home: Getting started](https://github.com/apiel/zicBox/wiki)
 
-[01-Audio-plugins](https://github.com/apiel/zicBox/wiki/01-Audio-plugins)
-
-[02-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/02-UI-Component-plugins)
-
 [03-Controller-plugins](https://github.com/apiel/zicBox/wiki/03-Controller-plugins)
 
 [04-Hardware](https://github.com/apiel/zicBox/wiki/04-Hardware)
+
+[30-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/30-UI-Component-plugins)
 
 **40-Contribute-to-zicBox**
  - [🎨 3D Enclosure Design](https://github.com/apiel/zicBox/wiki/40-Contribute-to-zicBox#🎨-3d-enclosure-design)
@@ -17,5 +15,3 @@
  - [🎥 Videos & Demos](https://github.com/apiel/zicBox/wiki/40-Contribute-to-zicBox#🎥-videos-&-demos)
 
 [70-Old-Prototypes](https://github.com/apiel/zicBox/wiki/70-Old-Prototypes)
-
-[90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
