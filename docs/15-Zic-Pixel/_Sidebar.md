@@ -7,6 +7,7 @@
 **15-Zic-Pixel**
  - [PCB](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel#pcb)
  - [Assembly](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel#assembly)
+ - [User Manual](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel#user-manual)
 
 [30-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/30-UI-Component-plugins)
 
