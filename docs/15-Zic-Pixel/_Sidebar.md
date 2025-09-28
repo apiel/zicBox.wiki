@@ -9,6 +9,8 @@
  - [Assembly](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel#assembly)
  - [User Manual](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel#user-manual)
 
+[20-Zic-Pico](https://github.com/apiel/zicBox/wiki/20-Zic-Pico)
+
 [30-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/30-UI-Component-plugins)
 
 [40-Contribute-to-zicBox](https://github.com/apiel/zicBox/wiki/40-Contribute-to-zicBox)
