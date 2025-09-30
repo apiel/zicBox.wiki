@@ -401,6 +401,15 @@ Show a representation of a macro envelop (envelop with relative time and modulat
 ```
                 
 
+## Keyboard Grid Component
+
+Configurable rows × cols button matrix that maps to notes in a given scale and octave.
+
+- Encoder 0: change scale
+- Encoder 1: change octave
+- Key press: noteOn
+- Key release: noteOff
+
 
 ```tsx
 <Rect
