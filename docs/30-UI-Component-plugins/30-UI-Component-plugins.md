@@ -184,6 +184,8 @@ Github components to authenticate users.
   font="Sinclair_S"
   // The font size of the text.
   fontSize={8}
+  // The encoder id that will interract with this component.
+  encoderId={0}
 />
 ```
                 
