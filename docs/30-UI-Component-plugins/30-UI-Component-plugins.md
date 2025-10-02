@@ -180,6 +180,8 @@ Github components to authenticate users.
   textColor="#000000"
   // The foreground color.
   foregroundColor="#000000"
+  // The scroll color.
+  scrollColor="#000000"
   // The font of the text. Default is null.
   font="Sinclair_S"
   // The font size of the text.
