@@ -168,6 +168,26 @@ Show FM algorithm and change them. The filled square are the carrier where audio
 ```
                 
 
+## GitHub
+
+Github components to authenticate users.
+
+```tsx
+<Rect
+  // The background color.
+  bgColor="#000000"
+  // The text color.
+  textColor="#000000"
+  // The foreground color.
+  foregroundColor="#000000"
+  // The font of the text. Default is null.
+  font="Sinclair_S"
+  // The font size of the text.
+  fontSize={8}
+/>
+```
+                
+
 ## GraphEncoderComponent
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/graphEncoder.png" />

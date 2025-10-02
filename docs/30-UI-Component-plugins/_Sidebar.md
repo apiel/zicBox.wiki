@@ -14,6 +14,7 @@
  - [Clips](https://github.com/apiel/zicBox/wiki/30-UI-Component-plugins#clips)
  - [Drum envelop](https://github.com/apiel/zicBox/wiki/30-UI-Component-plugins#drum-envelop)
  - [FmAlgo](https://github.com/apiel/zicBox/wiki/30-UI-Component-plugins#fmalgo)
+ - [GitHub](https://github.com/apiel/zicBox/wiki/30-UI-Component-plugins#github)
  - [GraphEncoderComponent](https://github.com/apiel/zicBox/wiki/30-UI-Component-plugins#graphencodercomponent)
  - [HiddenContext](https://github.com/apiel/zicBox/wiki/30-UI-Component-plugins#hiddencontext)
  - [HiddenValue](https://github.com/apiel/zicBox/wiki/30-UI-Component-plugins#hiddenvalue)
