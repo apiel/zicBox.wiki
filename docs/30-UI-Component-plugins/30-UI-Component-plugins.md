@@ -186,6 +186,8 @@ Github components to authenticate users.
   fontSize={8}
   // The encoder id that will interract with this component.
   encoderId={0}
+  // Set context id shared with other components to share the state.
+  contextId={10}
 />
 ```
                 
