@@ -805,8 +805,8 @@ Workspaces components show the list of available workspaces.
   // The audio plugin to load serialized data.
   audioPlugin="audio_plugin_name"
   currentWorkspaceDataId="CURRENT_WORKSPACE"
+  repositoryFolderDataId="REPOSITORY_FOLDER"
   refreshStateDataId="CREATE_WORKSPACE"
-  workspaceFolder="workspaces"
   // The background color of the text.
   bgColor="#000000"
   // Color the active workspace badge.
