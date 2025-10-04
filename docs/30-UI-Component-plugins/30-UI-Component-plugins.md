@@ -182,6 +182,8 @@ Github components to authenticate users.
   foregroundColor="#000000"
   // The scroll color.
   scrollColor="#000000"
+  // The active color.
+  activeColor="#000000"
   // The font of the text. Default is null.
   font="Sinclair_S"
   // The font size of the text.
@@ -190,6 +192,7 @@ Github components to authenticate users.
   encoderId={0}
   // Set context id shared with other components to share the state.
   contextId={10}
+  // Name of the default locale repo.
 />
 ```
                 
