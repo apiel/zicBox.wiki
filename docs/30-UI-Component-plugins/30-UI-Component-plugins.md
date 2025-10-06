@@ -695,10 +695,10 @@ Text component is used to display text.
   centered={true}
   // If true, the text will be right aligned. Default is false.
   right={true}
-  // The font size of the text.
-  fontSize={8}
   // The font of the text. Default is null.
   font="Sinclair_S"
+  // The font size of the text.
+  fontSize={8}
   // The font height of the text. Default is 0.
   fontHeight={0}
   // The background color of the text.
