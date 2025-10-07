@@ -228,6 +228,7 @@ Show a representation of data points and provide a way to control them.
   values={["LEVEL", "VOLUME"]}
   // If true, the data is an array. Default is false.
   isArrayData={false}
+  // If true, the data is inverted. Default is false.
 />
 ```
                 
