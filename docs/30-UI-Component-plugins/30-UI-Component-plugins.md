@@ -233,6 +233,19 @@ Show a representation of data points and provide a way to control them.
 ```
                 
 
+## GraphValueComponent
+
+```tsx
+<GraphEncoder
+  // The audio plugin to get control on.
+  audioPlugin="audio_plugin_name"
+  // The audio plugin key parameter to get control on.
+  param="parameter_name"
+  // If true, the data is inverted. Default is false.
+/>
+```
+                
+
 ## HiddenContext
 
 Hidden context component is used to change a context without to have a specific UI for it.

@@ -17,6 +17,7 @@
  - [Repo](https://github.com/apiel/zicBox/wiki/30-UI-Component-plugins#repo)
  - [GitHub](https://github.com/apiel/zicBox/wiki/30-UI-Component-plugins#github)
  - [GraphEncoderComponent](https://github.com/apiel/zicBox/wiki/30-UI-Component-plugins#graphencodercomponent)
+ - [GraphValueComponent](https://github.com/apiel/zicBox/wiki/30-UI-Component-plugins#graphvaluecomponent)
  - [HiddenContext](https://github.com/apiel/zicBox/wiki/30-UI-Component-plugins#hiddencontext)
  - [HiddenValue](https://github.com/apiel/zicBox/wiki/30-UI-Component-plugins#hiddenvalue)
  - [Keyboard](https://github.com/apiel/zicBox/wiki/30-UI-Component-plugins#keyboard)
