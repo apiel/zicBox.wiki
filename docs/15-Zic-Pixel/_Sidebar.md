@@ -6,9 +6,8 @@
 
 **15-Zic-Pixel**
  - [🔸 Track Layout](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel#🔸-track-layout)
- - [🥁 Drum Engines (`SynthMultiDrum`)](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel#🥁-drum-engines-(`synthmultidrum`))
+ - [🥁 Multi Engines](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel#🥁-multi-engines)
  - [🎚️ Sample Engines (`SynthMultiSample`)](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel#🎚️-sample-engines-(`synthmultisample`))
- - [🎹 Synth Engines (`SynthMulti`)](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel#🎹-synth-engines-(`synthmulti`))
  - [⚡ Summary](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel#⚡-summary)
  - [BOM](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel#bom)
  - [PCB](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel#pcb)
