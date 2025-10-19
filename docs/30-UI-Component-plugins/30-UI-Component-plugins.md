@@ -467,6 +467,8 @@ Configurable rows × cols button matrix that maps to notes in a given scale and 
 ```
                 
 
+  audioPlugin="audio_plugin_name"
+
 ## Rect
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/rect.png" />
