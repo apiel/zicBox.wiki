@@ -512,6 +512,8 @@ The little green dot are the current playing positions of the sample.
 ```
                 
 
+  audioPlugin="audio_plugin_name"
+
 ## SeqProgressBarComponent
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/seqProgressBar.png" />
