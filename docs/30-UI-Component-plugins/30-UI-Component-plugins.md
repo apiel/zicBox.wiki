@@ -468,6 +468,7 @@ Configurable rows × cols button matrix that maps to notes in a given scale and 
                 
 
   audioPlugin="audio_plugin_name"
+  scrollColor="#000000"
 
 ## Rect
 
