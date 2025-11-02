@@ -1,7 +1,5 @@
 [Home: Getting started](https://github.com/apiel/zicBox/wiki)
 
-[--//-Additional-extended-API-for-driving-test-features-///](https://github.com/apiel/zicBox/wiki/--//-Additional-extended-API-for-driving-test-features-///)
-
 [05-Hardware](https://github.com/apiel/zicBox/wiki/05-Hardware)
 
 **10-Zic-Grid**
@@ -17,9 +15,3 @@
 [40-Contribute-to-zicBox](https://github.com/apiel/zicBox/wiki/40-Contribute-to-zicBox)
 
 [70-Old-Prototypes](https://github.com/apiel/zicBox/wiki/70-Old-Prototypes)
-
-[littlefs](https://github.com/apiel/zicBox/wiki/littlefs)
-
-[LittleFS-for-ESP-IDF.](https://github.com/apiel/zicBox/wiki/LittleFS-for-ESP-IDF.)
-
-[This-example-is-based-on-[wreyford's](https://github.com/wreyford/demo_esp_littlefs)-demo-project.](https://github.com/apiel/zicBox/wiki/This-example-is-based-on-[wreyford's](https://github.com/wreyford/demo_esp_littlefs)-demo-project.)
