@@ -6,6 +6,8 @@
 
 [15-Zic-Pixel](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel)
 
+[30-Build-Your-Own-Design](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design)
+
 **50-UI-Component-plugins**
  - [Icons](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#icons)
  - [AdsrComponent](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#adsrcomponent)

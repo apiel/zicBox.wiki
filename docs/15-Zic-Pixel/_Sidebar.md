@@ -15,6 +15,8 @@
  - [3D model](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel#3d-model)
  - [User Manual](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel#user-manual)
 
+[30-Build-Your-Own-Design](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design)
+
 [50-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins)
 
 [60-Contribute-to-zicBox](https://github.com/apiel/zicBox/wiki/60-Contribute-to-zicBox)
