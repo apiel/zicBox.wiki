@@ -4,8 +4,8 @@
 
 [15-Zic-Pixel](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel)
 
-[30-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/30-UI-Component-plugins)
+[50-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins)
 
-[40-Contribute-to-zicBox](https://github.com/apiel/zicBox/wiki/40-Contribute-to-zicBox)
+[60-Contribute-to-zicBox](https://github.com/apiel/zicBox/wiki/60-Contribute-to-zicBox)
 
 [70-Old-Prototypes](https://github.com/apiel/zicBox/wiki/70-Old-Prototypes)
