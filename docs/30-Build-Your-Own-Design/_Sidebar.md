@@ -11,6 +11,7 @@
  - [🖼️ Displays & Rendering](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#🖼️-displays-&-rendering)
  - [🧩 Framework Architecture](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#🧩-framework-architecture)
  - [🧱 UI & Audio Separation](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#🧱-ui-&-audio-separation)
+ - [🚀 Get Started](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#🚀-get-started)
 
 [50-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins)
 
