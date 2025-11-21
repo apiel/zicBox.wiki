@@ -728,6 +728,8 @@ Text component is used to display text.
 ```
                 
 
+  // Encoder to scroll left/right
+
 ## Value
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/value.png" />
