@@ -729,6 +729,7 @@ Text component is used to display text.
                 
 
   // Encoder to scroll left/right
+  fontLane="PoppinsLight_8"
 
 ## Value
 
