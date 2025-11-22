@@ -730,6 +730,11 @@ Text component is used to display text.
 
   // Encoder to scroll left/right
   fontLane="PoppinsLight_8"
+  // Set context id shared between components to show selected track, must be different than 0.
+  trackContextId={10}
+  // Set context id shared between components to show selected step, must be different than 0.
+  stepContextId={11}
+  // Default selected track
 
 ## Value
 
