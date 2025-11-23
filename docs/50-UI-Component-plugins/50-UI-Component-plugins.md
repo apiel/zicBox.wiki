@@ -736,6 +736,8 @@ Text component is used to display text.
   stepContextId={11}
   // Default selected track
   // Set context id shared between components to show selected step, must be different than 0.
+  // Set the min track number
+  // Set the max track number
 
 ## Value
 
