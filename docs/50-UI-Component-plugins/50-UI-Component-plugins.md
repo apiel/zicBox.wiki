@@ -728,6 +728,8 @@ Text component is used to display text.
 ```
                 
 
+  // The sequencer audio plugin.
+  // The engine audio plugin.
   // The timeline audio plugin.
   // Encoder to scroll left/right
   fontLane="PoppinsLight_8"
