@@ -728,6 +728,7 @@ Text component is used to display text.
 ```
                 
 
+  // The timeline audio plugin.
   // Encoder to scroll left/right
   fontLane="PoppinsLight_8"
   // Set context id shared between components to show selected track, must be different than 0.
