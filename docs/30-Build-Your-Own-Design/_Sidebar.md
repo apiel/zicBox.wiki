@@ -1,5 +1,7 @@
 [Home: Getting started](https://github.com/apiel/zicBox/wiki)
 
+[](https://github.com/apiel/zicBox/wiki/)
+
 [05-Hardware](https://github.com/apiel/zicBox/wiki/05-Hardware)
 
 [10-Zic-Grid](https://github.com/apiel/zicBox/wiki/10-Zic-Grid)
@@ -11,9 +13,7 @@
  - [Displays & Rendering](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#displays-&-rendering)
  - [Framework Architecture](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#framework-architecture)
  - [UI & Audio Separation](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#ui-&-audio-separation)
- - [Get Started](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#get-started)
-
-[31-WSL-Development-Environment](https://github.com/apiel/zicBox/wiki/31-WSL-Development-Environment)
+ - [Choose Your Own Approach](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#choose-your-own-approach)
 
 [50-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins)
 
