@@ -1,7 +1,5 @@
 [Home: Getting started](https://github.com/apiel/zicBox/wiki)
 
-[](https://github.com/apiel/zicBox/wiki/)
-
 **05-Hardware**
  - [PCB](https://github.com/apiel/zicBox/wiki/05-Hardware#pcb)
  - [Audio DAC](https://github.com/apiel/zicBox/wiki/05-Hardware#audio-dac)
@@ -11,6 +9,8 @@
 [15-Zic-Pixel](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel)
 
 [30-Build-Your-Own-Design](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design)
+
+[31-Get-Started-on-Ubuntu-and-WSL](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL)
 
 [50-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins)
 
