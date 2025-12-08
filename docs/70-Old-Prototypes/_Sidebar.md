@@ -8,6 +8,8 @@
 
 [30-Build-Your-Own-Design](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design)
 
+[31-WSL-Development-Environment](https://github.com/apiel/zicBox/wiki/31-WSL-Development-Environment)
+
 [50-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins)
 
 [60-Contribute-to-zicBox](https://github.com/apiel/zicBox/wiki/60-Contribute-to-zicBox)

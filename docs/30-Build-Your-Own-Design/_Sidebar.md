@@ -12,13 +12,8 @@
  - [Framework Architecture](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#framework-architecture)
  - [UI & Audio Separation](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#ui-&-audio-separation)
  - [Get Started](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#get-started)
- - [Prerequisites](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#prerequisites)
- - [WSL2 Setup](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#wsl2-setup)
- - [Building & Running Locally (x86)](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#building-&-running-locally-(x86))
- - [ARM64 Cross-Compilation (for Raspberry Pi)](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#arm64-cross-compilation-(for-raspberry-pi))
- - [Plugin Development Workflow](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#plugin-development-workflow)
- - [Troubleshooting](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#troubleshooting)
- - [Project Structure Reference](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#project-structure-reference)
+
+[31-WSL-Development-Environment](https://github.com/apiel/zicBox/wiki/31-WSL-Development-Environment)
 
 [50-UI-Component-plugins](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins)
 
