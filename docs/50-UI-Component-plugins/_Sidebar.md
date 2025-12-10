@@ -11,7 +11,6 @@
 [31-Get-Started-on-Ubuntu-and-WSL](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL)
 
 **50-UI-Component-plugins**
- - [Icons](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#icons)
  - [AdsrComponent](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#adsrcomponent)
  - [Clips](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#clips)
  - [Drum envelop](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#drum-envelop)

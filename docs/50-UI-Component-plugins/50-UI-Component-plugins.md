@@ -1,31 +1,5 @@
 
 
-## Icons
-
-List of icon used in plugin component:
-- `&icon::backspace`
-- `&icon::backspace::filled`
-- `&icon::play`
-- `&icon::play::filled`
-- `&icon::stop`
-- `&icon::stop::filled`
-- `&icon::pause`
-- `&icon::pause::filled`
-- `&icon::arrowUp`
-- `&icon::arrowUp::filled`
-- `&icon::arrowDown`
-- `&icon::arrowDown::filled`
-- `&icon::arrowLeft`
-- `&icon::arrowLeft::filled`
-- `&icon::arrowRight`
-- `&icon::arrowRight::filled`
-- `&icon::musicNote`
-- `&icon::musicNote::pixelated`
-- `&icon::tape`
-- `&icon::toggle`
-- `&icon::trash`
-- `&empty`
-
 
 Pixel Components
 
