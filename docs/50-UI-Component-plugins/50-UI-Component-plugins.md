@@ -23,9 +23,7 @@ List of icon used in plugin component:
 - `&icon::musicNote::pixelated`
 - `&icon::tape`
 - `&icon::toggle`
-- `&icon::toggle::rect`
 - `&icon::trash`
-- `&icon::shutdown`
 - `&empty`
 
 
@@ -283,6 +281,26 @@ By default it will update the group number. If a plugin parameter is set, it wil
   encoderId={0}
   // Invert the encoder direction
   inverted={true}
+/>
+```
+                
+
+## Icon
+
+Icon component is used to display icons.
+
+```tsx
+<Icon
+  // The icon to display.
+  name="&icon::musicNote"
+  // If true, the text will be centered. Default is false.
+  centered={true}
+  // If true, the text will be right aligned. Default is false.
+  right={true}
+  // The background color of the text.
+  bgColor="#000000"
+  // The color of the text
+  color="#ffffff"
 />
 ```
                 
