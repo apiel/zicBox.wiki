@@ -720,6 +720,7 @@ Text component is used to display text.
   // The engine audio plugin.
   // The timeline audio plugin.
   // Encoder to scroll left/right
+  // Encoder to move clip
   fontLane="PoppinsLight_8"
   // Set context id shared between components to show selected track, must be different than 0.
   trackContextId={10}
