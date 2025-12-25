@@ -6,6 +6,8 @@
 
 [15-Zic-Pixel](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel)
 
+[20-Zic-XY](https://github.com/apiel/zicBox/wiki/20-Zic-XY)
+
 **30-Build-Your-Own-Design**
  - [Supported Platforms](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#supported-platforms)
  - [Displays & Rendering](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#displays-&-rendering)

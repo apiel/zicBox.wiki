@@ -15,6 +15,8 @@
  - [3D model](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel#3d-model)
  - [User Manual](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel#user-manual)
 
+[20-Zic-XY](https://github.com/apiel/zicBox/wiki/20-Zic-XY)
+
 [30-Build-Your-Own-Design](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design)
 
 [31-Get-Started-on-Ubuntu-and-WSL](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL)
