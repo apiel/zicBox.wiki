@@ -36,6 +36,22 @@ Show a representation of the ADSR envdelop.
 ```
                 
 
+## Clip
+
+```tsx
+<Rect
+  // The background color.
+  bgColor="#000000"
+  // The color of the text
+  color="#ffffff"
+  // The font of the text. Default is null.
+  font="Sinclair_S"
+  // The font size of the text.
+  fontSize={8}
+/>
+```
+                
+
 ## Clips
 
 Clips components to draw a rectangle.
