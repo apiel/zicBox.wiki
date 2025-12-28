@@ -48,6 +48,12 @@ Show a representation of the ADSR envdelop.
   font="Sinclair_S"
   // The font size of the text.
   fontSize={8}
+  // The font of the text. Default is null.
+  smallFont="Sinclair_S"
+  // The font size of the text.
+  smallFontSize={8}
+  // The audio plugin to get serialized data.
+  serializerPlugin="audio_plugin_name"
 />
 ```
                 
