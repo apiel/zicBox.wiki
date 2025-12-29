@@ -55,6 +55,8 @@ Show a representation of the ADSR envdelop.
   // The audio plugin to get serialized data.
   serializerPlugin="audio_plugin_name"
   sequencerPlugin="audio_plugin_name"
+  // The encoder id that will interract with this component.
+  encoderId={0}
 />
 ```
                 
