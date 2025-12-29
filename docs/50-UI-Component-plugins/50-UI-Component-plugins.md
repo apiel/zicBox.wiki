@@ -54,6 +54,7 @@ Show a representation of the ADSR envdelop.
   smallFontSize={8}
   // The audio plugin to get serialized data.
   serializerPlugin="audio_plugin_name"
+  sequencerPlugin="audio_plugin_name"
 />
 ```
                 
