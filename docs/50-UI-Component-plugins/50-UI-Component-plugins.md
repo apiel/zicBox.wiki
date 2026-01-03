@@ -472,6 +472,16 @@ Configurable rows × cols button matrix that maps to notes in a given scale and 
 
 
 ```tsx
+<Pattern
+  // Sequencer audio plugin
+  // Background color
+  // Pattern (note) color
+/>
+```
+                
+
+
+```tsx
 <Rect
   // The color of the rectangle.
   color="#000000"
