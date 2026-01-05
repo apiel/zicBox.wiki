@@ -7,7 +7,12 @@
 [15-Zic-Pixel](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel)
 
 **20-Zic-XY**
-
+ - [🔸 Track Layout](https://github.com/apiel/zicBox/wiki/20-Zic-XY#🔸-track-layout)
+ - [🥁 Engines](https://github.com/apiel/zicBox/wiki/20-Zic-XY#🥁-engines)
+ - [🔧 Build & Installation](https://github.com/apiel/zicBox/wiki/20-Zic-XY#🔧-build-&-installation)
+ - [Assembly](https://github.com/apiel/zicBox/wiki/20-Zic-XY#assembly)
+ - [OS Installation Guide](https://github.com/apiel/zicBox/wiki/20-Zic-XY#os-installation-guide)
+ - [3d model and hardware discussion](https://github.com/apiel/zicBox/wiki/20-Zic-XY#3d-model-and-hardware-discussion)
 
 [30-Build-Your-Own-Design](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design)
 
