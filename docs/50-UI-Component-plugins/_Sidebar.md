@@ -16,6 +16,7 @@
  - [AdsrComponent](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#adsrcomponent)
  - [Clip](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#clip)
  - [Clips](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#clips)
+ - [Draw](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#draw)
  - [Drum envelop](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#drum-envelop)
  - [FmAlgo](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#fmalgo)
  - [Repo](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#repo)

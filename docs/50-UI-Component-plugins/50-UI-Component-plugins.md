@@ -92,6 +92,19 @@ Clips components to draw a rectangle.
 ```
                 
 
+## Draw
+
+Draw primitives on the view, like lines, ...
+
+```tsx
+<Lines
+  // The color of the rectangle.
+  color="#000000"
+  // The number of pixels to draw.
+/>
+```
+                
+
 ## Drum envelop
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/DrumEnvelop.png" />
