@@ -587,8 +587,8 @@ The little green dot are the current playing positions of the sample.
   // The audio plugin sequencer.
   // The data id to get steps from audio plugin sequencer.
   stepsDataId="STEPS"
-  // The data id to get step counter (current playing step) from audio plugin sequencer.
-  stepCounterDataId="STEP_COUNTER"
+  // The data id to get sequencer postion (current playing step) from audio plugin sequencer.
+  seqPositionDataId="SEQ_POSITION"
   // The data id to get is playing state from audio plugin sequencer.
   isPlayingDataId="IS_PLAYING"
   // Data id to register playing sequencer event callback.
