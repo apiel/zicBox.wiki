@@ -736,6 +736,28 @@ StepEditSample component is used to edit a step value for samples.
   bgColor="#000000"
   labelColor="#FF0000"
 
+## TextBox
+
+Multi lines text.
+
+```tsx
+<Text
+  // The text to display.
+  text="Hello World"
+  // The font of the text. Default is null.
+  font="Sinclair_S"
+  // The font size of the text.
+  fontSize={8}
+  // The font height of the text. Default is 0.
+  fontHeight={0}
+  // The background color of the text.
+  bgColor="#000000"
+  // The color of the text
+  color="#ffffff"
+/>
+```
+                
+
 ## Text
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/text.png" />

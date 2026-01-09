@@ -39,6 +39,7 @@
  - [Sequencer](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#sequencer)
  - [SequencerValue](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#sequencervalue)
  - [StepEditSample](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#stepeditsample)
+ - [TextBox](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#textbox)
  - [Text](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#text)
  - [Value](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#value)
  - [WorkspaceKnob](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#workspaceknob)
