@@ -754,6 +754,8 @@ Multi lines text.
   bgColor="#000000"
   // The color of the text
   color="#ffffff"
+  // The color of the text
+  color2="#ffffff"
 />
 ```
                 
