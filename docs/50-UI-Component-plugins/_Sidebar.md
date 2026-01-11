@@ -32,6 +32,7 @@
  - [List](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#list)
  - [Macro envelop](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#macro-envelop)
  - [Keyboard Grid Component](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#keyboard-grid-component)
+ - [Play](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#play)
  - [Rect](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#rect)
  - [Sample](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#sample)
  - [SeqProgressBarComponent](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#seqprogressbarcomponent)

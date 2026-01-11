@@ -503,6 +503,24 @@ Configurable rows × cols button matrix that maps to notes in a given scale and 
 ```
                 
 
+## Play
+
+Play components show the playing state.
+
+```tsx
+<Rect
+  // The color of the rectangle.
+  bgColor="#000000"
+  // The color of the icon.
+  color="#FFFFFF"
+  // The color of the play icon.
+  playColor="#00FF00"
+  // The color of the record icon.
+  recColor="#FF0000"
+/>
+```
+                
+
   audioPlugin="audio_plugin_name"
   scrollColor="#000000"
 
