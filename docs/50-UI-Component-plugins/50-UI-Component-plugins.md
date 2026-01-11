@@ -517,6 +517,8 @@ Play components show the playing state.
   playColor="#00FF00"
   // The color of the record icon.
   recColor="#FF0000"
+  // The mode of the component.
+  mode="DEFAULT"
 />
 ```
                 
