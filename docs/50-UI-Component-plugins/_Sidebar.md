@@ -42,6 +42,7 @@
  - [StepEditSample](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#stepeditsample)
  - [TextBox](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#textbox)
  - [Text](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#text)
+ - [Track](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#track)
  - [Value](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#value)
  - [WorkspaceKnob](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#workspaceknob)
  - [Workspaces](https://github.com/apiel/zicBox/wiki/50-UI-Component-plugins#workspaces)

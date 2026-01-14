@@ -823,6 +823,22 @@ Text component is used to display text.
   // Set the min track number
   // Set the max track number
 
+## Track
+
+```tsx
+<Rect
+  // The background color.
+  bgColor="#000000"
+  // The color of the text
+  color="#ffffff"
+  // The font size of the text.
+  iconSize={8}
+  // Sequencer plugin
+  sequencerPlugin="audio_plugin_name"
+/>
+```
+                
+
 ## Value
 
 <img src="https://raw.githubusercontent.com/apiel/zicBox/main/plugins/components/Pixel/value.png" />
