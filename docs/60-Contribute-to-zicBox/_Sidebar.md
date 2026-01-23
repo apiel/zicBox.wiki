@@ -23,3 +23,5 @@
  - [🎥 Videos & Demos](https://github.com/apiel/zicBox/wiki/60-Contribute-to-zicBox#🎥-videos-&-demos)
 
 [70-Old-Prototypes](https://github.com/apiel/zicBox/wiki/70-Old-Prototypes)
+
+[90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
