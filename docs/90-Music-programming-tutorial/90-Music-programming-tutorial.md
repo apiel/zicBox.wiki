@@ -712,8 +712,3 @@ int main() {
 ```
 
 You can create your own wavetable from scratch, but there are also plenty of ready-made options available online. For instance, [WaveEdit](https://synthtech.com/waveedit/) is a fantastic tool that allows you to design custom wavetables and provides access to a large library of shared wavetables created by the community. It's a great resource for both beginners and advanced users looking to explore or expand their wavetable collection.
-
-
-# 95 Eurorack tutorial
-
-Tuto to explain how to use RPi or MCU using 3.3v...
