@@ -21,3 +21,9 @@
 [90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
 
 **95-Eurorack-tutorial**
+ - [Why use an external DAC?](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial#why-use-an-external-dac?)
+ - [Hardware needed](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial#hardware-needed)
+ - [Wiring the DAC to the Raspberry Pi](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial#wiring-the-dac-to-the-raspberry-pi)
+ - [Enabling I2C on Raspberry Pi](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial#enabling-i2c-on-raspberry-pi)
+ - [Checking the DAC connection](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial#checking-the-dac-connection)
+ - [Connecting to Eurorack (Testing Only)](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial#connecting-to-eurorack-(testing-only))
