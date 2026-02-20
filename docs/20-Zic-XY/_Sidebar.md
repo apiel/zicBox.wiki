@@ -13,6 +13,7 @@
  - [Assembly](https://github.com/apiel/zicBox/wiki/20-Zic-XY#assembly)
  - [OS Installation Guide](https://github.com/apiel/zicBox/wiki/20-Zic-XY#os-installation-guide)
  - [3d model and hardware discussion](https://github.com/apiel/zicBox/wiki/20-Zic-XY#3d-model-and-hardware-discussion)
+ - [Assembly](https://github.com/apiel/zicBox/wiki/20-Zic-XY#assembly)
 
 [30-Build-Your-Own-Design](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design)
 
