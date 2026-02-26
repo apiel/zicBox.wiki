@@ -14,6 +14,8 @@
  - [3d model and hardware discussion](https://github.com/apiel/zicBox/wiki/20-Zic-XY#3d-model-and-hardware-discussion)
  - [Assembly](https://github.com/apiel/zicBox/wiki/20-Zic-XY#assembly)
 
+[25-Microcontroller](https://github.com/apiel/zicBox/wiki/25-Microcontroller)
+
 [30-Build-Your-Own-Design](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design)
 
 [31-Get-Started-on-Ubuntu-and-WSL](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL)

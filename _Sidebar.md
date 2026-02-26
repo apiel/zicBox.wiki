@@ -6,6 +6,8 @@
 
 [20-Zic-XY](https://github.com/apiel/zicBox/wiki/20-Zic-XY)
 
+[25-Microcontroller](https://github.com/apiel/zicBox/wiki/25-Microcontroller)
+
 [30-Build-Your-Own-Design](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design)
 
 [31-Get-Started-on-Ubuntu-and-WSL](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL)

@@ -8,6 +8,8 @@
 
 [20-Zic-XY](https://github.com/apiel/zicBox/wiki/20-Zic-XY)
 
+[25-Microcontroller](https://github.com/apiel/zicBox/wiki/25-Microcontroller)
+
 **30-Build-Your-Own-Design**
  - [Supported Platforms](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#supported-platforms)
  - [Displays & Rendering](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design#displays-&-rendering)
