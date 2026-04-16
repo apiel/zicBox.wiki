@@ -14,7 +14,9 @@
  - [3d model and hardware discussion](https://github.com/apiel/zicBox/wiki/20-Zic-XY#3d-model-and-hardware-discussion)
  - [Assembly](https://github.com/apiel/zicBox/wiki/20-Zic-XY#assembly)
 
-[25-Microcontroller](https://github.com/apiel/zicBox/wiki/25-Microcontroller)
+[22-Microcontroller](https://github.com/apiel/zicBox/wiki/22-Microcontroller)
+
+[23-Zic-23](https://github.com/apiel/zicBox/wiki/23-Zic-23)
 
 [30-Build-Your-Own-Design](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design)
 
@@ -29,5 +31,3 @@
 [90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
 
 [95-Eurorack-tutorial](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial)
-
-[Install:](https://github.com/apiel/zicBox/wiki/Install:)
