@@ -11,7 +11,7 @@
 [22-Microcontroller](https://github.com/apiel/zicBox/wiki/22-Microcontroller)
 
 **23-Zic-23**
-
+ - [How to try](https://github.com/apiel/zicBox/wiki/23-Zic-23#how-to-try)
 
 [30-Build-Your-Own-Design](https://github.com/apiel/zicBox/wiki/30-Build-Your-Own-Design)
 
