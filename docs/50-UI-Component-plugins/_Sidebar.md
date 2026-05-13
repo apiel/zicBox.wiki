@@ -58,3 +58,5 @@
 [90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
 
 [95-Eurorack-tutorial](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial)
+
+[Install:](https://github.com/apiel/zicBox/wiki/Install:)
