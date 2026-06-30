@@ -27,3 +27,6 @@
 [95-Eurorack-tutorial](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial)
 
 **Install:**
+
+
+[zicXYv2-Skill](https://github.com/apiel/zicBox/wiki/zicXYv2-Skill)

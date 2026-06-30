@@ -33,3 +33,5 @@
  - [Connecting to Eurorack (Testing Only)](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial#connecting-to-eurorack-(testing-only))
 
 [Install:](https://github.com/apiel/zicBox/wiki/Install:)
+
+[zicXYv2-Skill](https://github.com/apiel/zicBox/wiki/zicXYv2-Skill)
