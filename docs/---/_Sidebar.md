@@ -1,5 +1,17 @@
 [Home: Getting started](https://github.com/apiel/zicBox/wiki)
 
+**---**
+ - [Purpose](https://github.com/apiel/zicBox/wiki/---#purpose)
+ - [Target](https://github.com/apiel/zicBox/wiki/---#target)
+ - [Hardware](https://github.com/apiel/zicBox/wiki/---#hardware)
+ - [UI design principles](https://github.com/apiel/zicBox/wiki/---#ui-design-principles)
+ - [Audio priority](https://github.com/apiel/zicBox/wiki/---#audio-priority)
+ - [Desktop vs hardware behavior](https://github.com/apiel/zicBox/wiki/---#desktop-vs-hardware-behavior)
+ - [zicXYv2 structure notes](https://github.com/apiel/zicBox/wiki/---#zicxyv2-structure-notes)
+ - [Agent guidance](https://github.com/apiel/zicBox/wiki/---#agent-guidance)
+ - [Useful constraints](https://github.com/apiel/zicBox/wiki/---#useful-constraints)
+ - [Recommended behavior for this skill](https://github.com/apiel/zicBox/wiki/---#recommended-behavior-for-this-skill)
+
 [05-Hardware](https://github.com/apiel/zicBox/wiki/05-Hardware)
 
 [10-Zic-Grid](https://github.com/apiel/zicBox/wiki/10-Zic-Grid)
@@ -27,15 +39,3 @@
 [95-Eurorack-tutorial](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial)
 
 [Install:](https://github.com/apiel/zicBox/wiki/Install:)
-
-**zicXYv2-Skill**
- - [Purpose](https://github.com/apiel/zicBox/wiki/zicXYv2-Skill#purpose)
- - [Target](https://github.com/apiel/zicBox/wiki/zicXYv2-Skill#target)
- - [Hardware](https://github.com/apiel/zicBox/wiki/zicXYv2-Skill#hardware)
- - [UI design principles](https://github.com/apiel/zicBox/wiki/zicXYv2-Skill#ui-design-principles)
- - [Audio priority](https://github.com/apiel/zicBox/wiki/zicXYv2-Skill#audio-priority)
- - [Desktop vs hardware behavior](https://github.com/apiel/zicBox/wiki/zicXYv2-Skill#desktop-vs-hardware-behavior)
- - [zicXYv2 structure notes](https://github.com/apiel/zicBox/wiki/zicXYv2-Skill#zicxyv2-structure-notes)
- - [Agent guidance](https://github.com/apiel/zicBox/wiki/zicXYv2-Skill#agent-guidance)
- - [Useful constraints](https://github.com/apiel/zicBox/wiki/zicXYv2-Skill#useful-constraints)
- - [Recommended behavior for this skill](https://github.com/apiel/zicBox/wiki/zicXYv2-Skill#recommended-behavior-for-this-skill)

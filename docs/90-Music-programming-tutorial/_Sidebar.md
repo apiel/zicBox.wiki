@@ -1,5 +1,7 @@
 [Home: Getting started](https://github.com/apiel/zicBox/wiki)
 
+[---](https://github.com/apiel/zicBox/wiki/---)
+
 [05-Hardware](https://github.com/apiel/zicBox/wiki/05-Hardware)
 
 [10-Zic-Grid](https://github.com/apiel/zicBox/wiki/10-Zic-Grid)
@@ -36,5 +38,3 @@
 [95-Eurorack-tutorial](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial)
 
 [Install:](https://github.com/apiel/zicBox/wiki/Install:)
-
-[zicXYv2-Skill](https://github.com/apiel/zicBox/wiki/zicXYv2-Skill)
