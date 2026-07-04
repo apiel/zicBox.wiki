@@ -27,5 +27,3 @@
  - [Enabling I2C on Raspberry Pi](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial#enabling-i2c-on-raspberry-pi)
  - [Checking the DAC connection](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial#checking-the-dac-connection)
  - [Connecting to Eurorack (Testing Only)](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial#connecting-to-eurorack-(testing-only))
-
-[Install:](https://github.com/apiel/zicBox/wiki/Install:)
