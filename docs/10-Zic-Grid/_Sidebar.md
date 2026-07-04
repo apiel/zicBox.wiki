@@ -1,7 +1,5 @@
 [Home: Getting started](https://github.com/apiel/zicBox/wiki)
 
-[---](https://github.com/apiel/zicBox/wiki/---)
-
 [05-Hardware](https://github.com/apiel/zicBox/wiki/05-Hardware)
 
 **10-Zic-Grid**
