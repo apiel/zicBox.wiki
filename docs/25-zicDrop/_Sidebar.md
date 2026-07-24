@@ -13,6 +13,7 @@
 **25-zicDrop**
  - [Key Features](https://github.com/apiel/zicBox/wiki/25-zicDrop#key-features)
  - [Running desktop build locally](https://github.com/apiel/zicBox/wiki/25-zicDrop#running-desktop-build-locally)
+ - [Hardware Development](https://github.com/apiel/zicBox/wiki/25-zicDrop#hardware-development)
 
 [31-Get-Started-on-Ubuntu-and-WSL](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL)
 
