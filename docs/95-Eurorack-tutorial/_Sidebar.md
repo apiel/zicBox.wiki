@@ -8,13 +8,15 @@
 
 [20-Zic-XY](https://github.com/apiel/zicBox/wiki/20-Zic-XY)
 
-[22-Microcontroller](https://github.com/apiel/zicBox/wiki/22-Microcontroller)
-
 [23-Zic-23](https://github.com/apiel/zicBox/wiki/23-Zic-23)
+
+[25-zicDrop](https://github.com/apiel/zicBox/wiki/25-zicDrop)
 
 [31-Get-Started-on-Ubuntu-and-WSL](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL)
 
 [60-Contribute-to-zicBox](https://github.com/apiel/zicBox/wiki/60-Contribute-to-zicBox)
+
+[65-Microcontroller](https://github.com/apiel/zicBox/wiki/65-Microcontroller)
 
 [70-Old-Prototypes](https://github.com/apiel/zicBox/wiki/70-Old-Prototypes)
 
@@ -27,5 +29,3 @@
  - [Enabling I2C on Raspberry Pi](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial#enabling-i2c-on-raspberry-pi)
  - [Checking the DAC connection](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial#checking-the-dac-connection)
  - [Connecting to Eurorack (Testing Only)](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial#connecting-to-eurorack-(testing-only))
-
-[zicDrop](https://github.com/apiel/zicBox/wiki/zicDrop)
