@@ -6,6 +6,8 @@
 
 [15-Zic-Pixel](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel)
 
+[16-Zic-Pixel-Drift](https://github.com/apiel/zicBox/wiki/16-Zic-Pixel-Drift)
+
 **20-Zic-XY**
  - [Key Features](https://github.com/apiel/zicBox/wiki/20-Zic-XY#key-features)
  - [Build & Installation](https://github.com/apiel/zicBox/wiki/20-Zic-XY#build-&-installation)

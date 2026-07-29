@@ -10,6 +10,8 @@
 
 [15-Zic-Pixel](https://github.com/apiel/zicBox/wiki/15-Zic-Pixel)
 
+[16-Zic-Pixel-Drift](https://github.com/apiel/zicBox/wiki/16-Zic-Pixel-Drift)
+
 [20-Zic-XY](https://github.com/apiel/zicBox/wiki/20-Zic-XY)
 
 [23-Zic-23](https://github.com/apiel/zicBox/wiki/23-Zic-23)
