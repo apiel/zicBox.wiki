@@ -14,6 +14,10 @@
   // Default voice count implementation (1 voice = monophonic).
   // Query playhead position for specified voice index.
   // Default playhead implementation (-1.0f = inactive).
+  // Query Wavetable pointer from subclass implementation (nullptr by default).
+  // Default getWavetable implementation (returns nullptr).
+  // Query Wavetable morph position from subclass implementation (0.0f by default).
+  // Default getWavetableMorph implementation.
   // Set XY pad coordinates in subclass implementation.
   // Default setXY implementation.
   // Query XY pad coordinates from subclass implementation.
