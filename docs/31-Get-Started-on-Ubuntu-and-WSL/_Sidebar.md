@@ -22,6 +22,8 @@
  - [ARM64 Cross-Compilation (for Raspberry Pi)](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL#arm64-cross-compilation-(for-raspberry-pi))
  - [Troubleshooting](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL#troubleshooting)
 
+[60-Contribute-to-zicBox](https://github.com/apiel/zicBox/wiki/60-Contribute-to-zicBox)
+
 [65-Microcontroller](https://github.com/apiel/zicBox/wiki/65-Microcontroller)
 
 [70-Old-Prototypes](https://github.com/apiel/zicBox/wiki/70-Old-Prototypes)

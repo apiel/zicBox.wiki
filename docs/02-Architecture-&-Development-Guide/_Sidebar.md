@@ -7,12 +7,6 @@
  - [4. Audio Sequencer & Data Layer](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#4.-audio-sequencer-&-data-layer)
  - [5. Building Projects with AI Agents (`.agents/skills/`)](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#5.-building-projects-with-ai-agents-(`.agents/skills/`))
  - [6. Canonical Application Directory Layout](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#6.-canonical-application-directory-layout)
- - [🎨 3D Enclosure Design](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#🎨-3d-enclosure-design)
- - [🔌 PCB Design Improvements](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#🔌-pcb-design-improvements)
- - [👨‍💻 Software Development](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#👨‍💻-software-development)
- - [📚 Documentation](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#📚-documentation)
- - [🔍 Testing & Presets](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#🔍-testing-&-presets)
- - [🎥 Videos & Demos](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#🎥-videos-&-demos)
 
 [05-Hardware](https://github.com/apiel/zicBox/wiki/05-Hardware)
 
@@ -29,6 +23,8 @@
 [25-zicDrop](https://github.com/apiel/zicBox/wiki/25-zicDrop)
 
 [31-Get-Started-on-Ubuntu-and-WSL](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL)
+
+[60-Contribute-to-zicBox](https://github.com/apiel/zicBox/wiki/60-Contribute-to-zicBox)
 
 [65-Microcontroller](https://github.com/apiel/zicBox/wiki/65-Microcontroller)
 
