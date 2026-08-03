@@ -1,5 +1,7 @@
 [Home: Getting started](https://github.com/apiel/zicBox/wiki)
 
+[02-Architecture-&-Development-Guide](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide)
+
 [05-Hardware](https://github.com/apiel/zicBox/wiki/05-Hardware)
 
 [10-Zic-Grid](https://github.com/apiel/zicBox/wiki/10-Zic-Grid)
@@ -19,8 +21,6 @@
  - [Project Structure Reference](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL#project-structure-reference)
  - [ARM64 Cross-Compilation (for Raspberry Pi)](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL#arm64-cross-compilation-(for-raspberry-pi))
  - [Troubleshooting](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL#troubleshooting)
-
-[60-Contribute-to-zicBox](https://github.com/apiel/zicBox/wiki/60-Contribute-to-zicBox)
 
 [65-Microcontroller](https://github.com/apiel/zicBox/wiki/65-Microcontroller)
 
