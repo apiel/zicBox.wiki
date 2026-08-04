@@ -1,12 +1,18 @@
 [Home: Getting started](https://github.com/apiel/zicBox/wiki)
 
 **02-Architecture-&-Development-Guide**
- - [1. Core System Architecture](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#1.-core-system-architecture)
- - [2. Firmware & Application Architecture](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#2.-firmware-&-application-architecture)
- - [3. Audio Engine Framework](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#3.-audio-engine-framework)
- - [4. Audio Sequencer & Data Layer](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#4.-audio-sequencer-&-data-layer)
- - [5. Building Projects with AI Agents (`.agents/skills/`)](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#5.-building-projects-with-ai-agents-(`.agents/skills/`))
- - [6. Canonical Application Directory Layout](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#6.-canonical-application-directory-layout)
+ - [Architecture Overview](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#architecture-overview)
+ - [Runtime Layer](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#runtime-layer)
+ - [Threading Model](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#threading-model)
+ - [Multi-Core Audio Rendering](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#multi-core-audio-rendering)
+ - [Audio Engines](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#audio-engines)
+ - [Engine Parameters](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#engine-parameters)
+ - [Sequencer](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#sequencer)
+ - [Typical Application Flow](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#typical-application-flow)
+ - [Typical Project Layout](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#typical-project-layout)
+ - [Desktop-First Development](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#desktop-first-development)
+ - [AI Coding Assistant Support](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#ai-coding-assistant-support)
+ - [Design Principles](https://github.com/apiel/zicBox/wiki/02-Architecture-&-Development-Guide#design-principles)
 
 [05-Hardware](https://github.com/apiel/zicBox/wiki/05-Hardware)
 
