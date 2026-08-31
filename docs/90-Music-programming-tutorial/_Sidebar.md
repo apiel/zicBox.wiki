@@ -36,3 +36,5 @@
  - [Wavetable](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#wavetable)
 
 [95-Eurorack-tutorial](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial)
+
+[zicPixMini---Eurorack-Groovebox-Module](https://github.com/apiel/zicBox/wiki/zicPixMini---Eurorack-Groovebox-Module)
