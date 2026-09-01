@@ -29,7 +29,6 @@
 [95-Eurorack-tutorial](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial)
 
 **zicPixMini---Eurorack-Groovebox-Module**
- - [Sound Engines](https://github.com/apiel/zicBox/wiki/zicPixMini---Eurorack-Groovebox-Module#sound-engines)
- - [Hardware Interface & Layout](https://github.com/apiel/zicBox/wiki/zicPixMini---Eurorack-Groovebox-Module#hardware-interface-&-layout)
+ - [UI Layout & Sound Engines](https://github.com/apiel/zicBox/wiki/zicPixMini---Eurorack-Groovebox-Module#ui-layout-&-sound-engines)
+ - [Control Mapping](https://github.com/apiel/zicBox/wiki/zicPixMini---Eurorack-Groovebox-Module#control-mapping)
  - [Building & Running](https://github.com/apiel/zicBox/wiki/zicPixMini---Eurorack-Groovebox-Module#building-&-running)
- - [Custom GPIO Pinout (`config.json`)](https://github.com/apiel/zicBox/wiki/zicPixMini---Eurorack-Groovebox-Module#custom-gpio-pinout-(`config.json`))
