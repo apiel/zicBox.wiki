@@ -16,15 +16,12 @@
 
 [25-zicDrop](https://github.com/apiel/zicBox/wiki/25-zicDrop)
 
-**26-ZicModKick**
- - [Key Features](https://github.com/apiel/zicBox/wiki/26-ZicModKick#key-features)
- - [Hardware & Bill of Materials (BOM)](https://github.com/apiel/zicBox/wiki/26-ZicModKick#hardware-&-bill-of-materials-(bom))
- - [Control Layout & Potentiometer Mapping](https://github.com/apiel/zicBox/wiki/26-ZicModKick#control-layout-&-potentiometer-mapping)
- - [Hardware Navigation & Button Controls](https://github.com/apiel/zicBox/wiki/26-ZicModKick#hardware-navigation-&-button-controls)
- - [Menu System](https://github.com/apiel/zicBox/wiki/26-ZicModKick#menu-system)
- - [Build & Compilation](https://github.com/apiel/zicBox/wiki/26-ZicModKick#build-&-compilation)
+[26.1-ZicModKick](https://github.com/apiel/zicBox/wiki/26.1-ZicModKick)
 
-[27-zicModDrums](https://github.com/apiel/zicBox/wiki/27-zicModDrums)
+**26.2-zicModDrums**
+ - [Features](https://github.com/apiel/zicBox/wiki/26.2-zicModDrums#features)
+ - [Desktop Simulator (SFML + ALSA)](https://github.com/apiel/zicBox/wiki/26.2-zicModDrums#desktop-simulator-(sfml-+-alsa))
+ - [LilyGO T-Display-S3 Firmware Setup](https://github.com/apiel/zicBox/wiki/26.2-zicModDrums#lilygo-t-display-s3-firmware-setup)
 
 [31-Get-Started-on-Ubuntu-and-WSL](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL)
 

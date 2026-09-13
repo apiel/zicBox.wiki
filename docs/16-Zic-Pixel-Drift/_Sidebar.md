@@ -19,9 +19,9 @@
 
 [25-zicDrop](https://github.com/apiel/zicBox/wiki/25-zicDrop)
 
-[26-ZicModKick](https://github.com/apiel/zicBox/wiki/26-ZicModKick)
+[26.1-ZicModKick](https://github.com/apiel/zicBox/wiki/26.1-ZicModKick)
 
-[27-zicModDrums](https://github.com/apiel/zicBox/wiki/27-zicModDrums)
+[26.2-zicModDrums](https://github.com/apiel/zicBox/wiki/26.2-zicModDrums)
 
 [31-Get-Started-on-Ubuntu-and-WSL](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL)
 
