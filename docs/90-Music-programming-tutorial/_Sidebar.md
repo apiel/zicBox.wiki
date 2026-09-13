@@ -18,8 +18,6 @@
 
 [26.1-ZicModKick](https://github.com/apiel/zicBox/wiki/26.1-ZicModKick)
 
-[26.2-zicModDrums](https://github.com/apiel/zicBox/wiki/26.2-zicModDrums)
-
 [31-Get-Started-on-Ubuntu-and-WSL](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL)
 
 [60-Contribute-to-zicBox](https://github.com/apiel/zicBox/wiki/60-Contribute-to-zicBox)
@@ -40,5 +38,7 @@
  - [Wavetable](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial#wavetable)
 
 [95-Eurorack-tutorial](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial)
+
+[zicModSamples](https://github.com/apiel/zicBox/wiki/zicModSamples)
 
 [zicPixMini---Eurorack-Groovebox-Module](https://github.com/apiel/zicBox/wiki/zicPixMini---Eurorack-Groovebox-Module)
