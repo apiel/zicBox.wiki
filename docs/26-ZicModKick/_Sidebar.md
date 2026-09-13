@@ -24,6 +24,8 @@
  - [Menu System](https://github.com/apiel/zicBox/wiki/26-ZicModKick#menu-system)
  - [Build & Compilation](https://github.com/apiel/zicBox/wiki/26-ZicModKick#build-&-compilation)
 
+[27-zicModDrums](https://github.com/apiel/zicBox/wiki/27-zicModDrums)
+
 [31-Get-Started-on-Ubuntu-and-WSL](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL)
 
 [60-Contribute-to-zicBox](https://github.com/apiel/zicBox/wiki/60-Contribute-to-zicBox)

@@ -18,6 +18,8 @@
 
 [26-ZicModKick](https://github.com/apiel/zicBox/wiki/26-ZicModKick)
 
+[27-zicModDrums](https://github.com/apiel/zicBox/wiki/27-zicModDrums)
+
 **31-Get-Started-on-Ubuntu-and-WSL**
  - [Prerequisites](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL#prerequisites)
  - [Project Structure Reference](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL#project-structure-reference)
