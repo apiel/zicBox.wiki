@@ -18,6 +18,8 @@
 
 [26.1-ZicModKick](https://github.com/apiel/zicBox/wiki/26.1-ZicModKick)
 
+[26.2-zicModSamples](https://github.com/apiel/zicBox/wiki/26.2-zicModSamples)
+
 [31-Get-Started-on-Ubuntu-and-WSL](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL)
 
 [60-Contribute-to-zicBox](https://github.com/apiel/zicBox/wiki/60-Contribute-to-zicBox)
@@ -35,7 +37,5 @@
  - [Enabling I2C on Raspberry Pi](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial#enabling-i2c-on-raspberry-pi)
  - [Checking the DAC connection](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial#checking-the-dac-connection)
  - [Connecting to Eurorack (Testing Only)](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial#connecting-to-eurorack-(testing-only))
-
-[zicModSamples](https://github.com/apiel/zicBox/wiki/zicModSamples)
 
 [zicPixMini---Eurorack-Groovebox-Module](https://github.com/apiel/zicBox/wiki/zicPixMini---Eurorack-Groovebox-Module)
