@@ -16,13 +16,13 @@
 
 [25-zicDrop](https://github.com/apiel/zicBox/wiki/25-zicDrop)
 
-**26-Zic-Mod-Kick**
- - [Key Features](https://github.com/apiel/zicBox/wiki/26-Zic-Mod-Kick#key-features)
- - [Hardware & Bill of Materials (BOM)](https://github.com/apiel/zicBox/wiki/26-Zic-Mod-Kick#hardware-&-bill-of-materials-(bom))
- - [Control Layout & Potentiometer Mapping](https://github.com/apiel/zicBox/wiki/26-Zic-Mod-Kick#control-layout-&-potentiometer-mapping)
- - [Hardware Navigation & Button Controls](https://github.com/apiel/zicBox/wiki/26-Zic-Mod-Kick#hardware-navigation-&-button-controls)
- - [Menu System](https://github.com/apiel/zicBox/wiki/26-Zic-Mod-Kick#menu-system)
- - [Build & Compilation](https://github.com/apiel/zicBox/wiki/26-Zic-Mod-Kick#build-&-compilation)
+**26-ZicModKick**
+ - [Key Features](https://github.com/apiel/zicBox/wiki/26-ZicModKick#key-features)
+ - [Hardware & Bill of Materials (BOM)](https://github.com/apiel/zicBox/wiki/26-ZicModKick#hardware-&-bill-of-materials-(bom))
+ - [Control Layout & Potentiometer Mapping](https://github.com/apiel/zicBox/wiki/26-ZicModKick#control-layout-&-potentiometer-mapping)
+ - [Hardware Navigation & Button Controls](https://github.com/apiel/zicBox/wiki/26-ZicModKick#hardware-navigation-&-button-controls)
+ - [Menu System](https://github.com/apiel/zicBox/wiki/26-ZicModKick#menu-system)
+ - [Build & Compilation](https://github.com/apiel/zicBox/wiki/26-ZicModKick#build-&-compilation)
 
 [31-Get-Started-on-Ubuntu-and-WSL](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL)
 
