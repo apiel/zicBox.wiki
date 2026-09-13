@@ -16,6 +16,8 @@
 
 [25-zicDrop](https://github.com/apiel/zicBox/wiki/25-zicDrop)
 
+[26-Zic-Mod-Kick](https://github.com/apiel/zicBox/wiki/26-Zic-Mod-Kick)
+
 **31-Get-Started-on-Ubuntu-and-WSL**
  - [Prerequisites](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL#prerequisites)
  - [Project Structure Reference](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL#project-structure-reference)
