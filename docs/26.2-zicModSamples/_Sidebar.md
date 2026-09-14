@@ -20,6 +20,8 @@
 
 **26.2-zicModSamples**
  - [Features](https://github.com/apiel/zicBox/wiki/26.2-zicModSamples#features)
+ - [Hardware & Pin Layout (LilyGO T-Display-S3)](https://github.com/apiel/zicBox/wiki/26.2-zicModSamples#hardware-&-pin-layout-(lilygo-t-display-s3))
+ - [Inter-Board Connection Diagram (zicModKick $\rightarrow$ zicModSamples)](https://github.com/apiel/zicBox/wiki/26.2-zicModSamples#inter-board-connection-diagram-(zicmodkick-$\rightarrow$-zicmodsamples))
  - [Desktop Simulator (SFML + ALSA)](https://github.com/apiel/zicBox/wiki/26.2-zicModSamples#desktop-simulator-(sfml-+-alsa))
  - [LilyGO T-Display-S3 Firmware Setup](https://github.com/apiel/zicBox/wiki/26.2-zicModSamples#lilygo-t-display-s3-firmware-setup)
 

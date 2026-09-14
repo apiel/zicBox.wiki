@@ -19,6 +19,7 @@
 **26.1-ZicModKick**
  - [Key Features](https://github.com/apiel/zicBox/wiki/26.1-ZicModKick#key-features)
  - [Hardware & Bill of Materials (BOM)](https://github.com/apiel/zicBox/wiki/26.1-ZicModKick#hardware-&-bill-of-materials-(bom))
+ - [Inter-Board Connection Diagram (zicModKick $\rightarrow$ zicModSamples)](https://github.com/apiel/zicBox/wiki/26.1-ZicModKick#inter-board-connection-diagram-(zicmodkick-$\rightarrow$-zicmodsamples))
  - [Control Layout & Potentiometer Mapping](https://github.com/apiel/zicBox/wiki/26.1-ZicModKick#control-layout-&-potentiometer-mapping)
  - [Hardware Navigation & Button Controls](https://github.com/apiel/zicBox/wiki/26.1-ZicModKick#hardware-navigation-&-button-controls)
  - [Menu System](https://github.com/apiel/zicBox/wiki/26.1-ZicModKick#menu-system)
