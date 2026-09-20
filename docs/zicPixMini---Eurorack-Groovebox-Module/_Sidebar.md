@@ -32,6 +32,8 @@
 
 [95-Eurorack-tutorial](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial)
 
+[zicModGrain---Granular-Synthesizer-Module](https://github.com/apiel/zicBox/wiki/zicModGrain---Granular-Synthesizer-Module)
+
 **zicPixMini---Eurorack-Groovebox-Module**
  - [UI Layout & Sound Engines](https://github.com/apiel/zicBox/wiki/zicPixMini---Eurorack-Groovebox-Module#ui-layout-&-sound-engines)
  - [Control Mapping](https://github.com/apiel/zicBox/wiki/zicPixMini---Eurorack-Groovebox-Module#control-mapping)

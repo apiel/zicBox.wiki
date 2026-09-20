@@ -38,4 +38,6 @@
  - [Checking the DAC connection](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial#checking-the-dac-connection)
  - [Connecting to Eurorack (Testing Only)](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial#connecting-to-eurorack-(testing-only))
 
+[zicModGrain---Granular-Synthesizer-Module](https://github.com/apiel/zicBox/wiki/zicModGrain---Granular-Synthesizer-Module)
+
 [zicPixMini---Eurorack-Groovebox-Module](https://github.com/apiel/zicBox/wiki/zicPixMini---Eurorack-Groovebox-Module)
