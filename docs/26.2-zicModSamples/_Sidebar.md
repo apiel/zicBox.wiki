@@ -25,6 +25,8 @@
  - [Desktop Simulator (SFML + ALSA)](https://github.com/apiel/zicBox/wiki/26.2-zicModSamples#desktop-simulator-(sfml-+-alsa))
  - [LilyGO T-Display-S3 Firmware Setup](https://github.com/apiel/zicBox/wiki/26.2-zicModSamples#lilygo-t-display-s3-firmware-setup)
 
+[26.3-zicModGrain](https://github.com/apiel/zicBox/wiki/26.3-zicModGrain)
+
 [31-Get-Started-on-Ubuntu-and-WSL](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL)
 
 [60-Contribute-to-zicBox](https://github.com/apiel/zicBox/wiki/60-Contribute-to-zicBox)
@@ -36,7 +38,5 @@
 [90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
 
 [95-Eurorack-tutorial](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial)
-
-[zicModGrain---Granular-Synthesizer-Module](https://github.com/apiel/zicBox/wiki/zicModGrain---Granular-Synthesizer-Module)
 
 [zicPixMini---Eurorack-Groovebox-Module](https://github.com/apiel/zicBox/wiki/zicPixMini---Eurorack-Groovebox-Module)

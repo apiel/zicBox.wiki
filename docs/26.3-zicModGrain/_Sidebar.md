@@ -20,6 +20,14 @@
 
 [26.2-zicModSamples](https://github.com/apiel/zicBox/wiki/26.2-zicModSamples)
 
+**26.3-zicModGrain**
+ - [Key Features](https://github.com/apiel/zicBox/wiki/26.3-zicModGrain#key-features)
+ - [Hardware & Bill of Materials (BOM)](https://github.com/apiel/zicBox/wiki/26.3-zicModGrain#hardware-&-bill-of-materials-(bom))
+ - [Inter-Board Connection Diagram (zicModKick $\rightarrow$ zicModGrain)](https://github.com/apiel/zicBox/wiki/26.3-zicModGrain#inter-board-connection-diagram-(zicmodkick-$\rightarrow$-zicmodgrain))
+ - [Parameter Control Division](https://github.com/apiel/zicBox/wiki/26.3-zicModGrain#parameter-control-division)
+ - [Desktop Simulator Layout](https://github.com/apiel/zicBox/wiki/26.3-zicModGrain#desktop-simulator-layout)
+ - [Build & Compilation](https://github.com/apiel/zicBox/wiki/26.3-zicModGrain#build-&-compilation)
+
 [31-Get-Started-on-Ubuntu-and-WSL](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL)
 
 [60-Contribute-to-zicBox](https://github.com/apiel/zicBox/wiki/60-Contribute-to-zicBox)
@@ -31,13 +39,5 @@
 [90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
 
 [95-Eurorack-tutorial](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial)
-
-**zicModGrain---Granular-Synthesizer-Module**
- - [Key Features](https://github.com/apiel/zicBox/wiki/zicModGrain---Granular-Synthesizer-Module#key-features)
- - [Hardware & Bill of Materials (BOM)](https://github.com/apiel/zicBox/wiki/zicModGrain---Granular-Synthesizer-Module#hardware-&-bill-of-materials-(bom))
- - [Inter-Board Connection Diagram (zicModKick $\rightarrow$ zicModGrain)](https://github.com/apiel/zicBox/wiki/zicModGrain---Granular-Synthesizer-Module#inter-board-connection-diagram-(zicmodkick-$\rightarrow$-zicmodgrain))
- - [Parameter Control Division](https://github.com/apiel/zicBox/wiki/zicModGrain---Granular-Synthesizer-Module#parameter-control-division)
- - [Desktop Simulator Layout](https://github.com/apiel/zicBox/wiki/zicModGrain---Granular-Synthesizer-Module#desktop-simulator-layout)
- - [Build & Compilation](https://github.com/apiel/zicBox/wiki/zicModGrain---Granular-Synthesizer-Module#build-&-compilation)
 
 [zicPixMini---Eurorack-Groovebox-Module](https://github.com/apiel/zicBox/wiki/zicPixMini---Eurorack-Groovebox-Module)

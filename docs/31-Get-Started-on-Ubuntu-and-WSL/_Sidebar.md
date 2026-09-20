@@ -20,6 +20,8 @@
 
 [26.2-zicModSamples](https://github.com/apiel/zicBox/wiki/26.2-zicModSamples)
 
+[26.3-zicModGrain](https://github.com/apiel/zicBox/wiki/26.3-zicModGrain)
+
 **31-Get-Started-on-Ubuntu-and-WSL**
  - [Prerequisites](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL#prerequisites)
  - [Project Structure Reference](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL#project-structure-reference)
@@ -35,7 +37,5 @@
 [90-Music-programming-tutorial](https://github.com/apiel/zicBox/wiki/90-Music-programming-tutorial)
 
 [95-Eurorack-tutorial](https://github.com/apiel/zicBox/wiki/95-Eurorack-tutorial)
-
-[zicModGrain---Granular-Synthesizer-Module](https://github.com/apiel/zicBox/wiki/zicModGrain---Granular-Synthesizer-Module)
 
 [zicPixMini---Eurorack-Groovebox-Module](https://github.com/apiel/zicBox/wiki/zicPixMini---Eurorack-Groovebox-Module)
