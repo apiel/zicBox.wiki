@@ -24,8 +24,6 @@
 
 [26.2-zicModSamples](https://github.com/apiel/zicBox/wiki/26.2-zicModSamples)
 
-[26.3-zicModGrain](https://github.com/apiel/zicBox/wiki/26.3-zicModGrain)
-
 [26.3-zicModWave](https://github.com/apiel/zicBox/wiki/26.3-zicModWave)
 
 [31-Get-Started-on-Ubuntu-and-WSL](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL)

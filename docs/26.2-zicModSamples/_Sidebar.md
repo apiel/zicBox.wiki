@@ -25,8 +25,6 @@
  - [Desktop Simulator (SFML + ALSA)](https://github.com/apiel/zicBox/wiki/26.2-zicModSamples#desktop-simulator-(sfml-+-alsa))
  - [LilyGO T-Display-S3 Firmware Setup](https://github.com/apiel/zicBox/wiki/26.2-zicModSamples#lilygo-t-display-s3-firmware-setup)
 
-[26.3-zicModGrain](https://github.com/apiel/zicBox/wiki/26.3-zicModGrain)
-
 [26.3-zicModWave](https://github.com/apiel/zicBox/wiki/26.3-zicModWave)
 
 [31-Get-Started-on-Ubuntu-and-WSL](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL)
