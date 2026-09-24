@@ -25,7 +25,7 @@
  - [Hardware & Bill of Materials (BOM)](https://github.com/apiel/zicBox/wiki/26.3-zicModWave#hardware-&-bill-of-materials-(bom))
  - [Inter-Board Connection Diagram (zicModKick $\rightarrow$ zicModWave)](https://github.com/apiel/zicBox/wiki/26.3-zicModWave#inter-board-connection-diagram-(zicmodkick-$\rightarrow$-zicmodwave))
  - [Parameter Control Division](https://github.com/apiel/zicBox/wiki/26.3-zicModWave#parameter-control-division)
- - [Desktop Simulator Layout](https://github.com/apiel/zicBox/wiki/26.3-zicModWave#desktop-simulator-layout)
+ - [Desktop Simulator 3x4 Layout](https://github.com/apiel/zicBox/wiki/26.3-zicModWave#desktop-simulator-3x4-layout)
  - [Build & Compilation](https://github.com/apiel/zicBox/wiki/26.3-zicModWave#build-&-compilation)
 
 [31-Get-Started-on-Ubuntu-and-WSL](https://github.com/apiel/zicBox/wiki/31-Get-Started-on-Ubuntu-and-WSL)
